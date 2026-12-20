@@ -8,9 +8,10 @@ Tudo do Portal Luziense fica no nome do e-mail **jornalismoportalonenews@gmail.c
 |---|---|---|
 | Google | jornalismoportalonenews@gmail.com | ✅ criada |
 | GitHub | **portalluziense**, repositório **portal-luziense** | ✅ criada (20/12/2026) |
-| Claude (onde os robôs rodam) | conta nova com o e-mail novo, plano Pro (US$ 20/mês) ou Max | ⏳ a criar |
+| Operador dos robôs | **Muse** (ver `docs/PARA-O-MUSE.md`). Alternativa: uma conta do Claude no e-mail novo | ⏳ conectar |
 | Meta (Instagram @portaluziense + Página do Facebook) | portfólio empresarial "Portal Luziense" + app próprio + usuário do sistema | ⏳ a criar |
-| YouTube / TikTok | canal e conta "Portal Luziense" no e-mail novo | ⏳ opcional |
+| YouTube | canal **@portaluziense** ("Portal Luziense") | ✅ criado (20/12/2026) |
+| TikTok | conta "Portal Luziense" no e-mail novo | ⏳ opcional |
 | Site | domínio e hospedagem no e-mail novo | ⏳ opcional (tem custo) |
 
 ## Como ligar o robô (uma vez só)
