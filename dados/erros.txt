@@ -25,3 +25,6 @@
 2026-12-21 19:12:00 151919_10 Tia Lita: dono mandou esquecer o post de vez (19h09, apos arquivar a versao das 18h37); item removido do lote e fora da fila; materia segue so no site (30001). Nao republicar.
 2026-12-21 19:25:42 trava rodada-noticias: push interno falhou; trava gravada local e publicada pelo helper
 2026-12-21 19:25:42 denuncias sem acesso seguro (conector custom.luziense-denuncias nao configurado)
+2026-12-21 20:33:19 trava rodada-noticias: push interno falhou (trava 19h vencida 20h20); trava gravada local p/ publicacao pelo helper
+2026-12-21 20:33:19 denuncias sem acesso seguro (conector custom.luziense-denuncias nao configurado)
+2026-12-21 20:33:19 222745_ivo greve: arte/texto prontos da rodada 19h sem registro de publicacao; feed conferido sem o post, retomando nesta rodada

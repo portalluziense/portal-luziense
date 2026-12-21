@@ -14,14 +14,14 @@
   "desde": 1797888597.4365458,
   "min": 180
  },
- "rodada-noticias": {
-  "quem": "muse-rodada-19h-2026-12-21",
-  "desde": 1797891942.2300427,
-  "min": 55
- },
  "noticia-222745_ivo": {
-  "quem": "muse-rodada-19h-2026-12-21",
-  "desde": 1797892182.842836,
+  "quem": "muse-rodada-20h-2026-12-21",
+  "desde": 1797895999.4731405,
   "min": 180
+ },
+ "rodada-noticias": {
+  "quem": "muse-rodada-20h-2026-12-21",
+  "desde": 1797895999.4731405,
+  "min": 55
  }
 }
