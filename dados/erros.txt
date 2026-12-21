@@ -22,3 +22,4 @@
 2026-12-21 19:02:00 radar1/8 MG-10 BH fatal repetido (ja no site); radar2 BR-381 duplicacao evergreen marco/2026 foto ilustrativa; radar6 rampa Guaratiba = denuncia guardada p/ dono; radar9 Santa Luzia BA homonimo
 2026-12-21 18:46:00 190151_7 post-feed agendado 19:22: CLI estourou timeout de 900s apos aprovacao do cartao; resultado desconhecido, verificacao no feed apos 19:22 antes de qualquer nova tentativa (sem retry cego)
 2026-12-21 19:09 151919_10 post do Tia Lita descartado por ordem do dono (nao postar). Materia segue no site.
+2026-12-21 19:12:00 151919_10 Tia Lita: dono mandou esquecer o post de vez (19h09, apos arquivar a versao das 18h37); item removido do lote e fora da fila; materia segue so no site (30001). Nao republicar.
