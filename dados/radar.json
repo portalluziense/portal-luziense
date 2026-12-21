@@ -1,6 +1,32 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "Por Dentro de Tudo",
+  "titulo": "VÍDEO: Acidente com moto deixa motociclista no chão e trava a MG-10 sentido Lagoa Santa",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbmpuWEZHNUQwQUlrV0hCbGpBYjM5MTFhcWdZbzNxN0Y3NzdreUxnS2tKUHlMV3BEcmNYQ1paXzJBOTA2X0IxeVV4a1FDTlh0S2FsOXhvanNJUW5xWk14eEl3N1o5UjVzUTlCZkpNUDl0Ynp0Ym9PMTF2UEFIUVRmZWpKMy1mY240czZON2ZITS1FeF9GS29vcDZZSUVyRnRqRHpnZ0o2TkRMZVE3ZGc1ZUtSRlZOSzctRlE?oc=5",
+  "ts": 1797891600,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "21/12 19:20"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Região de Leiria",
+  "titulo": "Festa em honra de Santa Luzia e Reis Magos em Martinela",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc255eC1WV2VKNmp6UmhBcFZtbEMzSHFIYWdtc2VTTGw2THQwVTJ0WVdTZ3VVWlZ1dkt5SGtZNEwtUV9peVp1N0xXbGpkWjUzdzVSbHZ1ZGZCTkRJRzlBX1JxUW1OMDB3NWluXzZGYlQzZEtnczA4TGZPc1FzUnlQZ1Rfbm5RZHhTMGtETXNCOUNWWUF3WXlaWk04UQ?oc=5",
+  "ts": 1797885018,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 1,
+  "hora": "21/12 17:30"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "R7",
   "titulo": "Temporal em Sabará (MG) deixa delegacia e moradores sem energia",
   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPd2VUY2Y4TDhwTllOUlI4bU1WX3p1RXVXLVdaYWt5dElXX1FDM1p5c1RoN2xuWWlSRjItdDZMb0ZiTWFRTVdFZ0NhVExMNnBZQ1dHNDRqMnZlZmV4WWhVamJZRTBCbGM0ZTl5VERCMzRNUTd6RGw1WTFTdTJHNlFUWXJXVUZDUFlhRGN1REVHeXFUR2ZTTTFfQzFwSHFyS1lSdUUxemRiY2dWTkNFUTVrT0Y0ODM0YldpLXVrMkhQNWxicVVxck9jUWlVaw?oc=5",
@@ -9,7 +35,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 0,
+  "n": 2,
   "hora": "21/12 16:54"
  },
  {
@@ -22,7 +48,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 1,
+  "n": 3,
   "hora": "21/12 15:05"
  },
  {
@@ -35,7 +61,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 2,
+  "n": 4,
   "hora": "21/12 14:14"
  },
  {
@@ -48,7 +74,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 3,
+  "n": 5,
   "hora": "21/12 13:39"
  },
  {
@@ -61,7 +87,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 4,
+  "n": 6,
   "hora": "21/12 13:30"
  },
  {
@@ -74,7 +100,7 @@
   "concorrente": false,
   "prio": 3,
   "ja_no_site": false,
-  "n": 5,
+  "n": 7,
   "hora": "21/12 13:04"
  },
  {
@@ -87,7 +113,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 6,
+  "n": 8,
   "hora": "21/12 12:08"
  },
  {
@@ -100,21 +126,8 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 7,
+  "n": 9,
   "hora": "21/12 11:40"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "bhaz.com.br",
-  "titulo": "Motociclista morre e mulher fica gravemente ferida em acidente na MG-10, em BH",
-  "link": "https://bhaz.com.br/noticias/bh/motociclista-morre-em-acidente-grave-na-mg-10-em-bh/",
-  "ts": 1797862684,
-  "gnews": false,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 8,
-  "hora": "21/12 11:18"
  },
  {
   "bloco": "rmbh",
@@ -126,7 +139,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 9,
+  "n": 10,
   "hora": "21/12 01:37"
  }
 ]
