@@ -13,10 +13,12 @@ for(const n of L){ if(!n.titulo||!n.portal||!n.ed) continue;
  u.searchParams.set('portal',n.portal);u.searchParams.set('ed',n.ed);u.searchParams.set('ti',n.titulo);
  if(n.foto)u.searchParams.set('foto','file://'+path.resolve(R,n.foto));
  if(n.foco)u.searchParams.set('foco',n.foco);if(n.soaba)u.searchParams.set('soaba','1');if(n.zoom)u.searchParams.set('zoom',String(n.zoom));
+ if(n.selo)u.searchParams.set('selo',n.selo);  // denúncia/sugestão: DENÚNCIA ANÔNIMA, DENÚNCIA DE <NOME>, SUGESTÃO DE PAUTA (sem protocolo)
  await p.goto(u.href);await p.evaluate(()=>document.fonts.ready);await p.waitForFunction(()=>document.body.dataset.zoom==='ok',null,{timeout:8000}).catch(()=>{});await p.waitForTimeout(250);
  n.linhas=+await p.evaluate(()=>document.body.dataset.linhas);
+ n.balao_ok=(await p.evaluate(()=>document.body.dataset.balao_ok))==='1';
  n.arte='artes/'+dia+'/'+n.id+'.jpg';
  await p.locator('#arte').screenshot({path:R+'/'+n.arte,type:'jpeg',quality:90});
  n.url_arte='https://raw.githubusercontent.com/portalluziense/portal-luziense/main/'+n.arte;
- console.log(n.id,'linhas:',n.linhas,n.linhas==3?'OK':'<<< REESCREVER O TÍTULO',n.arte)}
+ const ok=(n.linhas===3&&n.titulo.length<=85);console.log(n.id,'linhas:',n.linhas,'chars:',n.titulo.length,ok?'OK':'<<< REESCREVER O TÍTULO (exatamente 3 linhas, até 85 caracteres contando espaços e pontuação; fonte nunca diminui)',n.balao_ok?'':'<<< BALÃO COM MAIS DE 16 CARACTERES: use o nome curto do bairro',n.arte)}
 fs.writeFileSync(R+'/dados/lote.json',JSON.stringify(L,null,1));await b.close()})();

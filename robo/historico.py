@@ -15,9 +15,11 @@ if sys.argv[1]=='--cota':
     except Exception: return 0
   ig=[h for h in H if h.get('media_id') and h['media_id'] not in ('NAO_PUBLICADO_leva_teste','SITE')]
   d24=sum(1 for h in ig if agora-ts(h)<24*3600); d1=sum(1 for h in ig if agora-ts(h)<3600 and not str(h.get('id','')).endswith('_israel') and not str(h.get('id','')).isdigit() and not str(h.get('id','')).startswith('denuncia'))  # Israel, 06/12/2026: pedidos dele e denúncias não ocupam o teto de 4 notícias por hora
-  livre=max(0,100-d24); noticias=max(0,min(4-d1,livre-10)); reserva=min(10,livre)
-  print(f'Ultimas 24h: {d24} posts no Instagram | ultima hora: {d1} | vagas livres: {livre}')
-  print(f'PODE POSTAR NESTA RODADA: {noticias} noticia(s) (teto 4 por hora) | reserva para denuncias e pedidos do Israel: {reserva}')
+  # Israel, 21/12/2026: notícias até 20 por dia; com denúncias pode chegar a 30 no total. Denúncia aprovada não espera vaga de notícia.
+  den=sum(1 for h in ig if agora-ts(h)<24*3600 and str(h.get('id','')).startswith('denuncia'))
+  livre=max(0,30-d24); noticias=max(0,min(3-d1,20-(d24-den),livre)); reserva=0
+  print(f'Ultimas 24h: {d24} posts no Instagram ({den} denuncias) | ultima hora: {d1} noticias | vagas livres no total: {livre}')
+  print(f'PODE POSTAR NESTA RODADA: {noticias} noticia(s) (teto 3 por hora, 20 noticias por dia, 30 no total com denuncias)')
   sys.exit()
 if sys.argv[1]=='--resumo':
   d=[h for h in H if h['data']==hoje and h['media_id'] not in ('NAO_PUBLICADO_leva_teste','SITE')];from collections import Counter

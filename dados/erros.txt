@@ -1,1 +1,19 @@
 
+2026-12-21 15:30 152009_5 REPETIDO: mesmo fato do acidente MG-10 ja publicado no site hoje 10h16 (id 20459, km13 Jaqueline). Item retirado da rodada. 152519_1 descartado: foto ilustrativa e fato sem novidade (autorizacao de marco/2026).
+2026-12-21 15:59:02 git pull site abortado por alteracoes locais sobrepostas ao remoto; seguindo com local
+2026-12-21 15:59:47 trava rodada-noticias: push falhou (GitHub sem acesso de push); seguindo com historico/repetido locais
+2026-12-21 16:00:30 denuncias sem acesso seguro (conector custom.luziense-denuncias nao configurado)
+2026-12-21 16:01:45 190132_0 descartado: foto ilustrativa e fato sem novidade (autorizacao DNIT de marco/2026, materia evergreen)
+2026-12-21 16:02:36 190225_2 descartado: solenidade de 18/12, fato com mais de 24h sem novidade
+2026-12-21 16:04:28 push robo falhou (sem credencial HTTPS; aguardando deploy key); commit local feito
+2026-12-21 16:46:11 190151_7 Instagram: cartao de aprovacao do conector pendente (sessao do post-feed encerrou); item em pendentes.json. Site gerado local, push falhou sem credencial HTTPS
+2026-12-21 16:59:10 git pull site divergente (ahead 1 behind 5); seguindo com local
+2026-12-21 17:00:01 trava rodada-noticias push falhou; seguindo com historico/repetido locais
+2026-12-21 17:00:01 denuncias sem acesso seguro (conector custom.luziense-denuncias nao configurado)
+2026-12-21 17:03:43 151919_10 Instagram: aprovacao do conector expirou nesta invocacao; tentando novamente apos preparar radar
+2026-12-21 17:09:35 200426_1 descartado: foto ilustrativa e fato sem novidade (autorizacao DNIT marco/2026)
+2026-12-21 17:09:35 radar0 Sabara temporal R7: sem acesso (proxy 403 e navegador policy_denied); sem segunda fonte, descartado nesta rodada
+2026-12-21 17:09:35 radar6/8/10 MG-10 BH fatal: fato ja publicado no site (motociclista MG-010 BH), repetido
+2026-12-21 17:09:35 radar5 rampa Rua Guaratiba: mesma cobranca da denuncia guardada para revisao do dono; nao publicado como noticia
+2026-12-21 17:09:35 151919_10/190151_7/171200_0 Instagram: cartao de aprovacao do conector pendente; itens em pendentes.json (alerta Inmet primeiro, vale ate 23h59)
+2026-12-21 17:09:35 push robo e site falharam (sem credencial HTTPS); commits locais feitos; site divergente do remoto (ahead 2 behind 5)

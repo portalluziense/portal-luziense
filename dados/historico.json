@@ -1,1 +1,30 @@
-[]
+[
+ {
+  "data": "2026-12-21",
+  "hora": "15:27",
+  "id": "151919_10",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "PALMITAL",
+  "titulo": "Posto Tia Lita, no Palmital, vai ganhar 4 consultórios novos",
+  "titulo_orig": "Posto de saúde de Santa Luzia vai ganhar 4 consultórios novos em janeiro",
+  "link": "https://pordentrodetudo.com.br/posto-de-saude-de-santa-luzia-vai-ganhar-4-consultorios-novos-em-janeiro/",
+  "fonte": "Por Dentro de Tudo",
+  "arte": "artes/2026-12-21/151919_10.jpg",
+  "media_id": "18622852843064987"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "15:43",
+  "id": "151924_0",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SABARÁ",
+  "titulo": "Carreta é destruída por incêndio na BR-381 entre Sabará e Caeté na noite de domingo",
+  "titulo_orig": "Incêndio destrói carreta na BR-381 entre Sabará e Caeté - BH 24 Horas",
+  "link": "https://bh24horas.com.br/minas-gerais/incendio-destroi-carreta-na-br-381-entre-sabara-e-caete/",
+  "fonte": "BH 24 Horas",
+  "arte": "artes/2026-12-21/151924_0.jpg",
+  "media_id": "17909659446387373"
+ }
+]
