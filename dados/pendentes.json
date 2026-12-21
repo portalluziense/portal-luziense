@@ -1,25 +1,5 @@
 [
  {
-  "id": "171200_0",
-  "portal": "luziense",
-  "bloco": "rmbh",
-  "ed": "SANTA LUZIA",
-  "titulo": "Santa Luzia e a Grande BH seguem sob alerta laranja de tempestade até 23h59 de hoje",
-  "titulo_orig": "Inmet emite alerta laranja de tempestade para Minas Gerais, São Paulo e Rio de Janeiro",
-  "link": "https://www.meteored.com.br/noticias/actualidade/chuvas-em-minas-gerais-deixam-mortos-desaparecidos-e-5-3-mil-sem-luz.html",
-  "fonte": "Inmet, Defesa Civil de Belo Horizonte e Cemig",
-  "foto": "fotos/171200_0.jpg",
-  "credito_foto": "Reprodução/Itatiaia",
-  "foco": "50% 50%",
-  "zoom": 100,
-  "legenda": "🚨 Santa Luzia e toda a Grande BH seguem sob alerta laranja de tempestade do Inmet até 23h59 desta segunda-feira (21).\n\nO aviso, de nível de perigo, prevê chuva de 30 a 60 milímetros por hora, podendo chegar a 100 milímetros no dia, ventos de 60 a 100 km/h e queda de granizo. Há risco de corte de energia, queda de árvores e alagamentos.\n\nO alerta vem depois de um fim de semana de temporais na região: em Belo Horizonte, cerca de 5,3 mil imóveis amanheceram sem energia nesta segunda, e a Defesa Civil registrou 66 chamados no fim de semana. Segundo a Cemig, o vento derrubou árvores e postes e rompeu cabos.\n\nEvite se abrigar debaixo de árvores, não estacione perto de postes e placas e, se possível, desligue aparelhos elétricos. Em emergência, ligue para a Defesa Civil (199) ou para o Corpo de Bombeiros (193); falta de luz, Cemig 116.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Chuva #Tempo\n\nFonte da foto: Reprodução/Itatiaia\nFonte da matéria: Inmet, Defesa Civil de Belo Horizonte e Cemig",
-  "linhas": 3,
-  "balao_ok": true,
-  "arte": "artes/2026-12-21/171200_0.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-21/171200_0.jpg",
-  "pendente_motivo": "Instagram aguardando aprovacao do cartao do conector (schedule Portal Luziense Rodada); arte e legenda prontas; site gerado localmente, push GitHub sem credencial"
- },
- {
   "id": "151919_10",
   "portal": "luziense",
   "ed": "PALMITAL",

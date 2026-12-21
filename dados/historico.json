@@ -34,5 +34,19 @@
   "data": "2026-12-21",
   "hora": "18:20",
   "portal": "luziense"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "18:21",
+  "id": "171200_0",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Santa Luzia e a Grande BH seguem sob alerta laranja de tempestade até 23h59 de hoje",
+  "titulo_orig": "Inmet emite alerta laranja de tempestade para Minas Gerais, São Paulo e Rio de Janeiro",
+  "link": "https://www.meteored.com.br/noticias/actualidade/chuvas-em-minas-gerais-deixam-mortos-desaparecidos-e-5-3-mil-sem-luz.html",
+  "fonte": "Inmet, Defesa Civil de Belo Horizonte e Cemig",
+  "arte": "artes/2026-12-21/171200_0.jpg",
+  "media_id": "18122418313815143"
  }
 ]
