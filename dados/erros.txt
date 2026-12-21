@@ -17,3 +17,4 @@
 2026-12-21 17:09:35 radar5 rampa Rua Guaratiba: mesma cobranca da denuncia guardada para revisao do dono; nao publicado como noticia
 2026-12-21 17:09:35 151919_10/190151_7/171200_0 Instagram: cartao de aprovacao do conector pendente; itens em pendentes.json (alerta Inmet primeiro, vale ate 23h59)
 2026-12-21 17:09:35 push robo e site falharam (sem credencial HTTPS); commits locais feitos; site divergente do remoto (ahead 2 behind 5)
+2026-12-21 18:00:47 denuncias sem acesso seguro (conector custom.luziense-denuncias nao configurado)
