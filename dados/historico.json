@@ -146,5 +146,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-22/101900_nova381.jpg",
   "media_id": "17965972044076635"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "08:17",
+  "id": "082500_rodoanel",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Rodoanel em Santa Luzia: governo define regras para desapropriar imóveis da obra",
+  "titulo_orig": "Seinfra-MG declara de utilidade pública áreas das Alças Norte e Oeste do Rodoanel para intervenção ambiental",
+  "link": "https://atlaspublico.com.br/estados/mg/noticias/seinfra-mg-declara-de-utilidade-publica-areas-das-alcas-113638",
+  "fonte": "Diário Oficial de Minas Gerais",
+  "arte": "artes/2026-12-22/082500_rodoanel.jpg",
+  "media_id": "17928116964534674"
  }
 ]
