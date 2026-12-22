@@ -1,19 +1,6 @@
 [
  {
   "bloco": "rmbh",
-  "fonte": "Via Trolebus",
-  "titulo": "Fernão Dias: acidente fecha pista sentido BH",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORXV6akk2alJiM2hqOFBiaUhKc3VWUDFRelZja3FXTzlmMTZsVzBGelNMM2sxU253STI0ek1CbTlwQzNLckdkTjlTTzRkaHk5a25iUTlHZEdfb0l5cmxESEt0OW9IUFNJajFFY20zUm1vckxQLUFna1czNTBXOVJVdVZuTmp2dw?oc=5",
-  "ts": 1797923010,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 0,
-  "hora": "22/12 04:03"
- },
- {
-  "bloco": "rmbh",
   "fonte": "G1",
   "titulo": "Previsão do tempo hoje para Taquaraçu de Minas (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOeHpmaWd1c3RfeHI5UTlWX3pvVVdINkdDWXFCVGtjVlZpQUFGYjRDeXFqdDVfLTJYazYxNWUwZ28ycDFDaklqZ3hIckFBTVZ4cEp3cGEzcWY5ZjZDaUlwa1ZJV2xGOFJpdG5YcFdFTUFyNl9lYjdaUVhWTTNUbHM3SzNENUFDbWdQamR2U2w3Y1o4bF91cWRVUExXMWxHblhNVDVCYXVMOVZKclJfRHkwQkZsWHVoNWJlbm9wMUlhelYtTWZhLWVkSEZYR2E5ampINTN4WmpBUjR3Tll6WEVNbkhmWWpOUWQ0ckN6VkNWRTZoMXJRQmtwa1hBMm5jdzg2dDRORFJ1T0ZBU1Vfd3U2SkdGN3RpZGpGWnFOX0hDY0Q1WG5kOWlmUmlPa3I3bVFRR0VtX0wyUWtiZlnSAcoCQVVfeXFMT2lBdi03OEFiWXVwYnRjR2VHc25vV0U2aHZmUkI2cnhGUDBzaVQ4VERIeGhQeURaMjFBczdIUDBCWjhkNWZkb0dJX2t4NTcxelZMbkVhckMtZmprejB5dDVkZmVYbGJFYkVuanZTZTNLNVN1UGxIZ0ZsWDhlcmhMMkU1czdtd0dJbjRBeW0wb2FTa1hONWgyMF9qa3R5VGtYQ1J1QW9ZcW04OEZXTmNaQ2dWOC1KWjZ1UFkwU3cxTTJPNDNnN0xBMkRsaUhHR3gtN2Vhb2ItcEhNM2doeDN1VkYxeml4b0Mta0k1MnVadzZCam92Q0JlblZUVUxXY2FZc3l3Y0kyZko4cFZ2YThIeEV6TzFvUnFhaWZENHIwUHVpS0pEUFpfdmdWYy1mWWhWWUFudzZoejVBNU5jUTBrTzhodW0wX1hjZkN3?oc=5",
@@ -22,7 +9,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 1,
+  "n": 0,
   "hora": "22/12 01:52"
  },
  {
@@ -35,7 +22,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 2,
+  "n": 1,
   "hora": "22/12 01:13"
  },
  {
@@ -48,7 +35,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 2,
   "hora": "21/12 21:37"
  },
  {
@@ -61,7 +48,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 3,
   "hora": "21/12 12:08"
  }
 ]

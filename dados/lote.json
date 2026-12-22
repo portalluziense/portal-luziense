@@ -1,27 +1,52 @@
 [
  {
-  "id": "101900_nova381",
   "portal": "luziense",
   "bloco": "rmbh",
+  "id": "082500_rodoanel",
   "ed": "SANTA LUZIA",
-  "prio": 2,
-  "titulo": "BR-381 deve receber 1 milhão de veículos no fim de ano; veja os horários de pico",
-  "titulo_orig": "Vai pegar a BR-381 no fim de ano? Rodovia terá operação especial para receber multidão",
-  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/vai-pegar-a-br-381-no-fim-de-ano-rodovia-tera-operacao-especial-para-receber-multidao/",
-  "fonte": "Rádio Itatiaia",
-  "credito_foto": "Divulgação/Nova 381",
-  "foto": "fotos/101900_nova381.jpg",
+  "prio": 1,
+  "titulo": "Rodoanel em Santa Luzia: governo define regras para desapropriar imóveis da obra",
+  "titulo_orig": "Seinfra-MG declara de utilidade pública áreas das Alças Norte e Oeste do Rodoanel para intervenção ambiental",
+  "link": "https://atlaspublico.com.br/estados/mg/noticias/seinfra-mg-declara-de-utilidade-publica-areas-das-alcas-113638",
+  "fonte": "Diário Oficial de Minas Gerais",
+  "credito_foto": "Reprodução/Rodoanel BH",
+  "foto": "fotos/082500_rodoanel.jpg",
   "assunto": [
-   0.02,
-   0.24,
-   0.515,
-   0.58
+   0.03,
+   0.05,
+   0.97,
+   0.34
   ],
-  "legenda": "🚗 Vai pegar a BR-381 nas festas? A rodovia deve receber cerca de 1 milhão de veículos até 1º de janeiro, e escolher bem o horário pode evitar fila.\n\nA previsão é da Nova 381, concessionária do trecho que passa por Santa Luzia, Sabará e Caeté e segue até Governador Valadares. A operação especial começou no domingo (20) e tem equipes em 7 bases, com 9 ambulâncias, viaturas de inspeção e atendimento 24 horas.\n\n🔺 Na saída, o movimento maior é esperado nos dias 23, 24, 30 e 31 de dezembro, principalmente das 7h às 13h.\n🔻 Na volta, os dias mais cheios devem ser 27 e 28 de dezembro e 1º e 2 de janeiro, com pico entre 16h e 17h.\n\nAs obras que fecham faixa ficam proibidas nos dias 24, 25 e 31 de dezembro e 1º de janeiro. Amanhã (23) e no dia 30, só podem ocorrer até o meio-dia. Precisou de ajuda na estrada? O telefone é 0800 0 381 381.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BR381 #Trânsito\n\nFonte da foto: Divulgação/Nova 381\nFonte da matéria: Rádio Itatiaia, com informações da Nova 381",
-  "foco": "-1.7px 0.0px",
+  "legenda": "🛣️ O Rodoanel vai cortar Santa Luzia, e o governo de Minas acaba de definir como serão as desapropriações.\n\nAs regras saíram no Diário Oficial de sábado (19). A concessionária Rodoanel BH vai identificar cada imóvel atingido e fazer a avaliação, que passa pelo DER-MG. Depois, o proprietário é chamado para negociar e tem 15 dias para aceitar ou recusar a oferta. Quem não responder é considerado como quem recusou, e o caso vai para a Justiça. A indenização deve ser prévia e em dinheiro.\n\nHoje (22), outra resolução declarou de utilidade pública, para fins de intervenção ambiental, as áreas das alças Norte e Oeste em Santa Luzia e mais 6 cidades: Sabará, Vespasiano, Pedro Leopoldo, Ribeirão das Neves, Contagem e Betim. Isso ainda não é licença para começar a obra.\n\nO governo não informou quantos imóveis serão atingidos nem quando as desapropriações começam. No mapa, o trecho em vermelho é a Alça Norte, que vai da BR-381 até a região de Vespasiano e cruza a MG-020.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Rodoanel #GrandeBH\n\nFonte da foto: Reprodução/Rodoanel BH\nFonte da matéria: Diário Oficial de Minas Gerais, Diário do Comércio e Atlas Público",
+  "foco": "0.0px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-22/101900_nova381.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-22/101900_nova381.jpg"
+  "arte": "artes/2026-12-22/082500_rodoanel.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-22/082500_rodoanel.jpg"
+ },
+ {
+  "portal": "luziense",
+  "bloco": "rmbh",
+  "id": "082600_igam",
+  "ed": "BH NORTE",
+  "prio": 3,
+  "titulo": "Minas inaugura sala que monitora chuva e risco de enchente 24 horas por dia",
+  "titulo_orig": "Governo de Minas amplia monitoramento e emissão de alertas meteorológicos no estado",
+  "link": "https://www.agenciaminas.mg.gov.br/noticia/governo-de-minas-amplia-monitoramento-e-emissao-de-alertas-meteorologicos-no-estado",
+  "fonte": "Agência Minas",
+  "credito_foto": "Robson Santos/Semad",
+  "foto": "fotos/082600_igam.jpg",
+  "assunto": [
+   0.19,
+   0.2,
+   0.7,
+   0.62
+  ],
+  "legenda": "🌧️ Temporal não tem hora para chegar, e agora o monitoramento também não para: Minas inaugurou uma central que acompanha chuva, rios e risco de enchente 24 horas por dia.\n\nA sala fica na Cidade Administrativa, na região Norte de BH, perto de Santa Luzia, e foi aberta nesta segunda-feira (21). Ela é operada pelo Igam, emite alertas de tempo severo e dá apoio à Defesa Civil.\n\nDe 14 de setembro a 17 de dezembro, o estado teve 3.776 alertas, cerca de 40 por dia. Quase 59% saíram à noite, em fins de semana ou em feriados.\n\nEm Santa Luzia, cortada pelo Rio das Velhas, o aviso antecipado ajuda quem mora perto de córrego e encosta. Em caso de risco, ligue 199 (Defesa Civil) ou 193 (Bombeiros).\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Chuva #DefesaCivil\n\nFonte da foto: Robson Santos/Semad\nFonte da matéria: Agência Minas",
+  "foco": "-361.1px 0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-22/082600_igam.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-22/082600_igam.jpg"
  }
 ]
