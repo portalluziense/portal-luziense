@@ -6,6 +6,7 @@ ACESSOS: use só os acessos do Portal Luziense: os repositórios portalluziense/
 SISTEMA DE DENÚNCIAS: o endereço e a chave estão no texto da tarefa agendada (nunca grave aqui).
 REGRA DE COMANDOS: nunca use cd nem junte comandos; use git -C e caminhos absolutos.
 
+0. RODADA DE TESTE: se existir dados/teste.json e a hora de Brasília ainda não passou de "vale_ate", o Israel autorizou o teste mesmo de madrugada. Publique só 1 notícia de Santa Luzia (Instagram e site), com todas as regras (moldura, assunto inteiro, menos de 24 horas, sem repetir), pulando pedidos, denúncias, plantão, pendentes e outras matérias. Faça os passos 1, 2, 3, 4, 10, 11, 13 e 14. Apague dados/teste.json logo que o post sair, antes do último push. Se o --testar der ERRO, não publique nada: anote o erro exato em dados/erros.txt e envie. Se "vale_ate" já passou, apague o arquivo e faça a rodada normal.
 1. add_repo dos dois repositórios (access "push"). Clone ou atualize em /home/claude/portal-luziense e /home/claude/site-luziense (git fetch + checkout -B main origin/main). Instale: pip install --break-system-packages -q feedparser trafilatura googlenewsdecoder ftfy pillow (e, se faltar, npm i playwright e npx playwright install chromium).
 2. python3 /home/claude/portal-luziense/robo/trava.py pegar rodada-noticias --minutos 55. Se não disser PEGUEI, encerre.
 3. python3 /home/claude/portal-luziense/robo/publicar_luziense.py --testar. Se der ERRO, faça só o site nesta rodada e registre o erro.
