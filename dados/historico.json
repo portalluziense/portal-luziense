@@ -328,5 +328,19 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "13:15",
+  "id": "161358_atal",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "MG-010",
+  "titulo": "Caminhões acima do limite não poderão rodar na MG-010 em horários do Natal",
+  "titulo_orig": "DER-MG restringe tráfego de veículos de grande porte nas rodovias estaduais durante o feriado de Natal",
+  "link": "https://www.agenciaminas.mg.gov.br/noticia/der-mg-restringe-trafego-de-veiculos-de-grande-porte-nas-rodovias-estaduais-durante-o-feriado-de-natal",
+  "fonte": "www.agenciaminas.mg.gov.br",
+  "arte": "artes/2026-12-22/161358_atal.jpg",
+  "media_id": "17923041330501419"
  }
 ]
