@@ -1,6 +1,19 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "Conexão 424",
+  "titulo": "Concurso em Santa Luzia para professor de História com salário de R$ 4.578",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcTRBTDNTZ1N6SzNHV3RUcTJKdWtHemNtNmF5TVVkU2VFaS0xMVgxME1reVZWSEJ1dndfbWdkOEtWN0tFNGRuSmk0ZlI2MzVZXzh2SjkwdlR2UTJadFNwWmlIeGxsMTQzRFIxSnRPUmhCMmc0TWY0bFVscjJUaDVjUjJyU1BXSXJVeUpvMlBzcFRCUmZhdnkwazg0OGo5UFNYRFdwZ1VWUE9kU2JXRUp5ZHJTVW5mcTFtVlBPZU93?oc=5",
+  "ts": 1797952042,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "22/12 12:07"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "bhaz.com.br",
   "titulo": "Nova greve de ônibus afeta 18 linhas na Grande BH",
   "link": "https://bhaz.com.br/noticias/minas-gerais/greve-de-onibus-nova-paralisacao-afeta-18-linhas-em-brumadinho-veja-reivindicacoes/",
@@ -9,7 +22,7 @@
   "concorrente": false,
   "prio": 3,
   "ja_no_site": false,
-  "n": 0,
+  "n": 1,
   "hora": "22/12 09:54"
  },
  {
@@ -22,7 +35,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 1,
+  "n": 2,
   "hora": "22/12 09:30"
  },
  {
@@ -35,8 +48,21 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 2,
+  "n": 3,
   "hora": "22/12 08:37"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "G1",
+  "titulo": "Previsão do tempo hoje para Santa Luzia (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
+  "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPWDR2TVRDc0MzMnpFc3I4d0hFSFdFMUZtVnpzYUhYQkRxWWh3YzlaR0VxZERGck1CUDlkQW0wZTM0WVRJaFNDWVhId1lCakY1Sjh6LUZFWU1NR3ZSZU1hdWFEMkEzVWtUOGNvQUVXa0h2RjJxMk5aVHNnWU5lZkcwdmxXdk1oeFhlNUZZaFJHMG8yc1ljTHlDYXgxRnM3MlNJZWlTRzlBVkFpS3FyclgtamVOa2psVWZ0TlM0QjJNSEkwdk82X0pOb2UwN2JDQ0xXd3k2S1dOWmoweXFGWlEwNUs3UXA2Unp1Si1BZE9XMEhud0s0Y1VYOHBuLTUwdDN3X3pLalRQZXozQzRXN0NsZEg5V0RacC02dmMxSTdyeWrSAa8CQVVfeXFMTkdyUlVMcWRHanlRRU1XOFVjdHZ4V010X1FWcWluMnRmOEZ3RGFHUGgxZkI2WEdmQ2dnZmd1TW1ZNzVhYjRDMHIydVgzVmlWNnUzNEhwSlNuWG9WMHRhSVFHM05EeXc5aW5ScXRGeEtEeTNUQVh3XzA0bHZ2TUxEMGtUMVhrNy1DLUNkOHVGOXpOWlFHd0MxUXQxM2JmNWVCS0JpUUN0MWxBajhFaFVOQ3g2eTFEYVhMQ0NueHpsTmZvN1V5YzU3MjJOTTJZdFZsUGt2cFRLd0lIMGxiNm5QUXhFTEw1VDV0ZDlRS3hFQVhpSmY3M1F4UlVjWlNBRGdmYmNkZ2I5T1I2NFBvaWNGd0FfOUJ4ZE45ZWxZTlBKcElPUnNVOHJQQWxmRmFyZ0FF?oc=5",
+  "ts": 1797914278,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 4,
+  "hora": "22/12 01:37"
  },
  {
   "bloco": "rmbh",
@@ -48,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 5,
   "hora": "22/12 01:13"
  },
  {
@@ -61,33 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
-  "hora": "21/12 22:56"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Meu Preparatório",
-  "titulo": "Professor de História – PEB III de Santa Luzia (MG): 3 vagas e R$ 4.578",
-  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYlhwdmdINWxPMDF1UFJGYVVabFl3WWFZeUp2Yi1MRHR2VWtfOGV1OVFkWVZzQXF5Ul9jd3dBMmFNbDF1enZEbm8tTFJIT2p4UWZsRHlXMFBjekdEMjlqMkFmUXd0a0pubHktbWttSmRRbzdqRk5zNExTc3hxM2dhYi1rRFhvZkRsN0xEbDFKSG9UV283NXhsR2NweEtNaXZCZjRoXzB6Q0N1NF9va3ZfcEtwd3FzZ0g4NmxmWWllSnJIdUdHREtMT2VHck41YkQ3N3daejJWVGtKRUNTbWlMOGd6SVE3dw?oc=5",
-  "ts": 1797899827,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 5,
-  "hora": "21/12 21:37"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Conexão 424",
-  "titulo": "Moradores de Santa Luzia cobram rampa de acesso na Rua Guaratiba",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYTJSSG1kQW5USGhYd1FhTVBMdUlERmh0UTNpWE9ZQmVxTXEwOVI4c0ZTTG93eWpCR3I5dmVZeG9nY0VIcU16NGZkQ1IzUzJtUjh5bHFycTA3YTRJSDd1Q2VZSlBvaWlLQ21yM0d6TDFMYVJvT0ZRNlhyYlZ1aVFtZDlnVWVUSmo0UFFnUm1QMU5lU3VibFMwb29MVEdhUDBRUlVkZEZQMkp6U0F4WmRF?oc=5",
-  "ts": 1797865700,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
   "n": 6,
-  "hora": "21/12 12:08"
+  "hora": "21/12 22:56"
  }
 ]

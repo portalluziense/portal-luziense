@@ -258,5 +258,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-22/141412_eito.jpg",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "12:15",
+  "id": "141412_eito",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Ônibus alimentador de BH cai de R$ 6 para R$ 3 em janeiro; tarifa de R$ 6,25 não sobe",
+  "titulo_orig": "Passagens de ônibus em BH não terão aumento, e linhas alimentadoras caem pela metade, diz prefeito",
+  "link": "https://www.otempo.com.br/cidades/2026/12/22/passagens-de-onibus-em-bh-nao-terao-aumento-e-linhas-alimentadoras-caem-pela-metade-diz-prefeito",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-22/141412_eito.jpg",
+  "media_id": "18040874237912897"
  }
 ]
