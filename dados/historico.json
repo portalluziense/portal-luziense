@@ -356,5 +356,19 @@
   "fonte": "Prefeitura de Belo Horizonte",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "13:32",
+  "id": "161401_html",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "BH anuncia 600 ônibus novos para 2027 e quer trazer de volta quem trocou por app",
+  "titulo_orig": "BH anuncia 600 ônibus novos e aposta em recuperar passageiros",
+  "link": "https://www.em.com.br/gerais/2026/12/7558332-bh-anuncia-600-onibus-novos-e-aposta-em-recuperar-passageiros.html",
+  "fonte": "www.em.com.br",
+  "arte": "artes/2026-12-22/161401_html.jpg",
+  "media_id": "18236826706330175"
  }
 ]
