@@ -104,5 +104,19 @@
   "fonte": "Inmet e Itatiaia",
   "arte": "artes/2026-12-22/052641_a-22.jpg",
   "media_id": "18456462652135132"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "06:19",
+  "id": "091430_3",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BOM DESTINO",
+  "titulo": "Cortejo de Natal chega hoje ao Bom Destino, em Santa Luzia, a partir das 19h",
+  "titulo_orig": "Natal Iluminado de Luzia levando a magia e as atrações natalinas aos bairros de Santa Luzia",
+  "link": "https://www.correiobraziliense.com.br/turismo/2026/12/7558092-natal-iluminado-de-luzia-levando-a-magia-e-as-atracoes-natalinas-aos-bairros-de-santa-luzia.html",
+  "fonte": "Correio Braziliense",
+  "arte": "artes/2026-12-22/091430_3.jpg",
+  "media_id": "18025375433953630"
  }
 ]
