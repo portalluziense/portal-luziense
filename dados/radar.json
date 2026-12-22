@@ -1,6 +1,32 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "Portal Diário do Aço",
+  "titulo": "Diretor da ANTT garante que governo tem orçamento para desapropriações na BR-381 entre BH e Caeté",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYWhCeF9TcXYyMWppajF2Z0V2TVBPYVBlSVVhZmdrMkMyb1FsSVZaU3YwNWpINHhkVTBrcnV3TlZFOFJYalJsWmFpeDFaMTFSTlQ0Ti1qeFpwY0gteDA1cEZvc0swczZsak83MjhoSEhmbFY0Z1gtUVBFV0Y5VS1IQUN2Z3l5cjdfd3FBWUt2QmNmSlFhWTE2TU4wMGxlMG5YdHU0M0oxaGk5TVlyUzZqQnZZVmpOQnBuVjhvV2VBYmlDa004OHJGR2JfWU5jS1RnUUw0NHhaSGQzeXM?oc=5",
+  "ts": 1797962880,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "22/12 15:08"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "BH 24 Horas",
+  "titulo": "Abordagem a Hilux com placas clonadas termina com colisão em viatura e apreensão de drogas em Santa Luzia",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTXd2eVVVMHpUQnhIT2JuSkZYU2VGOFNGLXAxR0NvaVJhRFJpYWRVVGFvdDFlazhpNkVVQjRsYzlTR2NnUFdoZFU0NlJhLV9EVl9JYWVuS1ZORnpkczZnVm9UNWhPaHFxZXpud2dLQ0VmX3g4ZUc0bVlEbmY2bVRncFR3a0VqVU43T2ZVN1EtckswbUJTMEd3Y3BnN095ZEV4QklPMGFqbk5ad29ZN203eGwxS1RTQ2ZmcWhaTmZ3U1BpTHM3b1pOam9meVJxTjRxRE1lR2VCMUdscWhj?oc=5",
+  "ts": 1797961786,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 1,
+  "hora": "22/12 14:49"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Conexão 424",
   "titulo": "Concurso em Santa Luzia para professor de História com salário de R$ 4.578",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcTRBTDNTZ1N6SzNHV3RUcTJKdWtHemNtNmF5TVVkU2VFaS0xMVgxME1reVZWSEJ1dndfbWdkOEtWN0tFNGRuSmk0ZlI2MzVZXzh2SjkwdlR2UTJadFNwWmlIeGxsMTQzRFIxSnRPUmhCMmc0TWY0bFVscjJUaDVjUjJyU1BXSXJVeUpvMlBzcFRCUmZhdnkwazg0OGo5UFNYRFdwZ1VWUE9kU2JXRUp5ZHJTVW5mcTFtVlBPZU93?oc=5",
@@ -9,7 +35,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 0,
+  "n": 2,
   "hora": "22/12 12:07"
  },
  {
@@ -22,7 +48,7 @@
   "concorrente": false,
   "prio": 3,
   "ja_no_site": false,
-  "n": 1,
+  "n": 3,
   "hora": "22/12 09:54"
  },
  {
@@ -35,8 +61,21 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 2,
+  "n": 4,
   "hora": "22/12 09:30"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "ES Hoje",
+  "titulo": "Farol Santa Luzia reabre para visitação na véspera de Natal",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51NG9DVkhLcnBfSk5Cb0tkOFBtNlI2d0JXUzV2dFo4d3dlQ2lIUTUxeGFrWlRoSS1LZGg3ZlBxZ0JQcWxXWUhFS3UzSHBiSDZvUmlxcFRaTkhEbU9hSGN6M1Q5YWZHaXhGdGQ5anA5eFljdw?oc=5",
+  "ts": 1797939441,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 5,
+  "hora": "22/12 08:37"
  },
  {
   "bloco": "rmbh",
@@ -48,7 +87,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 3,
+  "n": 6,
   "hora": "22/12 08:37"
  },
  {
@@ -61,7 +100,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 7,
   "hora": "22/12 01:37"
  },
  {
@@ -74,7 +113,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 8,
   "hora": "22/12 01:13"
  },
  {
@@ -87,7 +126,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 6,
+  "n": 9,
   "hora": "21/12 22:56"
  }
 ]
