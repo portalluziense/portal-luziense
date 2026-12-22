@@ -1,6 +1,32 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "Campo Grande News",
+  "titulo": "Macaco morre eletrocutado e corpo fica pendurado em fiação no Vespasiano Martins",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMFdWMXEwU0Z3UU1fdWd2NC1XRGdsYmtqU2t1bm56QWFreHpwaVlwTEtSU1BKQzZMYjJQZTdLSUkyTlhMQktVS0tyRWxwUk1ndG5oQ2RHanoxWHBNUzltYWJDaEw4aDVVQmlsby1yQ0JpS3Q5cC1tamwxV0I2NHMwaUhZdjhwUTRoc2cwY1JuODQyczNDLU00U1UzSlJIb2h6UmU3enNUX1BBMjdYdUlIYzRYNTQ3QkJoU0RBUW1qT1ZPRmdHVV9ZY21Yaw?oc=5",
+  "ts": 1797964260,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "22/12 15:31"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Por Dentro de Tudo",
+  "titulo": "Hilux clonada bate em viatura da PM em Santa Luzia e dois acabam detidos com drogas e revólver",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeEM2aHY5Z0VyYUY2ejZKMDBYN2VIcjdSX29sdzlvblYzcmI4OU9HWW5ydUJoeWkzUVdMc2hlSGd1ajNpa0xJbFlIcFpvMERGb09kUkVjZ2VZN05FSXJJZ0ptQ19RdTA0NFRYdEF0YVgyQV96Uk9HcTZTY200bVRERTNjdXotdTNqU3drTVBkMEs0Y28wYWRacHlUVXoxaXh5cGhyZ1dHMzU2R0NISnI0LVBMWmtwUUNISThGVGFBamxIVWZx?oc=5",
+  "ts": 1797963000,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 1,
+  "hora": "22/12 15:10"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Portal Diário do Aço",
   "titulo": "Diretor da ANTT garante que governo tem orçamento para desapropriações na BR-381 entre BH e Caeté",
   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYWhCeF9TcXYyMWppajF2Z0V2TVBPYVBlSVVhZmdrMkMyb1FsSVZaU3YwNWpINHhkVTBrcnV3TlZFOFJYalJsWmFpeDFaMTFSTlQ0Ti1qeFpwY0gteDA1cEZvc0swczZsak83MjhoSEhmbFY0Z1gtUVBFV0Y5VS1IQUN2Z3l5cjdfd3FBWUt2QmNmSlFhWTE2TU4wMGxlMG5YdHU0M0oxaGk5TVlyUzZqQnZZVmpOQnBuVjhvV2VBYmlDa004OHJGR2JfWU5jS1RnUUw0NHhaSGQzeXM?oc=5",
@@ -9,7 +35,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 0,
+  "n": 2,
   "hora": "22/12 15:08"
  },
  {
@@ -22,8 +48,34 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 1,
+  "n": 3,
   "hora": "22/12 14:49"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "AdoroCinema",
+  "titulo": "Angry Birds 3: O Filme: Programação e Sessões Taquaraçu de Minas",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRkw3NXdLWFdBRGxzOGJSbWJaRWxPQV9QOFlGZHBsTUZ5WFh2bHRqWVNCUUU5TDlmZ0Rob1hWV3p3SjIxS0w3UmJlZU8tSVFpWVJvVDRqWHdPSGZHQ256azVweE5IcV9PUmNsOXBSZE1DeHptVWhEcG8tYkJoTzZqOTVqLWZ6X0k?oc=5",
+  "ts": 1797961147,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 4,
+  "hora": "22/12 14:39"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Jornal Diário do Povo",
+  "titulo": "Guaraciaba do Norte inaugura brinquedopraça em Santa Luzia",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOejdXYldZTVEzbFFZRHJQTnNGT3JPLVBndS1UcDI3eVNPZHhGQzU1bHN4WmJFYmNacFVQanR0S0hKcnQyYTdvcnlhOUdxUkxtVWdXUFJlX2U5QWJzWEN3WDFqT2trbUNLUzZDZGlmYTNSbHJRaXU2R0dqejJ4NnlkYjdlM1Z1cUIxdkRZc0k4SnZ5M2xXdUJMSVNfblFUdlRhbVgw?oc=5",
+  "ts": 1797960900,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 5,
+  "hora": "22/12 14:35"
  },
  {
   "bloco": "rmbh",
@@ -35,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 2,
+  "n": 6,
   "hora": "22/12 12:07"
  },
  {
@@ -48,8 +100,21 @@
   "concorrente": false,
   "prio": 3,
   "ja_no_site": false,
-  "n": 3,
+  "n": 7,
   "hora": "22/12 09:54"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Valença Agora -",
+  "titulo": "Escolinha de Futebol Santa Luzia celebra 15 anos com encerramento da etapa esportiva de 2026 - Valença Agora -",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yWnhsemluZG5IZ1FUVDA2anZvV2I4YVNUUUI2M3VFV1BCYXJvOHJnN2d3YkxUVXdIMzY2MFRYLUZodDVBYzdyTER1blVJN0tOSGFLb3B1d3hxbTF1RXU3Njhfb1ZBbjJYQ01mUWdBMjRWVWJQQldmQVp1RTlXYlk?oc=5",
+  "ts": 1797942769,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 8,
+  "hora": "22/12 09:32"
  },
  {
   "bloco": "rmbh",
@@ -61,7 +126,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 4,
+  "n": 9,
   "hora": "22/12 09:30"
  },
  {
@@ -74,7 +139,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 10,
   "hora": "22/12 08:37"
  },
  {
@@ -87,7 +152,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 6,
+  "n": 11,
   "hora": "22/12 08:37"
  },
  {
@@ -100,7 +165,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 7,
+  "n": 12,
   "hora": "22/12 01:37"
  },
  {
@@ -113,7 +178,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 8,
+  "n": 13,
   "hora": "22/12 01:13"
  },
  {
@@ -126,7 +191,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 9,
+  "n": 14,
   "hora": "21/12 22:56"
  }
 ]
