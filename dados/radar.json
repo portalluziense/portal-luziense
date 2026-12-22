@@ -1,6 +1,58 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "G1",
+  "titulo": "Previsão do tempo hoje para Taquaraçu de Minas (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+  "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOeHpmaWd1c3RfeHI5UTlWX3pvVVdINkdDWXFCVGtjVlZpQUFGYjRDeXFqdDVfLTJYazYxNWUwZ28ycDFDaklqZ3hIckFBTVZ4cEp3cGEzcWY5ZjZDaUlwa1ZJV2xGOFJpdG5YcFdFTUFyNl9lYjdaUVhWTTNUbHM3SzNENUFDbWdQamR2U2w3Y1o4bF91cWRVUExXMWxHblhNVDVCYXVMOVZKclJfRHkwQkZsWHVoNWJlbm9wMUlhelYtTWZhLWVkSEZYR2E5ampINTN4WmpBUjR3Tll6WEVNbkhmWWpOUWQ0ckN6VkNWRTZoMXJRQmtwa1hBMm5jdzg2dDRORFJ1T0ZBU1Vfd3U2SkdGN3RpZGpGWnFOX0hDY0Q1WG5kOWlmUmlPa3I3bVFRR0VtX0wyUWtiZlnSAcoCQVVfeXFMT2lBdi03OEFiWXVwYnRjR2VHc25vV0U2aHZmUkI2cnhGUDBzaVQ4VERIeGhQeURaMjFBczdIUDBCWjhkNWZkb0dJX2t4NTcxelZMbkVhckMtZmprejB5dDVkZmVYbGJFYkVuanZTZTNLNVN1UGxIZ0ZsWDhlcmhMMkU1czdtd0dJbjRBeW0wb2FTa1hONWgyMF9qa3R5VGtYQ1J1QW9ZcW04OEZXTmNaQ2dWOC1KWjZ1UFkwU3cxTTJPNDNnN0xBMkRsaUhHR3gtN2Vhb2ItcEhNM2doeDN1VkYxeml4b0Mta0k1MnVadzZCam92Q0JlblZUVUxXY2FZc3l3Y0kyZko4cFZ2YThIeEV6TzFvUnFhaWZENHIwUHVpS0pEUFpfdmdWYy1mWWhWWUFudzZoejVBNU5jUTBrTzhodW0wX1hjZkN3?oc=5",
+  "ts": 1797915135,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "22/12 01:52"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Monster Concursos",
+  "titulo": "Processo seletivo SME Santa Luzia: 7 vagas para gestor",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb1UzRWtUc092WHJobXd3UDJtb0twaGx3Nm84aFNCdUEzY3JXZ1diSTJlMTBCNk9pRHUyTk9QR3dRelhsRUVOZmRzVGdtNjZBbFRmR25hdkpvMmllR2x5ZFE0TnAtS0dFc0MtMERkc29UVGZKWE5OLU1LV1BmMXJ6U0xQZXBRblc0QzE3c2RwU0dSUXJBSnNEa0tDWQ?oc=5",
+  "ts": 1797912820,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 1,
+  "hora": "22/12 01:13"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Conexão 424",
+  "titulo": "PM fecha ponto de tráfico e apreende drogas em Santa Luzia",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOVdWVUwzc2ZIRlI0TzhkeW1hd2F0NFZrVWFrTlhYQ2NqZi1ia0FiMC00ZUNDR1k0aVBDWEZDbElER2Y2NHlZUTU1Y2JEbjJNYTBBdFMzdkhBcVNLUGR6anZTN0txTlU5TWtfVkRLc2ticW1ITzYzRHFrM1Y2NDFvWFd6NUF6aFJWZEs4c2dKNVhMbzkwQjBsZ2lWNlJQYTF2ZjRLR0NYWXJyaVlTM2hPeHZnNmsxa1g5SGc?oc=5",
+  "ts": 1797908980,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 2,
+  "hora": "22/12 00:09"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Crusoé",
+  "titulo": "A partir de Caeté, 12 km de terra e 1 km de trilha levam ao poço azulado da Cachoeira Santo Antônio entre paredões vermelhos",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iUGRGaE1aTTMwa1J2bzFLZzduaDAtd2hKSnhtcEtmSW1BVG5DaFFMY0w4VkJXWjJjTTJ6NzdkRmIwckMwbEtJTkg3SjFkQ01jaXFQWGZUZklKOEtYREh1UTdvQnVya296djZaNzd3UWpUVmRVMGQxUmx3?oc=5",
+  "ts": 1797900720,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 3,
+  "hora": "21/12 21:52"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Meu Preparatório",
   "titulo": "Professor de História – PEB III de Santa Luzia (MG): 3 vagas e R$ 4.578",
   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYlhwdmdINWxPMDF1UFJGYVVabFl3WWFZeUp2Yi1MRHR2VWtfOGV1OVFkWVZzQXF5Ul9jd3dBMmFNbDF1enZEbm8tTFJIT2p4UWZsRHlXMFBjekdEMjlqMkFmUXd0a0pubHktbWttSmRRbzdqRk5zNExTc3hxM2dhYi1rRFhvZkRsN0xEbDFKSG9UV283NXhsR2NweEtNaXZCZjRoXzB6Q0N1NF9va3ZfcEtwd3FzZ0g4NmxmWWllSnJIdUdHREtMT2VHck41YkQ3N3daejJWVGtKRUNTbWlMOGd6SVE3dw?oc=5",
@@ -9,7 +61,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 0,
+  "n": 4,
   "hora": "21/12 21:37"
  },
  {
@@ -22,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 1,
+  "n": 5,
   "hora": "21/12 20:08"
  },
  {
@@ -35,7 +87,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 2,
+  "n": 6,
   "hora": "21/12 20:00"
  },
  {
@@ -48,7 +100,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 7,
   "hora": "21/12 19:54"
  },
  {
@@ -61,7 +113,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 8,
   "hora": "21/12 19:47"
  },
  {
@@ -74,47 +126,8 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 5,
+  "n": 9,
   "hora": "21/12 19:20"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Hoje em Dia",
-  "titulo": "Fim da greve de ônibus: rodoviários de BH aceitam acordo salarial com as empresas",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUTNWakhOUzFkbmpDZnlsUzJ2QndmNkVhTkhrdU9qbnVuUDlkell5Qk1yNFBLdEw4d2tMazM4RmE3R3RhRjhmeVhtUUwta24tNU4xX2k4OE9zbTZ2dkc3eG5YUDFvcUdVR0tmTGtoT1VNWGw4cWg1UG1kNTIwQ0R0aFkzUFhxTUFjX0lTUDYzV2c3WnBxUmwtSWJUUjNXd3cwbzh2dHAzRUpYTzROal9tWndXRFJiYXJlQ1RxcVd1Y0owM0U?oc=5",
-  "ts": 1797885420,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 3,
-  "ja_no_site": false,
-  "n": 6,
-  "hora": "21/12 17:37"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "R7",
-  "titulo": "Temporal em Sabará (MG) deixa delegacia e moradores sem energia",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPd2VUY2Y4TDhwTllOUlI4bU1WX3p1RXVXLVdaYWt5dElXX1FDM1p5c1RoN2xuWWlSRjItdDZMb0ZiTWFRTVdFZ0NhVExMNnBZQ1dHNDRqMnZlZmV4WWhVamJZRTBCbGM0ZTl5VERCMzRNUTd6RGw1WTFTdTJHNlFUWXJXVUZDUFlhRGN1REVHeXFUR2ZTTTFfQzFwSHFyS1lSdUUxemRiY2dWTkNFUTVrT0Y0ODM0YldpLXVrMkhQNWxicVVxck9jUWlVaw?oc=5",
-  "ts": 1797882842,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 7,
-  "hora": "21/12 16:54"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "BH 24 Horas",
-  "titulo": "Acidente entre carro e moto deixa um morto e uma mulher gravemente ferida na MG-10, em BH",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcHlNNlU5bWZkTWoxSjFfYUpVVm43UWpBVDhCbk1RQ2l0SGR5MVR0b1NwU1I5c2FOQ19GQ2h6Znk5Wi1LMnFlcklnc2lvMlNDdEl6SEFfQU52X1hjNDBuS3Rod1YtTUdWLXNHd0lrQjl6TWRxcFVwdTM2TG5xQ2pNVzZfWklZWjd3MlUyS0Q2NWpBbFJFNEQ4cVFid3NVU3FqaDhqdVc0TEI3UUNqT1JZVHZPcE14b2JMcU5GTDFOeU50VXQy?oc=5",
-  "ts": 1797876321,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 8,
-  "hora": "21/12 15:05"
  },
  {
   "bloco": "rmbh",
@@ -126,33 +139,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 9,
-  "hora": "21/12 12:08"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "G1",
-  "titulo": "Previsão do tempo hoje para Santa Luzia (MG): Sol o dia todo; pancadas de chuva de manhã e à noite",
-  "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOcjdlUDEtX0VFMmxaa3o1X1phU1NFaW93aE5rMXpRZjJGbHBmcGt4MXl1UktqZkI0YU80Y3phbG5kOEZvdTJBT094SXp1bVplUDRCN0ppTUF5aTVJRVJ5cE8yMzQxTkxvQ3FfLTUwZUtNaWVFWlNuWUhHR2oyWlNnTnhjLUg2VGp5SjRTQ0VVeURwcms2dnQtbjk3clpUQ2dUYlRzSDhyNnJMRnFXM3o0eVVQT3FsVEhocktmWl9oUmdSbHVQYXFmUzUyVVVvOGVfOXVFc0MwNWZrSDRlWWFkYmFMdkhSempnMFc2ZGVqSllyWU1ualVkNUZfVTYwUV9zMWZXQkJuY0tHTkdobXNBYlFZRW1fSGJXZm43QlJTVjNheGRL0gGzAkFVX3lxTE42dnB5THVtZ1hpektmUUFmMDc5VmR0T0ZhZmpqbVFtbGVobzZEUDRNYjdIWDhncWV1SGRCTV9Sa1dvLU5odlRVUGR4d2hhM2ZTVE1SYXdnSndfZ21LWVlWQ2tUa3drb2ZXRHNXaFF0X19mTEF4Y0VHbkJVMXRpV2JhT291elR2OFpYaHJ2b1NXMGxVXzdLY3VpNzhONDFNTHE1ZEV2cWR3cDJnOG9qLUdJRllKRHJPbUtlcGtjdkxyZlN6SDkxNmY1d2ZJcDY2Nlp5UTRhZ1NrNlNHa0FNTHVBMjZZUWdUbjRob2hKb3FNb29DZnBvUEkxamVZWGdKelR4YzU3aDBzU0ltQ092QUZWazY1blVHTl9nN1RyUENNaHJuQTg0bjhsOG1PempHOEp1T2c?oc=5",
-  "ts": 1797828586,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
   "n": 10,
-  "hora": "21/12 01:49"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "G1",
-  "titulo": "Previsão do tempo hoje para Santa Luzia (BA): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
-  "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxObDdhcG1zd3ZsV3lHRFozTXFzN05FUGp5WHhzQXB5Z3NkdTRReWQwU2pmRUZVdW1UNkg4b1FhWFRTSUlzbFZEMXFHX1FmbkdCZUIyR3pvMG15QkZVMkFVT04xV01nX3RnQjVoTUo0SVhNenlkd0NZNkhKeU4tMzNIOEl0TXlWNXRYdWtVSWtwdzgxbWRiSWRNcVloRk1faWVfeTBNVlRRYXd3WmFMcGw0d01IUUhwTDM1ZF93TkMyelE1VFdCY3gtVXhhOVdjNnBKVlFxRW96b2lXVzF5ZVR5ajZ5bjhWa1dvckdSTUpVVG1jZHZzc2xxYm1Oa2FfYkdzZkZLaENuMTBVcHhfcXBzZ1dtN01UYVNUT0huRklQbzl5U2JkcERNOGk2VkFxZ9IBvAJBVV95cUxPbWRBa2pOWFlPOFpWaVNDZ3JXM200RDk2blhPR0gxUUdrRktPZ0VsT05Tb1NoaEVVdGdqVERlYXh4aXlfUndvVW9pY3ZPVUw0R192cnR1QkdLZHFiVVA2SEZaTmJKelh1c0gteXB0M2F3SGVnWGVTWUs0SG1fMFhhWlVocHdLY29Ydzc2UktKZjBJb1ZaUFExQW5Tc0x5R3ZwTE9kZk1aT1YtZndvUnNQZU5oVmJ5cjlNWHdpdUFNN1p0RWVsN1dHSVl3eGRVTVAxR3lNZlRWSjFYRkdlWUY3YnJab1AyNFFTVGs5NTBzaEpiOGhrQUtIbkVrYmRiT1h0MV9NOXg0ajVUQkR3UlRqSnJSbVBFY09BNWUyOUlDSlNod1FSY2dZUmJLbk45ajlKZnpENGdic2VMMDdC?oc=5",
-  "ts": 1797827855,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 11,
-  "hora": "21/12 01:37"
+  "hora": "21/12 12:08"
  }
 ]
