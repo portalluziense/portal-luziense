@@ -71,5 +71,33 @@
   "so_site": true,
   "portal": "luziense",
   "ed": "BELO HORIZONTE"
+ },
+ {
+  "link": "https://teclemidia.com/2026/12/22/farmacias-de-minas-estaduais-nao-abrem-nas-vesperas-de-natal-e-ano-novo/",
+  "titulo": "Farmácia de Minas não abre no Natal e no Ano-Novo; veja os 4 dias sem atendimento",
+  "fonte": "Secretaria de Estado de Saúde de Minas Gerais",
+  "bloco": "rmbh",
+  "concorrente": false,
+  "gnews": false,
+  "titulo_orig": "Farmácias de Minas estaduais não abrem nas vésperas de Natal e Ano Novo | Tecle Mídia",
+  "img": "https://teclemidia.com/wp-content/uploads/2026/12/farmacias-22dez-1200x675-1.jpg",
+  "texto": "As unidades estaduais da Farmácia de Minas não terão atendimento nesta quinta (24) e na sexta-feira (25), segundo a Secretaria de Estado de Saúde de Minas Gerais (SES-MG). A pausa se repete na quinta-feira (31) e na sexta-feira, 1º de janeiro.\nQuem tinha retirada de medicamento prevista para uma dessas datas deve confirmar com a unidade em que costuma ser atendido quando poderá buscar o item. O comunicado estadual informa os quatro dias de suspensão, mas não detalha horários ou eventuais agendamentos de cada unidade nos demais dias.\nO aviso se refere às unidades estaduais da Farmácia de Minas. Para farmácias administradas por prefeituras, é necessário verificar a programação municipal. A informação está no comunicado da SES-MG.",
+  "credito_foto": "Atendimento da Farmácia de Minas em Belo Horizonte, em foto de arquivo. Foto: Fábio Marchetto/SES-MG.",
+  "id": "171509_ovo",
+  "foto": "fotos/171509_ovo.jpg",
+  "portal": "luziense",
+  "ed": "MINAS GERAIS",
+  "assunto": [
+   0.465,
+   0.29,
+   0.645,
+   0.54
+  ],
+  "legenda": "💊 Pega remédio na Farmácia de Minas? Programe-se: as unidades estaduais ficam fechadas em 4 dias neste fim de ano.\n\nA Secretaria de Estado de Saúde informa que não haverá atendimento em 24 e 25 de dezembro (quinta e sexta), nem em 31 de dezembro e 1º de janeiro (quinta e sexta da semana seguinte), por causa dos feriados e pontos facultativos.\n\nQuem precisa retirar medicamento antes do Natal tem até esta quarta-feira (23). Se a sua retirada estava marcada para um desses dias, confirme a nova data com a unidade em que você é atendido.\n\nO aviso vale só para as unidades estaduais. As farmácias das prefeituras, inclusive em Santa Luzia, podem ter horário próprio: confira antes de sair de casa.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #FarmáciaDeMinas #Saúde\n\nFonte da foto: Fábio Marchetto/SES-MG (arquivo)\nFonte da matéria: Secretaria de Estado de Saúde de Minas Gerais e Tecle Mídia",
+  "foco": "-792.0px 0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-22/171509_ovo.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-22/171509_ovo.jpg"
  }
 ]
