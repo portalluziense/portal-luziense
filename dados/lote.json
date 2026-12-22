@@ -57,9 +57,9 @@
  },
  {
   "link": "https://prefeitura.pbh.gov.br/noticias/operacao-especial-intensifica-monitoramento-de-transito-e-transporte-nas-areas-comerciais",
-  "titulo": "",
-  "fonte": "prefeitura.pbh.gov.br",
-  "bloco": "?",
+  "titulo": "BHTrans reforça trânsito em shoppings e centros comerciais de BH no fim de ano",
+  "fonte": "Prefeitura de Belo Horizonte",
+  "bloco": "rmbh",
   "concorrente": false,
   "gnews": false,
   "titulo_orig": "Operação especial intensifica monitoramento de trânsito e transporte nas áreas comerciais de BH",
@@ -68,6 +68,8 @@
   "credito_foto": "",
   "id": "161404_iais",
   "foto": "fotos/161404_iais.jpg",
-  "so_site": true
+  "so_site": true,
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE"
  }
 ]
