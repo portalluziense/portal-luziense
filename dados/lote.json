@@ -1,30 +1,27 @@
 [
  {
-  "id": "183400_israel_2",
+  "id": "201700_israel",
   "portal": "luziense",
   "ed": "SANTA LUZIA",
-  "titulo": "Urgente: influenciador Felipe Catira é socorrido em estado gravíssimo em Santa Luzia",
-  "titulo_orig": "Urgente: influenciador Felipe Catira é socorrido em estado gravíssimo em Santa Luzia",
+  "titulo": "Atualização: Felipe Catira está vivo e em estado crítico, dizem fontes do hospital",
+  "titulo_orig": "Atualização: Felipe Catira está vivo e em estado crítico, dizem fontes do hospital",
   "bloco": "rmbh",
-  "foto": "fotos/183400_israel_2.jpg",
+  "foto": "fotos/201700_israel.jpg",
   "assunto": [
-   0.27,
-   0.14,
-   0.66,
-   0.45
+   0.23,
+   0.115,
+   0.74,
+   0.62
   ],
   "fonte": "Portal Luziense",
   "link": "",
-  "texto": "O influenciador luziense Felipe Catira deu entrada em estado gravíssimo no Hospital Madalena, em Santa Luzia, na tarde desta terça-feira (22). Segundo as informações recebidas pelo Portal Luziense, ele tem um ferimento a bala na cabeça.\n\nPor causa da gravidade, Felipe precisou ser transferido pelo helicóptero Pegasus, da Polícia Militar.\n\nAs circunstâncias do ocorrido ainda não foram divulgadas.\n\nEsta matéria será atualizada assim que houver novas informações.",
-  "legenda": "🚨 URGENTE | O influenciador luziense Felipe Catira deu entrada na tarde desta terça-feira (22) no Hospital Madalena, em Santa Luzia, em estado gravíssimo, com um ferimento a bala na cabeça.\n\nEle precisou ser transferido pelo helicóptero Pegasus, da Polícia Militar.\n\nAs circunstâncias do ocorrido ainda não foram divulgadas. Mais informações em breve.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Urgente\n\nFoto: Redes sociais",
+  "texto": "🚨 ATUALIZAÇÃO | O influenciador luziense Felipe Catira está vivo e em estado crítico, segundo informações de dentro do hospital onde ele está sendo atendido.\n\nDe acordo com essas informações, os sinais vitais dele estão estáveis. A bala atravessou a cabeça, houve perda de massa encefálica, e ele vai passar por uma tomografia.\n\nAinda não é possível afirmar mais sobre o estado de saúde. As informações não são de boletim médico oficial, e as circunstâncias do ocorrido ainda não foram divulgadas.\n\nMais informações em breve em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Urgente\n\nFoto: Redes sociais",
+  "legenda": "🚨 ATUALIZAÇÃO | O influenciador luziense Felipe Catira está vivo e em estado crítico, segundo informações de dentro do hospital onde ele está sendo atendido.\n\nDe acordo com essas informações, os sinais vitais dele estão estáveis. A bala atravessou a cabeça, houve perda de massa encefálica, e ele vai passar por uma tomografia.\n\nAinda não é possível afirmar mais sobre o estado de saúde. As informações não são de boletim médico oficial, e as circunstâncias do ocorrido ainda não foram divulgadas.\n\nMais informações em breve em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Urgente\n\nFoto: Redes sociais",
   "credito_foto": "Redes sociais",
+  "foco": "0.0px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-22/183400_israel_2.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-22/183400_israel_2.jpg",
-  "urgente": true,
-  "site_publicado": true,
-  "instrucao": "URGENTE, pedido direto do Israel em 22/12/2026 18h34. Arte e legenda PRONTAS e conferidas: publicar no Instagram como o PRIMEIRO passo depois da trava e do --testar, sem refazer arte, texto ou título. O site já foi publicado. Depois: historico.py, tirar deste arquivo e push.",
-  "foco": "0.0px 0.0px"
+  "arte": "artes/2026-12-22/201700_israel.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-22/201700_israel.jpg"
  }
 ]
