@@ -1,6 +1,32 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "bhaz.com.br",
+  "titulo": "Nova greve de ônibus afeta 18 linhas na Grande BH",
+  "link": "https://bhaz.com.br/noticias/minas-gerais/greve-de-onibus-nova-paralisacao-afeta-18-linhas-em-brumadinho-veja-reivindicacoes/",
+  "ts": 1797944048,
+  "gnews": false,
+  "concorrente": false,
+  "prio": 3,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "22/12 09:54"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Por Dentro de Minas",
+  "titulo": "Pedestre morre atropelado por carreta na BR-381, na Grande BH",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONmpZbmZxemZnQWZKcmFBSHRCS292OU5SSG90RFQ3YVpXZ2FNUmFvWU8za0trRmhEdlJOQ2RpaVZpRmJpTXdNUWFCZkNGLW0yV0QyNkRNbU02SWFULWc2aG00MW1lV0FmNWVRbTVxUkVOUlZHaXhqYktLNkRyZjJYUDVZZ2k3enJGT3VTOGlCNEJNcWxrTDdOXzljOWFtRzJBN2NGTUVRSThfY2dNZEZ2RGR3SXB0cXdU?oc=5",
+  "ts": 1797942649,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 1,
+  "hora": "22/12 09:30"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Por Dentro de Tudo",
   "titulo": "Matrícula prorrogada até 8 de janeiro: Trilhas de Futuro tem vagas em Pedro Leopoldo, Sete Lagoas e Vespasiano",
   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZGxpcFVNVXlpNmk5Nm9fTFBXQXN5WFBNcGMyT285a2VLTG1KUXl2WnFPelE0UnhKdHNaTXpyODczUU1HV28waGFsQVZSR2pFYjJFZmtHR0pBQTQtSnpBYmRFM1ZROFBtWlUzcHNCVUZuUUZBT2FNRi1mTk9oV3MtSXFRa0o5N1FlT2J0eG5CcjVUYWRYbmtad3prSkpnYXlpaUZmbkpZWldEZFFXbWJmaDVhTHlGZDVrSEpOR1dlcXhFX01SUzAzUGNnTUtQRnZ4ZWVHYXhtcw?oc=5",
@@ -9,34 +35,8 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 0,
-  "hora": "22/12 08:37"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Rádio Itatiaia",
-  "titulo": "Pedestre morre atropelado na BR-381, em Betim, na Grande BH",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTEJZRGJIYzdNcXM5WUFCQ1k2MVlyOGx5Nlg4dDl6N19MZzB2d2ZjSmlERVZXcW9hWmN1b2RDMG5sSXFhX3poZmotOWRocTQwd3NiZ2VsQ1FnSmFYNjRKRDVGZkRJRDBxbU51dThkdURzNFdncGVhQzF1UzZXal82bE9SRklaZjJFOG00T2MtWWJwd1dBNzFfc0hPYXkwMjdDWnc2cG5nYw?oc=5",
-  "ts": 1797939128,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 1,
-  "hora": "22/12 08:32"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "G1",
-  "titulo": "Previsão do tempo hoje para Taquaraçu de Minas (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-  "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOeHpmaWd1c3RfeHI5UTlWX3pvVVdINkdDWXFCVGtjVlZpQUFGYjRDeXFqdDVfLTJYazYxNWUwZ28ycDFDaklqZ3hIckFBTVZ4cEp3cGEzcWY5ZjZDaUlwa1ZJV2xGOFJpdG5YcFdFTUFyNl9lYjdaUVhWTTNUbHM3SzNENUFDbWdQamR2U2w3Y1o4bF91cWRVUExXMWxHblhNVDVCYXVMOVZKclJfRHkwQkZsWHVoNWJlbm9wMUlhelYtTWZhLWVkSEZYR2E5ampINTN4WmpBUjR3Tll6WEVNbkhmWWpOUWQ0ckN6VkNWRTZoMXJRQmtwa1hBMm5jdzg2dDRORFJ1T0ZBU1Vfd3U2SkdGN3RpZGpGWnFOX0hDY0Q1WG5kOWlmUmlPa3I3bVFRR0VtX0wyUWtiZlnSAcoCQVVfeXFMT2lBdi03OEFiWXVwYnRjR2VHc25vV0U2aHZmUkI2cnhGUDBzaVQ4VERIeGhQeURaMjFBczdIUDBCWjhkNWZkb0dJX2t4NTcxelZMbkVhckMtZmprejB5dDVkZmVYbGJFYkVuanZTZTNLNVN1UGxIZ0ZsWDhlcmhMMkU1czdtd0dJbjRBeW0wb2FTa1hONWgyMF9qa3R5VGtYQ1J1QW9ZcW04OEZXTmNaQ2dWOC1KWjZ1UFkwU3cxTTJPNDNnN0xBMkRsaUhHR3gtN2Vhb2ItcEhNM2doeDN1VkYxeml4b0Mta0k1MnVadzZCam92Q0JlblZUVUxXY2FZc3l3Y0kyZko4cFZ2YThIeEV6TzFvUnFhaWZENHIwUHVpS0pEUFpfdmdWYy1mWWhWWUFudzZoejVBNU5jUTBrTzhodW0wX1hjZkN3?oc=5",
-  "ts": 1797915135,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
   "n": 2,
-  "hora": "22/12 01:52"
+  "hora": "22/12 08:37"
  },
  {
   "bloco": "rmbh",
@@ -53,19 +53,6 @@
  },
  {
   "bloco": "rmbh",
-  "fonte": "CBN Amazônia",
-  "titulo": "JOSUÉ GOMES, Vereador 2008 em Santa Luzia",
-  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WLWNRSmQyWHFpRFZtSDNsV2N0U0Q2dklheXNMemdSS1JHT0I1U1lXcUhnSmpVRi1tZ01FY1FUSzlNaU5UbkZ1X2FDQ2xpWVcxMkJZd1JZVllTLWt3ZHc3SmtoNm16SXdtNlM1U2pDNlE2UTQ?oc=5",
-  "ts": 1797904614,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 4,
-  "hora": "21/12 22:56"
- },
- {
-  "bloco": "rmbh",
   "fonte": "Meu Preparatório",
   "titulo": "Professor de História – PEB III de Santa Luzia (MG): 3 vagas e R$ 4.578",
   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYlhwdmdINWxPMDF1UFJGYVVabFl3WWFZeUp2Yi1MRHR2VWtfOGV1OVFkWVZzQXF5Ul9jd3dBMmFNbDF1enZEbm8tTFJIT2p4UWZsRHlXMFBjekdEMjlqMkFmUXd0a0pubHktbWttSmRRbzdqRk5zNExTc3hxM2dhYi1rRFhvZkRsN0xEbDFKSG9UV283NXhsR2NweEtNaXZCZjRoXzB6Q0N1NF9va3ZfcEtwd3FzZ0g4NmxmWWllSnJIdUdHREtMT2VHck41YkQ3N3daejJWVGtKRUNTbWlMOGd6SVE3dw?oc=5",
@@ -74,7 +61,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 4,
   "hora": "21/12 21:37"
  },
  {
@@ -87,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 6,
+  "n": 5,
   "hora": "21/12 12:08"
  }
 ]
