@@ -28,3 +28,6 @@
 2026-12-21 20:33:19 trava rodada-noticias: push interno falhou (trava 19h vencida 20h20); trava gravada local p/ publicacao pelo helper
 2026-12-21 20:33:19 denuncias sem acesso seguro (conector custom.luziense-denuncias nao configurado)
 2026-12-21 20:33:19 222745_ivo greve: arte/texto prontos da rodada 19h sem registro de publicacao; feed conferido sem o post, retomando nesta rodada
+2026-12-21 22:30:00 trava rodada-noticias: push interno falhou; trava gravada local e publicada pelo helper; rodada em modo aprovacao do dono, nada publicado
+2026-12-21 22:30:00 denuncias sem acesso seguro (conector custom.luziense-denuncias nao configurado)
+2026-12-21 22:30:00 radar1 trafego Liberdade descartado: fato de sexta 19/12, mais de 24h sem fato novo; radar3 SW4 Itatiaia sem acesso (proxy 403 e browser.open destination_unavailable), sem segunda fonte; radar5 MG-10 foto de concorrente Vetor Norte, descartado; radar2 carreta BR-381 repetido (publicado 15h43); radar6 greve = item 222745_ivo ja preparado, reapresentado p/ aprovacao
