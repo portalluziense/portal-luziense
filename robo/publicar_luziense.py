@@ -12,7 +12,8 @@ Uso:
   python3 robo/publicar_luziense.py --testar       (só confere o acesso, não publica)
 
 Última linha: "OK <media_id> <link>" ou "ERRO <motivo>".
-Collab: só quando o Israel pedir, com o @ que ele indicar (--collab perfil, até 3).
+Collab: os perfis de dados/collabs.json entram sozinhos em TODA publicação (Israel, 22/12/2026). A Meta aceita até 3.
+--collab perfil troca a lista só naquele post. Se um perfil der erro, o post sai sem ele e a saída avisa.
 """
 import argparse, json, os, sys, time, urllib.parse, urllib.request, urllib.error
 
@@ -54,6 +55,35 @@ def esperar(cid, limite):
         time.sleep(6)
 
 
+def fixos():
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'dados', 'collabs.json')
+    return json.load(open(p, encoding='utf-8')).get('fixos', []) if os.path.exists(p) else []
+
+
+def criar(dados, perfis):
+    """Cria a mídia com collab. Perfil recusado fica de fora; bloqueio de acesso ou de chave não é repetido."""
+    def tenta(ps):
+        d = dict(dados, **({'collaborators': json.dumps(ps)} if ps else {}))
+        return chamar('POST', f'{IG_LUZ}/media', d)['id']
+    try:
+        cid = tenta(perfis)
+        print('collab:', ', '.join(perfis) or 'nenhuma')
+        return cid
+    except RuntimeError as e:
+        if not perfis or not str(e).startswith('Instagram 100/') and 'collab' not in str(e).lower():
+            raise
+        print('AVISO collab recusada:', e)
+    bons = []
+    for p in perfis:
+        try:
+            tenta([p]); bons.append(p)
+        except RuntimeError as e:
+            print(f'AVISO collab @{p} ficou de fora: {e}')
+    cid = tenta(bons if len(bons) < len(perfis) else [])
+    print('collab:', ', '.join(bons) or 'nenhuma')
+    return cid
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--legenda-arquivo')
@@ -70,17 +100,16 @@ def main():
             print('OK acesso ao @portaluziense')
             return
         leg = open(a.legenda_arquivo, encoding='utf-8').read().strip()
-        co = {'collaborators': json.dumps([c.lstrip('@') for c in a.collab[:3]])} if a.collab else {}
+        co = [c.lstrip('@').strip() for c in (a.collab or fixos())][:3]
         uid = IG_LUZ
         nome = chamar('GET', uid, {'fields': 'username'}).get('username')
         if nome != 'portaluziense':
             raise RuntimeError('a chave não dá acesso ao @portaluziense')
         if a.video:
-            cid = chamar('POST', f'{uid}/media', {'media_type': 'REELS', 'video_url': a.video,
-                                                   'caption': leg, 'share_to_feed': 'true', **co})['id']
+            cid = criar({'media_type': 'REELS', 'video_url': a.video, 'caption': leg, 'share_to_feed': 'true'}, co)
             esperar(cid, 1200)
         elif len(a.imagem) == 1:
-            cid = chamar('POST', f'{uid}/media', {'image_url': a.imagem[0], 'caption': leg, **co})['id']
+            cid = criar({'image_url': a.imagem[0], 'caption': leg}, co)
             esperar(cid, 180)
         elif len(a.imagem) > 1:
             filhos = []
@@ -88,8 +117,7 @@ def main():
                 f = chamar('POST', f'{uid}/media', {'image_url': u, 'is_carousel_item': 'true'})['id']
                 esperar(f, 180)
                 filhos.append(f)
-            cid = chamar('POST', f'{uid}/media', {'media_type': 'CAROUSEL', 'children': ','.join(filhos),
-                                                   'caption': leg, **co})['id']
+            cid = criar({'media_type': 'CAROUSEL', 'children': ','.join(filhos), 'caption': leg}, co)
             esperar(cid, 300)
         else:
             raise RuntimeError('informe --imagem ou --video')

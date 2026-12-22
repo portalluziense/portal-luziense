@@ -4,7 +4,7 @@ O robô lê este arquivo em toda rodada. É um robô que **procura notícias de 
 
 **O FOCO É SANTA LUZIA E AS DENÚNCIAS** (Israel, 21/12/2026): tudo que citar Santa Luzia (MG) a gente posta. Denúncia aprovada passa na frente de tudo.
 
-O Portal Luziense é um **portal independente**: tem perfil próprio, marca própria e acessos próprios. **Collab só quando o Israel pedir**, com o perfil que ele indicar (pode ser o Portal ONE News ou outro), e **não usa nenhum acesso de outro portal** (nem do Portal ONE News, nem da Eleve). Se alguma coisa pedir chave, painel ou token de outro portal: pare e não use.
+O Portal Luziense é um **portal independente**: tem perfil próprio, marca própria e acessos próprios. **Collab em TODAS as publicações do Instagram (Israel, 22/12/2026, 11h51): @portalonenews, @santaluziave e @jornaldacomunidadesantaluzia.** O `publicar_luziense.py` coloca sozinho (lista em `dados/collabs.json`). Mesmo assim, o portal **não usa nenhum acesso de outro portal** (nem do Portal ONE News, nem da Eleve). Se alguma coisa pedir chave, painel ou token de outro portal: pare e não use.
 
 ---
 
@@ -91,7 +91,7 @@ O Portal Luziense é um **portal independente**: tem perfil próprio, marca pró
   Fonte da matéria: <veículo ou órgão>
   ```
   (pauta de concorrente sem outra fonte confirmada: não publica).
-- **Não marcar perfis com @. Collab só quando o Israel pedir** (`--collab perfil` no publicar_luziense.py).
+- **Não marcar perfis com @. O collab entra sozinho** pelo `publicar_luziense.py`; não escreva os @ na legenda.
 
 ## 13. POST QUE MIRA PESSOA OU INSTITUIÇÃO
 - Matéria que acusa, cobra ou critica uma pessoa, um vereador, um secretário, a Prefeitura, uma empresa: **não publica sozinho**. Grave o item completo (com arte e legenda) em `dados/aguardando.json` e siga. Só sai depois que o dono aprovar.
