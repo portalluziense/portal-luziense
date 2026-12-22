@@ -34,5 +34,36 @@
   "editoria": "santa-luzia",
   "fina": "Concurso da Prefeitura de Santa Luzia oferece 454 vagas imediatas e cadastro de reserva, com inscrições até 15 de janeiro de 2027.",
   "credito": "Foto: Reprodução/Rádio Universitária Unimontes"
+ },
+ {
+  "link": "https://www.otempo.com.br/cidades/2026/12/22/passagens-de-onibus-em-bh-nao-terao-aumento-e-linhas-alimentadoras-caem-pela-metade-diz-prefeito",
+  "titulo": "Ônibus alimentador de BH cai de R$ 6 para R$ 3 em janeiro; tarifa de R$ 6,25 não sobe",
+  "fonte": "O Tempo",
+  "bloco": "rmbh",
+  "concorrente": false,
+  "gnews": false,
+  "titulo_orig": "Passagens de ônibus em BH não terão aumento, e linhas alimentadoras caem pela metade, diz prefeito",
+  "img": "https://www.otempo.com.br/content/dam/otempo/editorias/cidades/2026/12/cidades-dami-o-1797946976.jpg",
+  "texto": "As passagens de ônibus em Belo Horizonte não vão sofrer aumento. A garantia foi dada pelo prefeito Álvaro Damião (União Brasil) em pronunciamento realizado na sede do Executivo municipal na manhã desta terça-feira (22/12). Na ocasião, ele também anunciou a redução de 50% no valor da tarifa das linhas alimentadoras.\n+ Motoristas de ônibus entram em greve e paralisam 18 linhas de ônibus na Grande BH\n\"Muito se especulou sobre aumento de passagem no fim de ano. Chegaram a falar até em valores de R$ 7,50. Não existe isso. A política da Prefeitura de Belo Horizonte é oposta. A passagem não vai aumentar e permanece em R$ 6,25\", afirmou Damião.\n+ Empresas de ônibus recebem R$ 11 milhões da PBH um dia após fim da greve dos motoristas\nO prefeito detalhou a alteração nos preços das linhas alimentadoras. \"As [tarifas das] alimentadoras que custavam R$ 6 vão custar R$ 3 a partir de agora. Terão 50% de redução. Por que isso? Porque a PBH entende que nós temos que fazer o inverso do que vinha sendo feito. Quanto mais se aumenta a passagem no fim de ano, mais você aumenta os valores dos subsídios [pagos pelo município]\", completou.\nMatéria em atualização.\nComentários\nDenunciar comentário",
+  "credito_foto": "Foto: Valéria Marques/Hoje em Dia",
+  "id": "141412_eito",
+  "foto": "fotos/141412_eito_crop.jpg",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "assunto": [
+   0.62,
+   0.17,
+   1,
+   0.62
+  ],
+  "legenda": "🚌 Quem sai de Santa Luzia e completa a viagem nos ônibus de bairro de Belo Horizonte vai gastar menos em 2027. A tarifa das linhas alimentadoras da capital cai pela metade, de R$ 6 para R$ 3, a partir de 1º de janeiro.\n\nO anúncio foi feito nesta terça-feira (22) pelo prefeito de BH, Álvaro Damião, que também descartou aumento na virada do ano: a passagem principal dos ônibus municipais continua em R$ 6,25.\n\nAs alimentadoras são os ônibus que ligam os bairros às estações de integração, como em Venda Nova. Quem usa essas linhas para ir e voltar vai pagar R$ 6 por dia, em vez de R$ 12. Segundo a prefeitura da capital, não haverá corte de viagens.\n\n⚠️ Atenção: a mudança vale para as linhas municipais de BH. O anúncio não trata das linhas metropolitanas que atendem Santa Luzia.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Transporte #GrandeBH\n\nFonte da foto: Valéria Marques/Hoje em Dia\nFonte da matéria: O Tempo, Hoje em Dia e Diário do Transporte",
+  "foco": "-720.0px 0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-22/141412_eito.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-22/141412_eito.jpg",
+  "ja_no_site": true,
+  "preparado_em": "2026-12-22 11h",
+  "motivo": "Instagram fora: ERRO 200/5258005 API access blocked. Matéria já está no site (30027), falta só o Instagram."
  }
 ]
