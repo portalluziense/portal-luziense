@@ -1,17 +1,12 @@
 {
- "noticia-161358_atal": {
-  "quem": "robo-1168-7079",
-  "desde": 1797956119.2400768,
-  "min": 180
- },
- "noticia-161401_html": {
-  "quem": "robo-1417-5803",
-  "desde": 1797957094.8648453,
-  "min": 180
- },
  "noticia-171509_ovo": {
   "quem": "robo-1100-5850",
   "desde": 1797959745.7236671,
   "min": 180
+ },
+ "rodada-noticias": {
+  "quem": "robo-673-9818",
+  "desde": 1797970429.6494977,
+  "min": 55
  }
 }
