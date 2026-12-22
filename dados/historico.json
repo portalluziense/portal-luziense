@@ -188,5 +188,47 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-22/121551_eio.jpg",
   "media_id": "17959851189036629"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "10:16",
+  "id": "132000_calor",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Onda de calor segue até sábado em BH; Venda Nova teve a maior marca de segunda",
+  "titulo_orig": "Calorão vai dar trégua em BH nesta terça (22)? Veja a previsão do tempo",
+  "link": "https://www.em.com.br/gerais/2026/12/7558170-calorao-vai-dar-tregua-em-bh-nesta-terca-22-veja-a-previsao-do-tempo.html",
+  "fonte": "Estado de Minas",
+  "arte": "artes/2026-12-22/132000_calor.jpg",
+  "media_id": "18121763932819205"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "10:17",
+  "id": "132200_nazare",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Homem é morto a tiros perto de passarela da BR-381, no bairro Nazaré, em BH",
+  "titulo_orig": "Homem é executado a tiros no bairro Nazaré, em BH; corpo foi encontrado na BR-381",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/homem-e-executado-a-tiros-no-bairro-nazare-em-bh-corpo-foi-encontrado-na-br-381/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "10:17",
+  "id": "132300_comercio",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Natal deve movimentar R$ 2,59 bilhões no comércio de BH; gasto médio é de R$ 277",
+  "titulo_orig": "Natal deve movimentar R$ 2,59 bilhões em BH e lojas entram na semana mais forte de vendas",
+  "link": "https://pordentrodetudo.com.br/natal-deve-movimentar-r-259-bilhoes-em-bh-e-lojas-entram-na-semana-mais-forte-de-vendas/",
+  "fonte": "CDL/BH",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]

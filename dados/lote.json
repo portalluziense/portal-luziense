@@ -53,5 +53,31 @@
   "balao_ok": true,
   "arte": "artes/2026-12-22/132100_obras.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-22/132100_obras.jpg"
+ },
+ {
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "concorrente": false,
+  "gnews": false,
+  "so_site": true,
+  "id": "132200_nazare",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Homem é morto a tiros perto de passarela da BR-381, no bairro Nazaré, em BH",
+  "titulo_orig": "Homem é executado a tiros no bairro Nazaré, em BH; corpo foi encontrado na BR-381",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/homem-e-executado-a-tiros-no-bairro-nazare-em-bh-corpo-foi-encontrado-na-br-381/",
+  "fonte": "Rádio Itatiaia"
+ },
+ {
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "concorrente": false,
+  "gnews": false,
+  "so_site": true,
+  "id": "132300_comercio",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Natal deve movimentar R$ 2,59 bilhões no comércio de BH; gasto médio é de R$ 277",
+  "titulo_orig": "Natal deve movimentar R$ 2,59 bilhões em BH e lojas entram na semana mais forte de vendas",
+  "link": "https://pordentrodetudo.com.br/natal-deve-movimentar-r-259-bilhoes-em-bh-e-lojas-entram-na-semana-mais-forte-de-vendas/",
+  "fonte": "CDL/BH"
  }
 ]
