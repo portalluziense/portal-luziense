@@ -230,5 +230,19 @@
   "fonte": "CDL/BH",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "10:32",
+  "id": "132100_obras",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BR-381",
+  "titulo": "BR-381 não terá faixas fechadas para obras na véspera nem no dia de Natal",
+  "titulo_orig": "BR-381 terá obras durante a semana de Natal",
+  "link": "https://maisvip.com.br/noticias/2026/12/br-381-tera-obras-em-ipatinga-fabriciano-e-timoteo-durante-a-semana-de-natal/",
+  "fonte": "MaisVip",
+  "arte": "artes/2026-12-22/132100_obras.jpg",
+  "media_id": "18200693350393488"
  }
 ]
