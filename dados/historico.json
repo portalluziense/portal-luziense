@@ -160,5 +160,19 @@
   "fonte": "Diário Oficial de Minas Gerais",
   "arte": "artes/2026-12-22/082500_rodoanel.jpg",
   "media_id": "17928116964534674"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "08:32",
+  "id": "082600_igam",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BH NORTE",
+  "titulo": "Minas inaugura sala que monitora chuva e risco de enchente 24 horas por dia",
+  "titulo_orig": "Governo de Minas amplia monitoramento e emissão de alertas meteorológicos no estado",
+  "link": "https://www.agenciaminas.mg.gov.br/noticia/governo-de-minas-amplia-monitoramento-e-emissao-de-alertas-meteorologicos-no-estado",
+  "fonte": "Agência Minas",
+  "arte": "artes/2026-12-22/082600_igam.jpg",
+  "media_id": "18120622181520411"
  }
 ]
