@@ -4,19 +4,19 @@ O robô lê este arquivo em toda rodada. É um robô que **procura notícias de 
 
 **O FOCO É SANTA LUZIA E AS DENÚNCIAS** (Israel, 21/12/2026): tudo que citar Santa Luzia (MG) a gente posta. Denúncia aprovada passa na frente de tudo.
 
-O Portal Luziense é um **portal independente**: tem perfil próprio, marca própria e acessos próprios. **Não faz collab com nenhum outro perfil** e **não usa nenhum acesso de outro portal** (nem do Portal ONE News, nem da Eleve). Se alguma coisa pedir chave, painel ou token de outro portal: pare e não use.
+O Portal Luziense é um **portal independente**: tem perfil próprio, marca própria e acessos próprios. **Collab só quando o Israel pedir**, com o perfil que ele indicar (pode ser o Portal ONE News ou outro), e **não usa nenhum acesso de outro portal** (nem do Portal ONE News, nem da Eleve). Se alguma coisa pedir chave, painel ou token de outro portal: pare e não use.
 
 ---
 
 ## 1. ACESSOS (só estes)
 - **GitHub:** repositório `portalluziense/portal-luziense` (é onde ficam as artes; o Instagram baixa a imagem daqui).
-- **Instagram:** @portaluziense, pela conexão de Instagram do próprio operador (hoje, o Muse).
+- **Instagram:** @portaluziense, pela API oficial da Meta, com `robo/publicar_luziense.py` (app "Robo Portal Luziense"). A chave fica no cofre do ambiente "Portal Luziense" do Claude.
 - **Site:** portalluziense.com.br = repositório `portalluziense/portalluziense.github.io` (GitHub Pages, grátis). Matéria nova: `python3 novo.py ...` dentro dele e `git push` (item 17).
 - **Denúncias:** chegam pelo site e ficam na planilha "Portal Luziense - Denuncias" (Google, conta do Luziense). O robô lê a fila pelo endereço do sistema de denúncias (está no prompt da rotina, com a CHAVE; nunca grave a chave no GitHub). Item 18.
 - Senha e código de login **só o dono digita**. Nunca grave senha, chave ou token em arquivo deste repositório (ele é público).
 
 ## 2. META E RITMO
-- **Notícias: até 20 por dia** no @portaluziense, **no máximo 3 por hora**, com **pelo menos 15 minutos** entre um post e outro. **Com denúncias, pode chegar a 30 posts no dia** (Israel, 21/12/2026). Denúncia aprovada não espera vaga de notícia.
+- **De 15 a 25 posts por dia** no @portaluziense e **até 30 matérias por dia no site** (Israel, 22/12/2026), **no máximo 3 por hora**, com **pelo menos 15 minutos** entre um post e outro. **Com denúncias, pode chegar a 30 posts no dia** (Israel, 21/12/2026). Denúncia aprovada não espera vaga de notícia.
 - Rodadas a cada 1 hora, das **6h às 22h** (horário de Brasília). Madrugada: não posta, a não ser plantão (item 4).
 - Confira sempre: `python3 robo/historico.py --cota`. Se disser 0, a rodada **não publica nada**.
 - Distribuição do dia: **Santa Luzia primeiro e com destaque (pelo menos 75%)**. O resto: só o que acontece **em volta de Santa Luzia**: cidades que fazem fronteira (**Vespasiano, Jaboticatubas, Taquaraçu de Minas, Caeté, Sabará/Borba Gato**), **BH só a região Norte/Venda Nova** perto de Santa Luzia, as estradas em volta (**MG-020, MG-010/Linha Verde, BR-381**, região do Bom Destino), greve de ônibus metropolitano e metrô.
@@ -89,7 +89,7 @@ O Portal Luziense é um **portal independente**: tem perfil próprio, marca pró
   Fonte da matéria: <veículo ou órgão>
   ```
   (pauta de concorrente sem outra fonte confirmada: não publica).
-- **Não marcar perfis com @. Sem collab.**
+- **Não marcar perfis com @. Collab só quando o Israel pedir** (`--collab perfil` no publicar_luziense.py).
 
 ## 13. POST QUE MIRA PESSOA OU INSTITUIÇÃO
 - Matéria que acusa, cobra ou critica uma pessoa, um vereador, um secretário, a Prefeitura, uma empresa: **não publica sozinho**. Grave o item completo (com arte e legenda) em `dados/aguardando.json` e siga. Só sai depois que o dono aprovar.
