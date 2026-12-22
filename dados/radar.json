@@ -79,6 +79,19 @@
  },
  {
   "bloco": "rmbh",
+  "fonte": "G1",
+  "titulo": "Previsão do tempo hoje para Santa Luzia (MG): Muitas nuvens o dia todo, com aberturas de sol",
+  "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNYl9EOW5WWERnVXY2dmNxb0xmZVB0OVRxaldaR280dTdpNjJJVXNlc0hGZTQ5Zlg4TzItbFNUOGNIanVYUXVFYXczdVgtSEJhUGVST1oyRmVkOTFkS0tHN25DT0NhcHZQb0VYazZNTjhqTWJURVI4UGhvOW82Z3BDQ0RBRzY4UEdNZDNmTHVmRmdmMGM4MXU4ZmNkX1pzTC0wZXFRYnR0OXFGak1RamtEbjlwY0FldmxlSDB3YnVjak14V0Q3aGhiQl92V05kRnZPSDBuM0l6RjhuSlk4c2h1RlVaVC1RdVBoT212OEdYakdlUTk2TVVMMzN5OFXSAYsCQVVfeXFMT1RjeVhhVW1xTkRYdjlIV1RjYzQ4YnZyMTlYUi1rRFg1QU9CS2R2cnhfVnFtNHl3aDl4anNsWm1WTUZBX1FmcnVEcGo0Wi1TSDhoejJtZENyRmZ1REtjRlFIWllrdDlySUQtWjNQNlFxeWtzeUk4LWV2Y0pxcTF3aTdJc01NQURGUTVkQkxzSnVraWVfTGhwVFZpUEFCblAtVGVxNGRmakRJNDl1RG1MOHFJZ0E4Mm9CWWhKYmxkZkVqNmZyRUMzTXExa0k5RExPaU5xQ254b3hZdTBTVlVvemxTZFZDZVdnNjJxQU5meGxpdThiYlRyNndMQm04UU54eU1sbjduVjhiOFFr?oc=5",
+  "ts": 1797958251,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 6,
+  "hora": "22/12 13:50"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Conexão 424",
   "titulo": "Concurso em Santa Luzia para professor de História com salário de R$ 4.578",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcTRBTDNTZ1N6SzNHV3RUcTJKdWtHemNtNmF5TVVkU2VFaS0xMVgxME1reVZWSEJ1dndfbWdkOEtWN0tFNGRuSmk0ZlI2MzVZXzh2SjkwdlR2UTJadFNwWmlIeGxsMTQzRFIxSnRPUmhCMmc0TWY0bFVscjJUaDVjUjJyU1BXSXJVeUpvMlBzcFRCUmZhdnkwazg0OGo5UFNYRFdwZ1VWUE9kU2JXRUp5ZHJTVW5mcTFtVlBPZU93?oc=5",
@@ -87,7 +100,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 6,
+  "n": 7,
   "hora": "22/12 12:07"
  },
  {
@@ -100,7 +113,7 @@
   "concorrente": false,
   "prio": 3,
   "ja_no_site": false,
-  "n": 7,
+  "n": 8,
   "hora": "22/12 09:54"
  },
  {
@@ -113,7 +126,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 8,
+  "n": 9,
   "hora": "22/12 09:32"
  },
  {
@@ -126,7 +139,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 9,
+  "n": 10,
   "hora": "22/12 09:30"
  },
  {
@@ -139,34 +152,8 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 10,
-  "hora": "22/12 08:37"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Por Dentro de Tudo",
-  "titulo": "Matrícula prorrogada até 8 de janeiro: Trilhas de Futuro tem vagas em Pedro Leopoldo, Sete Lagoas e Vespasiano",
-  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZGxpcFVNVXlpNmk5Nm9fTFBXQXN5WFBNcGMyT285a2VLTG1KUXl2WnFPelE0UnhKdHNaTXpyODczUU1HV28waGFsQVZSR2pFYjJFZmtHR0pBQTQtSnpBYmRFM1ZROFBtWlUzcHNCVUZuUUZBT2FNRi1mTk9oV3MtSXFRa0o5N1FlT2J0eG5CcjVUYWRYbmtad3prSkpnYXlpaUZmbkpZWldEZFFXbWJmaDVhTHlGZDVrSEpOR1dlcXhFX01SUzAzUGNnTUtQRnZ4ZWVHYXhtcw?oc=5",
-  "ts": 1797939420,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
   "n": 11,
   "hora": "22/12 08:37"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "G1",
-  "titulo": "Previsão do tempo hoje para Santa Luzia (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
-  "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPWDR2TVRDc0MzMnpFc3I4d0hFSFdFMUZtVnpzYUhYQkRxWWh3YzlaR0VxZERGck1CUDlkQW0wZTM0WVRJaFNDWVhId1lCakY1Sjh6LUZFWU1NR3ZSZU1hdWFEMkEzVWtUOGNvQUVXa0h2RjJxMk5aVHNnWU5lZkcwdmxXdk1oeFhlNUZZaFJHMG8yc1ljTHlDYXgxRnM3MlNJZWlTRzlBVkFpS3FyclgtamVOa2psVWZ0TlM0QjJNSEkwdk82X0pOb2UwN2JDQ0xXd3k2S1dOWmoweXFGWlEwNUs3UXA2Unp1Si1BZE9XMEhud0s0Y1VYOHBuLTUwdDN3X3pLalRQZXozQzRXN0NsZEg5V0RacC02dmMxSTdyeWrSAa8CQVVfeXFMTkdyUlVMcWRHanlRRU1XOFVjdHZ4V010X1FWcWluMnRmOEZ3RGFHUGgxZkI2WEdmQ2dnZmd1TW1ZNzVhYjRDMHIydVgzVmlWNnUzNEhwSlNuWG9WMHRhSVFHM05EeXc5aW5ScXRGeEtEeTNUQVh3XzA0bHZ2TUxEMGtUMVhrNy1DLUNkOHVGOXpOWlFHd0MxUXQxM2JmNWVCS0JpUUN0MWxBajhFaFVOQ3g2eTFEYVhMQ0NueHpsTmZvN1V5YzU3MjJOTTJZdFZsUGt2cFRLd0lIMGxiNm5QUXhFTEw1VDV0ZDlRS3hFQVhpSmY3M1F4UlVjWlNBRGdmYmNkZ2I5T1I2NFBvaWNGd0FfOUJ4ZE45ZWxZTlBKcElPUnNVOHJQQWxmRmFyZ0FF?oc=5",
-  "ts": 1797914278,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 12,
-  "hora": "22/12 01:37"
  },
  {
   "bloco": "rmbh",
@@ -178,7 +165,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 13,
+  "n": 12,
   "hora": "22/12 01:13"
  },
  {
@@ -191,7 +178,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 14,
+  "n": 13,
   "hora": "21/12 22:56"
  }
 ]
