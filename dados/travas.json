@@ -1,9 +1,4 @@
 {
- "noticia-171500_mana": {
-  "quem": "robo-1281-1123",
-  "desde": 1798046373.51713,
-  "min": 180
- },
  "noticia-181451_rais": {
   "quem": "robo-1032-6882",
   "desde": 1798049778.3630114,
@@ -27,6 +22,11 @@
  "noticia-201434_atal": {
   "quem": "rodada-x9smgc",
   "desde": 1798057010.274727,
+  "min": 180
+ },
+ "noticia-201433_tsul": {
+  "quem": "rodada-x9smgc",
+  "desde": 1798057951.0924163,
   "min": 180
  }
 }
