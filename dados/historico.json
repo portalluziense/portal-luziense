@@ -482,5 +482,47 @@
   "fonte": "Estado de Minas",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "07:18",
+  "id": "102200_bancos",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Bancos abrem só das 9h às 11h na véspera de Natal; veja o que muda até janeiro",
+  "titulo_orig": "Bancos terão horários especiais de funcionamento no fim do ano",
+  "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bancos-terao-horarios-especiais-de-funcionamento-no-fim-do-ano",
+  "fonte": "Agência Brasil",
+  "arte": "artes/2026-12-23/102200_bancos.jpg",
+  "media_id": "18116736110150063"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "07:18",
+  "id": "101344_ncia",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Suspeito de matar taxista de 69 anos em BH é preso em ambulância a caminho da Bahia",
+  "titulo_orig": "Suspeito de assassinar taxista em BH é preso ao tentar fugir para a Bahia de ambulância em MG",
+  "link": "https://www.otempo.com.br/cidades/2026/12/22/suspeito-de-assassinar-taxista-em-bh-e-preso-em-mg-ao-tentar-fugir-para-a-bahia-de-ambulancia",
+  "fonte": "O Tempo",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "07:18",
+  "id": "101423_ico",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Quem contratar carroça em BH pode ser multado; nova lei já está em vigor",
+  "titulo_orig": "BH amplia punições contra uso de carroças e responsabiliza quem contratar o serviço",
+  "link": "https://www.itatiaia.com.br/politica/bh-amplia-punicoes-contra-uso-de-carrocas-e-responsabiliza-quem-contratar-o-servico/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
