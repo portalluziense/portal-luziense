@@ -1,30 +1,25 @@
 [
  {
-  "id": "012501_mil",
-  "titulo": "Concurso da Prefeitura de Santa Luzia tem 454 vagas e inscrições até 15 de janeiro",
-  "arte": "artes/2026-12-22/012501_mil.jpg",
-  "legenda": "📚 Quem sonha com um cargo efetivo em Santa Luzia tem uma chance aberta: o concurso da Prefeitura oferece 454 vagas imediatas, além de cadastro de reserva, em 72 cargos e especialidades.\n\nAs oportunidades são para os níveis fundamental, médio, técnico e superior, nas áreas de educação, saúde, administração, engenharia, fiscalização e assistência social. O maior número de vagas é para Professor de Educação Básica (PEB II), com 156 oportunidades. Os vencimentos básicos vão de R$ 1.622,41 a R$ 8.628,87, além de auxílio-alimentação e gratificações previstas para algumas funções.\n\nAs inscrições são feitas pela internet, no site da Cotec/Fadenor, banca organizadora, e vão até as 17h do dia 15 de janeiro de 2027. As taxas variam de R$ 70 a R$ 175, conforme o cargo, com pagamento por boleto. As provas objetiva e discursiva estão marcadas para 14 de março de 2027.\n\nO edital reserva 5% das vagas para pessoas com deficiência e 20% para candidatos negros (pretos e pardos). Antes de se inscrever, confira os requisitos do cargo e as retificações do edital no site oficial da banca.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Concurso #Emprego\n\nFonte da foto: Reprodução/Rádio Universitária Unimontes\nFonte da matéria: Rádio Universitária Unimontes, com informações da Cotec/Fadenor",
-  "ed": "SANTA LUZIA",
+  "id": "222000_agua",
+  "titulo": "Falta d'água pode atingir mais de 50 bairros de BH e Nova Lima até quarta à noite",
   "portal": "luziense",
+  "ed": "BELO HORIZONTE",
   "bloco": "rmbh",
-  "link": "https://radio.fadenor.com.br/2026/12/18/prefeitura-de-santa-luzia-abre-concurso-com-454-vagas-e-salarios-de-ate-r-86-mil/",
-  "fonte": "Rádio Universitária Unimontes / Cotec-Fadenor",
-  "preparado_em": "2026-12-21 22h",
-  "editoria": "santa-luzia",
-  "fina": "Concurso da Prefeitura de Santa Luzia oferece 454 vagas imediatas e cadastro de reserva, com inscrições até 15 de janeiro de 2027.",
-  "credito": "Foto: Reprodução/Rádio Universitária Unimontes",
-  "foto": "fotos/012501_mil.jpg",
+  "fonte": "O Tempo",
+  "link": "https://www.otempo.com.br/cidades/2026/12/22/falta-de-agua-atinge-mais-de-50-bairros-de-bh-e-nova-lima-as-vesperas-do-natal",
+  "foto": "fotos/222000_agua.jpg",
+  "credito": "Foto: Reprodução/O Tempo",
   "assunto": [
-   0.24,
-   0.2,
-   0.75,
+   0.22,
+   0,
+   0.65,
    0.62
   ],
-  "site_publicado": true,
-  "instrucao": "LIBERADO pelo Israel em 22/12/2026 21h55. Publicar no Instagram antes das outras notícias: rode node robo/artes.js com este item no lote (a caixa assunto já está marcada), links.py e publicar_luziense.py com esta legenda. O site já foi publicado. A regra de 24 horas não vale: as inscrições estão abertas.",
-  "foco": "-462.4px 0.0px",
+  "legenda": "💧 Vai receber a família no Natal em BH ou Nova Lima? Fique de olho na caixa-d'água: mais de 50 bairros das duas cidades podem ficar com o abastecimento irregular até a noite desta quarta-feira (23).\n\nO motivo é uma manutenção emergencial da Copasa, anunciada nesta terça-feira (22), em plena onda de calor. A água deve voltar aos poucos, com normalização prevista para o período da noite de quarta. Segundo a companhia, quem tem caixa-d'água pode nem perceber a falta. O pedido é para economizar enquanto o serviço não termina.\n\n📍 Em Belo Horizonte: Acaba Mundo, Alto Vera Cruz, Anchieta, Barroca, Belvedere, Carmo, Cidade Jardim, Comiteco, Coração de Jesus, Cruzeiro, Das Mansões, Estoril, Estrela, Fazendinha, Funcionários, Grajaú, Gutierrez, Luxemburgo, Mangabeiras, Marçola, Monte São José, Nossa Senhora da Aparecida, Nossa Senhora da Conceição, Nossa Senhora de Fátima, Nossa Senhora do Rosário, Novo São Lucas, Olhos d'Água, Santa Efigênia, Santa Isabel, Santa Lúcia, Santa Rita de Cássia, Santo Antônio, São Bento, São Jorge II, São Lucas, São Pedro, Serra, Sion, Vila Barragem Santa Lúcia, Vila Fumec, Vila Novo São Lucas e Vila Paris.\n\n📍 Em Nova Lima: Jardim da Torre, Jardim das Mangabeiras, Jardinaves, Piemonte, Serra do Curral del Rey, Vale do Sereno, Vale dos Cristais, Vila Castela, Vila da Serra e Village Terrasse.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #GrandeBH #Copasa\n\nFonte da foto: Reprodução/O Tempo\nFonte da matéria: O Tempo, com informações da Copasa",
+  "foco": "-519.7px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-22/012501_mil.jpg"
+  "arte": "artes/2026-12-22/222000_agua.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-22/222000_agua.jpg"
  }
 ]
