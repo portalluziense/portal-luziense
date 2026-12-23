@@ -48,5 +48,16 @@
   "balao_ok": true,
   "arte": "artes/2026-12-23/141700_super.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-23/141700_super.jpg"
+ },
+ {
+  "id": "141342_contagem",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "CONTAGEM",
+  "fonte": "O Tempo",
+  "so_site": true,
+  "link": "https://www.otempo.com.br/cidades/2026/12/23/morre-mulher-baleada-na-cabeca-pelo-marido-na-frente-dos-filhos-na-grande-bh",
+  "titulo": "Mulher de 42 anos é morta a tiros pelo marido dentro de casa em Contagem, diz PM",
+  "titulo_orig": "Morre mulher baleada na cabeça pelo marido na frente dos filhos na Grande BH"
  }
 ]

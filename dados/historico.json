@@ -664,5 +664,33 @@
   "fonte": "Portal Luziense",
   "arte": "artes/2026-12-23/104500_catira.jpg",
   "media_id": "18120920825173549"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "11:16",
+  "id": "141342_contagem",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "CONTAGEM",
+  "titulo": "Mulher de 42 anos é morta a tiros pelo marido dentro de casa em Contagem, diz PM",
+  "titulo_orig": "Morre mulher baleada na cabeça pelo marido na frente dos filhos na Grande BH",
+  "link": "https://www.otempo.com.br/cidades/2026/12/23/morre-mulher-baleada-na-cabeca-pelo-marido-na-frente-dos-filhos-na-grande-bh",
+  "fonte": "O Tempo",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "11:18",
+  "id": "141600_calor",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Santa Luzia entra em alerta vermelho de onda de calor, que vai até segunda-feira (28)",
+  "titulo_orig": "Inmet emite alerta vermelho de onda de calor para 817 cidades de Minas",
+  "link": "https://avisos.inmet.gov.br/28959",
+  "fonte": "Inmet",
+  "arte": "artes/2026-12-23/141600_calor.jpg",
+  "media_id": "18359516908283777"
  }
 ]
