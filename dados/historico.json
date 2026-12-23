@@ -426,5 +426,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-22/222000_agua.jpg",
   "media_id": "18110836253527446"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "03:27",
+  "id": "031500_catira",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Equipe de Filipe Catira pede oração e diz que ele luta pela vida no CTI",
+  "titulo_orig": "Equipe de Filipe Catira pede oração e diz que ele luta pela vida no CTI",
+  "link": "",
+  "fonte": "Portal Luziense",
+  "arte": "artes/2026-12-23/031500_catira.jpg",
+  "media_id": "MANUAL"
  }
 ]
