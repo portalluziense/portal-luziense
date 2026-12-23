@@ -524,5 +524,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "08:16",
+  "id": "111355_html",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SABARÁ",
+  "titulo": "Caminhão pega fogo e trava os 2 sentidos da BR-381 em Ravena, na manhã desta quarta",
+  "titulo_orig": "BR-381: incêndio em caminhão bloqueia trânsito na Grande BH",
+  "link": "https://www.em.com.br/gerais/2026/12/7558670-br-381-incendio-em-caminhao-bloqueia-transito-na-grande-bh.html",
+  "fonte": "Estado de Minas",
+  "arte": "artes/2026-12-23/111355_html.jpg",
+  "media_id": "17921563059560634"
  }
 ]
