@@ -846,5 +846,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-23/221415_4-12.jpg",
   "media_id": "18135172034486717"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "19:31",
+  "id": "221424_ano",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "GRANDE BH",
+  "titulo": "Calorão pode causar falhas no abastecimento de água na Grande BH, avisa Copasa",
+  "titulo_orig": "Onda de calor: Copasa opera em capacidade máxima durante as festas de fim de ano - Notícias Copasa",
+  "link": "https://news.copasa.com.br/onda-de-calor-copasa-opera-em-capacidade-maxima-durante-as-festas-de-fim-de-ano/",
+  "fonte": "Copasa",
+  "arte": "artes/2026-12-23/221424_ano.jpg",
+  "media_id": "18007611260805942"
  }
 ]
