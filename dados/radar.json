@@ -66,32 +66,6 @@
  },
  {
   "bloco": "rmbh",
-  "fonte": "BH 24 Horas",
-  "titulo": "Incêndio em caminhão fecha a BR-381 nos dois sentidos em Caeté",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQczBiYUNTdGJaaDFJd1lFSnNMQUtLbzd3RS1TbFpISDVCVWtGME5LVDNqckVuRmdyRnN1aFVoZmM5dWV6cFQzS2t4WnhhQ0IwbWt4UXJET21WUFlsOVFmeno4MDVnTjlSZHFnUEhzSnFpM1dlOV9nQUdUUzMxYXl4dlJ0amtqZmhEUllNT1BDTkFHMHlKRk5HODRSamN6OXlWOGU0?oc=5",
-  "ts": 1798034463,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 5,
-  "hora": "23/12 11:01"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Por Dentro de Tudo",
-  "titulo": "Caminhão pega fogo na BR-381 em Sabará e trânsito carregado dificulta chegada dos bombeiros",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNzdWNjdYMTNyM3JYS3VUMExCdFdJQldZSWlaQlMzSDBtS3Vza2pJOHhjbVNwSDdadUZhLW5RM2hGckRmemQyQWpTT19rbGhsTUQ2QV8wbTFaRUZlR2JBYjBSZ3ZxM0lPcDJpSWYxLXZwdE1FOUZ1bHprYWVWMTlINmRxSFM2RzllMVBsbVZTMC12MF8zakdUN0JrQk5aRDhfbXlRay1UZTQwV2hfSjVMWE4tWV9JemFTbXBwbC1KZGQ?oc=5",
-  "ts": 1798033200,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 6,
-  "hora": "23/12 10:40"
- },
- {
-  "bloco": "rmbh",
   "fonte": "ONDA SUL",
   "titulo": "Ação solidária de Natal presenteia crianças da Escola Municipal Santa Luzia e da creche do Itaci em Carmo",
   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaGFSbWo0T1FpbDNJRHhLQTlkNWU5R2twZ1Nma2NxTzloajlKWmpPWGtTS0E0M01Hai1ZSTZjQmhCZWpoMC02Q1F0TlFGZDUtelVUNW13YnU4X2UxVFQ5WVNpZXBtSnhycE4zaHFOaGd0OTN0V0NoU3h3b2FhMnVydFJqaURDQXlhdl9INDYwNm1MM1JscFgtSHlFVkhXVlhxeFNOcDh4MXA0Ri1RSlZLa0hFTVNjbG1PdVJ6b0ZzTkhmdGZuZmJyMnEtMXRQT09YSEwxOURn?oc=5",
@@ -100,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 7,
+  "n": 5,
   "hora": "23/12 10:03"
  },
  {
@@ -113,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 8,
+  "n": 6,
   "hora": "23/12 10:00"
  },
  {
@@ -126,7 +100,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 9,
+  "n": 7,
   "hora": "23/12 06:04"
  },
  {
@@ -139,7 +113,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 10,
+  "n": 8,
   "hora": "23/12 01:50"
  },
  {
@@ -152,7 +126,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 11,
+  "n": 9,
   "hora": "23/12 00:11"
  }
 ]
