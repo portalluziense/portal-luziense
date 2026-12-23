@@ -16,7 +16,7 @@ O Portal Luziense é um **portal independente**: tem perfil próprio, marca pró
 - Senha e código de login **só o dono digita**. Nunca grave senha, chave ou token em arquivo deste repositório (ele é público).
 
 ## 2. META E RITMO
-- **De 15 a 25 posts por dia** no @portaluziense e **até 30 matérias por dia no site** (Israel, 22/12/2026), **no máximo 3 por hora**, com **pelo menos 15 minutos** entre um post e outro. **Com denúncias, pode chegar a 30 posts no dia** (Israel, 21/12/2026). Denúncia aprovada não espera vaga de notícia.
+- **De 15 a 25 posts por dia** no @portaluziense e **até 30 matérias por dia no site** (Israel, 22/12/2026; o site cheio não segura o Instagram: nesse caso, sai só no Instagram), **no máximo 3 por hora**, com **pelo menos 15 minutos** entre um post e outro. **Com denúncias, pode chegar a 30 posts no dia** (Israel, 21/12/2026). Denúncia aprovada não espera vaga de notícia.
 - Rodadas a cada 1 hora, das **6h às 22h** (horário de Brasília). Madrugada: não posta, a não ser plantão (item 4).
 - Confira sempre: `python3 robo/historico.py --cota`. Se disser 0, a rodada **não publica nada**.
 - Distribuição do dia: **Santa Luzia primeiro e com destaque (pelo menos 75%)**. O resto: só o que acontece **em volta de Santa Luzia**: cidades que fazem fronteira (**Vespasiano, Jaboticatubas, Taquaraçu de Minas, Caeté, Sabará/Borba Gato**), **BH só a região Norte/Venda Nova** perto de Santa Luzia, as estradas em volta (**MG-020, MG-010/Linha Verde, BR-381**, região do Bom Destino), greve de ônibus metropolitano e metrô.
