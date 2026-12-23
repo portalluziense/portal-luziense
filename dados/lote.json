@@ -29,16 +29,30 @@
  },
  {
   "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/rodoviaria-de-bh-deve-receber-quase-500-mil-passageiros-durante-as-festas-de-fim-de-ano/",
-  "titulo": "",
-  "fonte": "www.itatiaia.com.br",
-  "bloco": "?",
+  "titulo": "Rodoviária de BH espera 36 mil pessoas só hoje; pico deve ser durante a noite",
+  "fonte": "Itatiaia",
+  "bloco": "rmbh",
   "concorrente": false,
   "gnews": false,
   "titulo_orig": "Rodoviária de BH deve receber quase 500 mil passageiros durante as festas de fim de ano | Rádio Itatiaia",
   "img": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/12/Rodoviaria-de-BH-deve-receber-quase-500-mil-passageiros-durante-as-festas-de-fim-de-ano.jpeg?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
   "texto": "Rodoviária de BH deve receber quase 500 mil passageiros durante as festas de fim de ano\nSomente nesta quarta-feira (23), antevéspera de Natal, são esperados 21 mil embarques e 15 mil desembarques\nQuase 500 mil passageiros devem passar pelo Terminal Rodoviário de Belo Horizonte durante a operação especial de fim de ano, que segue até o dia 4 de janeiro. Nesta quarta-feira (23), antevéspera de Natal, muitos viajantes já pegaram a estrada para celebrar a data com a família.\nÉ o caso do professor Sebastião Roberto, que antecipou a viagem para João Pinheiro, no Noroeste de Minas, para evitar transtornos.\n\"Para não sobrecarregar o fluxo de passageiros, então, chegar com antecedência\", conta.\nO encarregado de solda João Batista da Silva, que vai passar o Natal com a família em Governador Valadares, também preferiu chegar mais cedo à rodoviária.\n\"Meu horário ainda vai demorar um pouco, mas eu gosto de chegar mais cedo mesmo para evitar transtornos na viagem\", afirma.\nA expectativa é de que 36 mil passageiros passem pelo terminal somente nesta quarta-feira, sendo 21 mil embarques e 15 mil desembarques. A movimentação deve ser mais intensa durante a noite. O fluxo previsto para esta data só fica atrás do esperado para a antevéspera do réveillon.\nAtenção ao horário e à documentação\nA diretora-executiva da Terminais BH, Vanessa Costa, orienta os passageiros a chegarem com antecedência e conferirem a documentação necessária para a viagem.\n\"Chegar ao terminal com antecedência é uma boa orientação. Conferir se está portando documento original com foto para poder embarcar também é extremamente importante\", destaca.\nQuem pretende viajar com animais de estimação deve consultar previamente as regras da empresa de transporte.\n\"A gente orienta a procurar saber, de forma antecipada, junto à operadora, qual é a política que ela adota para esse transporte\", explica Vanessa.\nOutro ponto de atenção é o trânsito no entorno da rodoviária, intensificado pelas compras de Natal no Centro de Belo Horizonte.\n\"O trânsito fica muito intenso aqui no entorno. Muita gente no Centro da cidade comprando presente. Então, saia com antecedência para não correr o risco de perder o seu embarque\", alerta.\nRetorno após o réveillon\nA movimentação também será intensa na volta das comemorações. A previsão é de 39 mil desembarques na rodoviária da capital somente nos dias 3 e 4 de janeiro.\nMuitos passageiros que estão deixando Belo Horizonte para celebrar o Natal com a família só devem retornar em 2027.\nFabiano Frade é jornalista na Itatiaia e integra a equipe de Agro. Na emissora cobre também as pautas de cidades, economia, comportamento, mobilidade urbana, dentre outros temas. Já passou por várias rádios, TV's, além de agências de notícias e produtoras de conteúdo.",
-  "credito_foto": "Outro ponto de atenção é o trânsito no entorno da rodoviária, intensificado pelas compras de Natal no Centro de Belo Horizonte. • Rodoviária/Divulgação",
+  "credito_foto": "Rodoviária / Divulgação",
   "id": "181613_ano",
-  "foto": "fotos/181613_ano.jpg"
+  "foto": "fotos/181613_ano.jpg",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "assunto": [
+   0.37,
+   0.2,
+   0.79,
+   0.6
+  ],
+  "legenda": "🚌 Vai viajar de ônibus para o Natal? Saia de casa mais cedo.\n\nA Rodoviária de Belo Horizonte deve receber 36 mil passageiros nesta quarta-feira (23): 21 mil embarques e 15 mil desembarques. O movimento tende a aumentar à noite.\n\nAté 4 de janeiro, quando termina a operação de fim de ano, quase 500 mil pessoas devem passar pelo terminal. Na volta do réveillon, são esperados 39 mil desembarques nos dias 3 e 4.\n\nPara quem sai de Santa Luzia, vale contar também com o trânsito pesado no Centro de BH por causa das compras. Leve documento original com foto e, se for viajar com animal, consulte antes as regras da empresa.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Natal #RodoviáriaBH\n\nFonte da foto: Rodoviária / Divulgação\nFonte da matéria: Itatiaia",
+  "foco": "-852.0px 0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-23/181613_ano.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-23/181613_ano.jpg"
  }
 ]

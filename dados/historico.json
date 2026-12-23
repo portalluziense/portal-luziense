@@ -748,5 +748,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-23/171500_mana.jpg",
   "media_id": "18152768755586655"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "15:17",
+  "id": "181451_rais",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "MINAS GERAIS",
+  "titulo": "UAIs de Minas não atendem amanhã nem no Natal; só a de Confins abre no sábado",
+  "titulo_orig": "Veja o que abre e o que fecha nos feriados do Natal e Ano Novo em Minas Gerais",
+  "link": "https://www.agenciaminas.mg.gov.br/noticia/veja-o-que-abre-e-o-que-fecha-nos-feriados-do-natal-e-ano-novo-em-minas-gerais",
+  "fonte": "Agência Minas",
+  "arte": "artes/2026-12-23/181451_rais.jpg",
+  "media_id": "18174692335473884"
  }
 ]
