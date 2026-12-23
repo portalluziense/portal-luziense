@@ -552,5 +552,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "08:32",
+  "id": "113500_natalbh",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Postos de saúde de BH fecham ao meio-dia na véspera do Natal; UPAs seguem 24h",
+  "titulo_orig": "Confira o funcionamento da Prefeitura de Belo Horizonte no Natal",
+  "link": "https://prefeitura.pbh.gov.br/noticias/confira-o-funcionamento-da-prefeitura-de-belo-horizonte-no-natal",
+  "fonte": "Prefeitura de Belo Horizonte",
+  "arte": "artes/2026-12-23/113500_natalbh.jpg",
+  "media_id": "17918656122480915"
  }
 ]
