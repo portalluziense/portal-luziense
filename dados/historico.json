@@ -692,5 +692,19 @@
   "fonte": "Inmet",
   "arte": "artes/2026-12-23/141600_calor.jpg",
   "media_id": "18359516908283777"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "12:17",
+  "id": "151800_pmrv",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "MINAS GERAIS",
+  "titulo": "PM começa operação de fim de ano nas estradas de Minas com bafômetro e drones",
+  "titulo_orig": "PM reforça fiscalização nas rodovias de MG durante as festas de fim de ano",
+  "link": "https://www.n3news.com.br/2026/12/operacao-boas-festas-reforca-seguranca-em-mg",
+  "fonte": "PMMG",
+  "arte": "artes/2026-12-23/151800_pmrv.jpg",
+  "media_id": "18115933925186774"
  }
 ]
