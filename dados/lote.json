@@ -26,5 +26,40 @@
   "arte": "artes/2026-12-23/111355_html.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-23/111355_html.jpg",
   "legenda": "🚨 Trânsito parado na BR-381 na manhã desta quarta-feira (23/12). Um caminhão-baú pegou fogo na altura de Ravena, em Sabará, e a rodovia ficou bloqueada nos dois sentidos.\n\nO incêndio foi antes do trevo de Caeté, na pista que segue para Vitória. A fumaça escura podia ser vista de longe pelos motoristas presos na fila.\n\nSegundo as primeiras informações do Corpo de Bombeiros, o fogo destruiu o veículo. Ainda não há notícia sobre o motorista nem sobre feridos. A Polícia Rodoviária Federal também foi chamada.\n\nQuem sai de Santa Luzia para Caeté, Itabira ou o Vale do Aço deve conferir o trânsito antes de pegar a estrada.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BR381 #Sabará #Trânsito\n\nFonte da foto: Reprodução\nFonte da matéria: Estado de Minas e Corpo de Bombeiros"
+ },
+ {
+  "id": "113500_natalbh",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "fonte": "Prefeitura de Belo Horizonte",
+  "link": "https://prefeitura.pbh.gov.br/noticias/confira-o-funcionamento-da-prefeitura-de-belo-horizonte-no-natal",
+  "titulo_orig": "Confira o funcionamento da Prefeitura de Belo Horizonte no Natal",
+  "titulo": "Postos de saúde de BH fecham ao meio-dia na véspera do Natal; UPAs seguem 24h",
+  "foto": "fotos/113500_natalbh.jpg",
+  "credito_foto": "Divulgação/PBH",
+  "assunto": [
+   0.42,
+   0.12,
+   0.61,
+   0.6
+  ],
+  "legenda": "🏥 Vai precisar de atendimento em BH no Natal? Fique atento: na quinta-feira (24/12), os centros de saúde da capital abrem só das 7h às 12h. De sexta (25) a domingo (27), ficam fechados.\n\nAs UPAs, o Samu e o Hospital Odilon Behrens não param: funcionam 24 horas durante todo o feriado.\n\nQuem sai de Santa Luzia e usa os ônibus da capital também precisa se programar. Na véspera, vale um quadro de horários de dia útil atípico. No dia 25, os ônibus rodam com horário de feriado; no sábado e no domingo, com o quadro normal de cada dia.\n\nNão haverá coleta de lixo nem limpeza urbana em BH na sexta-feira (25). Os postos do Procon e as unidades do Sine da Prefeitura de BH ficam fechados no feriado.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #Natal #Saúde\n\nFonte da foto: Divulgação/PBH\nFonte da matéria: Prefeitura de Belo Horizonte",
+  "foco": "-695.6px -0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-23/113500_natalbh.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-23/113500_natalbh.jpg"
+ },
+ {
+  "id": "site_sabara",
+  "so_site": true,
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SABARÁ",
+  "fonte": "Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/em-duas-horas-cidades-da-grande-bh-registram-tres-assassinatos/",
+  "titulo_orig": "Em duas horas, cidades da Grande BH registram três assassinatos",
+  "titulo": "Homem de 33 anos é morto a tiros no bairro Mangueiras, em Sabará"
  }
 ]
