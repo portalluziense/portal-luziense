@@ -1,6 +1,19 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "GPS Brasília",
+  "titulo": "Santa Luzia ganha novas oportunidades de qualificação profissional e geração de renda",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLVJlendxT0RGdk5YdVhyNWFoVXp3clFhYUtoZ1NLTDBOeXNrTWQyWVFmRDZtMjh2eS15cmlqR2FDMTR2SFVadG8xbGVLeHdrblhfRkRRUDgzeFFndVBITHA2WUd4N1NCa0FiamxVamlOcDhPYnN5UkN1cGF5YjhqcXZvX2hyTFZNSTNZcjJPYXRabnRES3NDOE9xT0dtVTJqUUpYbExIbHIyZ2FFWXBfdU1STQ?oc=5",
+  "ts": 1798057782,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "23/12 17:29"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Folha Vitória",
   "titulo": "Farol Santa Luzia reabre nesta véspera de Natal em Vila Velha",
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVUlvczF1aGhycW1GUlRiOEMyNzFuNGVtUmt6emxqY2VsZFo3b0dyUlNWOFRxb1Q0QWUxLU1iVmh2TzYtN1BqWjVydHc3dy1YaC1laVotcjdFSEF5S2NsVXlTQmlXeDBDaXk3MkFnSDhJWU5BQW04VFl0djI3N2VRcEY3TEQzb2JvQ2N4a0RxdVhJb1MxUnFVTEZ6d1kwcU52RFNoZjVVTGlsS1RXNEd4cEpsanZka0k?oc=5",
@@ -9,7 +22,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 0,
+  "n": 1,
   "hora": "23/12 14:54"
  },
  {
@@ -22,7 +35,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 1,
+  "n": 2,
   "hora": "23/12 14:50"
  },
  {
@@ -35,7 +48,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 2,
+  "n": 3,
   "hora": "23/12 12:08"
  },
  {
@@ -48,7 +61,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 3,
+  "n": 4,
   "hora": "23/12 11:45"
  },
  {
@@ -61,7 +74,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 4,
+  "n": 5,
   "hora": "23/12 11:01"
  },
  {
@@ -74,21 +87,8 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 5,
-  "hora": "23/12 10:40"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Hoje em Dia",
-  "titulo": "Caminhão-baú fica completamente destruído após pegar fogo na BR-381, na Grande BH",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWtvcndLMGtkOGtRa0lIdkFNYXY0aTdJbW0wWWdvLUJjd3NSeVFoTmxjbm53X2R3eHVHd0ZqYTUyd1VQZmVRWjZlYncwMWdOYkRtNkM2RElWbU01RlNiN0RBcjhKOThrREVZYzUtZXhUMVNKd1h6SzV1aVV0LUVvaUJHUEJLT20wV0FhTl9ZUjVqQnVfR2NKZE45SU8zeUc4aFV3UDhPNWp0cjU2RGJwd3VzMkhvbmdTMXRabjNrUFVuSVk?oc=5",
-  "ts": 1798031040,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
   "n": 6,
-  "hora": "23/12 10:04"
+  "hora": "23/12 10:40"
  },
  {
   "bloco": "rmbh",
