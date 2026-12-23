@@ -1,52 +1,31 @@
 [
  {
-  "id": "151700_lua",
-  "bloco": "brasil",
-  "portal": "luziense",
-  "ed": "BRASIL",
-  "prio": 3,
-  "fonte": "Agência Brasil",
-  "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/superlua-na-antevespera-de-natal-sera-maior-desde-fevereiro-de-2019",
-  "titulo": "Maior superlua desde 2019 aparece no céu hoje à noite; saiba a hora e como ver",
-  "titulo_orig": "Superlua na antevéspera de Natal será a maior desde fevereiro de 2019",
-  "credito_foto": "Paulo Pinto/Agência Brasil",
-  "foto": "fotos/151700_lua.jpg",
-  "assunto": [
-   0.22,
-   0.08,
-   0.33,
-   0.28
-  ],
-  "legenda": "🌕 Olhe para o céu hoje à noite: a superlua desta quarta (23) será a maior desde fevereiro de 2019, segundo o Observatório Nacional.\n\nA Lua fica completamente cheia às 22h28. O ponto mais perto da Terra vem logo depois, às 5h29 de quinta (24), a cerca de 356 mil quilômetros. Ela pode parecer até 14% maior e 30% mais brilhante do que a lua cheia vista no ponto mais distante.\n\nPara ver, não precisa de telescópio nem binóculo. Com o céu aberto, procure um lugar com boa visão do horizonte e olhe para o lado leste logo depois do pôr do sol. É nessa hora, perto de morros e prédios, que ela parece ainda maior.\n\nLua cheia em pleno Natal, só em 25 de dezembro de 2034.\n\nDe qual bairro você vai ver? Conta pra gente nos comentários.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Superlua #Natal\n\nFonte da foto: Paulo Pinto/Agência Brasil (arquivo, 2024)\nFonte da matéria: Agência Brasil e Observatório Nacional",
-  "foco": "-202.5px 0.0px",
-  "linhas": 3,
-  "balao_ok": true,
-  "arte": "artes/2026-12-23/151700_lua.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-23/151700_lua.jpg"
- },
- {
-  "id": "151800_pmrv",
+  "link": "https://www.otempo.com.br/cidades/2026/12/23/morre-servidora-que-caiu-durante-evacuacao-da-cidade-administrativa-apos-alarme-de-incendio-disparar",
+  "titulo": "Morre servidora que caiu ao deixar a Cidade Administrativa após alarme de incêndio",
+  "fonte": "O Tempo",
   "bloco": "rmbh",
+  "concorrente": false,
+  "gnews": false,
+  "titulo_orig": "Morre servidora que caiu durante evacuação da Cidade Administrativa após alarme de incêndio disparar",
+  "img": "",
+  "texto": "Morreu na manhã de segunda-feira (21/12) a servidora da Secretaria de Estado de Educação (SEE) Sirlene Maria Lopes, que sofreu uma queda durante a evacuação da Cidade Administrativa, no bairro Serra Verde, na região de Venda Nova, em Belo Horizonte. O acidente ocorreu em 8 de outubro, após o acionamento do alarme de incêndio do complexo. A informação foi confirmada pelo governo de Minas a O TEMPO nesta quarta-feira (23/12).\nSegundo o governo de Minas, a servidora sofreu uma queda durante a evacuação do prédio Minas, na Cidade Administrativa, realizada em razão do acionamento do alarme de incêndio, em 8 de outubro deste ano. Na ocasião, ela foi socorrida por uma equipe do Corpo de Bombeiros Militar de Minas Gerais (CBMMG) e encaminhada a uma unidade hospitalar, onde permaneceu internada desde então.\nConforme relatos de colegas, o estado de saúde dela piorou na semana passada. Ela morreu nessa segunda-feira. A cerimônia de despedida ocorreu na terça-feira (22/12), no cemitério Bosque da Esperança, em Belo Horizonte.\nEm nota, a Secretaria de Estado de Educação de Minas Gerais (SEE/MG) manifestou pesar pelo falecimento da servidora, ocorrido no início desta semana. \"A Secretaria segue prestando todo o apoio necessário aos familiares e manifesta sua solidariedade à família, aos amigos e aos colegas de trabalho neste momento de profunda tristeza\", diz o comunicado.\nAs circunstâncias e as causas do falecimento devem ser esclarecidas pelos profissionais de saúde responsáveis, informou a pasta.\nVistoria\nApós a evacuação, os bombeiros realizaram uma vistoria em todos os andares e pavimentos do prédio Minas. A inspeção confirmou as condições de segurança da edificação, que foi liberada para uso.\nAs causas do acionamento do alarme de incêndio ainda estão sendo apuradas.\nComentários\nDenunciar comentário",
+  "credito_foto": "Reprodução/Estado de Minas",
+  "id": "161353_arar",
+  "foto": "fotos/161353_arar.jpg",
   "portal": "luziense",
-  "ed": "MINAS GERAIS",
-  "prio": 2,
-  "fonte": "PMMG",
-  "link": "https://www.n3news.com.br/2026/12/operacao-boas-festas-reforca-seguranca-em-mg",
-  "titulo": "PM começa operação de fim de ano nas estradas de Minas com bafômetro e drones",
-  "titulo_orig": "PM reforça fiscalização nas rodovias de MG durante as festas de fim de ano",
-  "credito_foto": "PMMG/Divulgação",
-  "foto": "fotos/151800_pmrv.jpg",
+  "ed": "VENDA NOVA",
+  "prio": 3,
   "assunto": [
-   0.47,
-   0.2,
-   0.75,
-   0.6
+   0.38,
+   0.08,
+   0.98,
+   0.45
   ],
-  "legenda": "🚔 Vai pegar estrada no Natal? A Polícia Militar Rodoviária começou nesta quarta (23) a Operação Boas Festas, que vai até 3 de janeiro em todo o estado.\n\nA fiscalização fica mais forte nas rodovias estaduais e nas federais delegadas, principalmente na saída e na volta dos feriados. As equipes vão usar bafômetro, radar e drone, além de fazer abordagens.\n\nPara quem sai de Santa Luzia, vale lembrar que a MG-020 e a MG-010 são rodovias estaduais.\n\nAntes de viajar: faça a revisão do carro, descanse e planeje o caminho. Na estrada, respeite o limite de velocidade, não use o celular e nunca dirija depois de beber. Se chover, reduza a velocidade e acenda os faróis.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #MG010 #MG020 #Natal\n\nFonte da foto: PMMG/Divulgação\nFonte da matéria: Polícia Militar de Minas Gerais",
-  "foco": "-924.0px 0.0px",
+  "legenda": "🖤 Uma servidora da Secretaria de Estado de Educação morreu depois de mais de 2 meses internada. Ela tinha caído durante a evacuação do prédio Minas, na Cidade Administrativa, no bairro Serra Verde, em Venda Nova.\n\nA queda foi em 8 de outubro, quando o alarme de incêndio disparou e os funcionários tiveram que deixar o prédio. Ela foi socorrida e levada para o hospital, onde seguia internada. A morte foi na segunda-feira (21) e foi confirmada pelo governo de Minas nesta quarta (23).\n\nA secretaria lamentou a perda e disse que apoia a família. Segundo a pasta, as causas da morte ainda devem ser esclarecidas pelos profissionais de saúde.\n\nNa época, os bombeiros vistoriaram todos os andares, não encontraram incêndio e liberaram o prédio. O motivo do disparo do alarme ainda é apurado.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #VendaNova #CidadeAdministrativa\n\nFonte da foto: Reprodução/Estado de Minas\nFonte da matéria: O Tempo",
+  "foco": "-270.0px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-23/151800_pmrv.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-23/151800_pmrv.jpg"
+  "arte": "artes/2026-12-23/161353_arar.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-23/161353_arar.jpg"
  }
 ]

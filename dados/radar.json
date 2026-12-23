@@ -53,6 +53,19 @@
  },
  {
   "bloco": "rmbh",
+  "fonte": "Hoje em Dia",
+  "titulo": "Caminhão-baú fica completamente destruído após pegar fogo na BR-381, na Grande BH",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWtvcndLMGtkOGtRa0lIdkFNYXY0aTdJbW0wWWdvLUJjd3NSeVFoTmxjbm53X2R3eHVHd0ZqYTUyd1VQZmVRWjZlYncwMWdOYkRtNkM2RElWbU01RlNiN0RBcjhKOThrREVZYzUtZXhUMVNKd1h6SzV1aVV0LUVvaUJHUEJLT20wV0FhTl9ZUjVqQnVfR2NKZE45SU8zeUc4aFV3UDhPNWp0cjU2RGJwd3VzMkhvbmdTMXRabjNrUFVuSVk?oc=5",
+  "ts": 1798031040,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 4,
+  "hora": "23/12 10:04"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "ONDA SUL",
   "titulo": "Ação solidária de Natal presenteia crianças da Escola Municipal Santa Luzia e da creche do Itaci em Carmo",
   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaGFSbWo0T1FpbDNJRHhLQTlkNWU5R2twZ1Nma2NxTzloajlKWmpPWGtTS0E0M01Hai1ZSTZjQmhCZWpoMC02Q1F0TlFGZDUtelVUNW13YnU4X2UxVFQ5WVNpZXBtSnhycE4zaHFOaGd0OTN0V0NoU3h3b2FhMnVydFJqaURDQXlhdl9INDYwNm1MM1JscFgtSHlFVkhXVlhxeFNOcDh4MXA0Ri1RSlZLa0hFTVNjbG1PdVJ6b0ZzTkhmdGZuZmJyMnEtMXRQT09YSEwxOURn?oc=5",
@@ -61,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 5,
   "hora": "23/12 10:03"
  },
  {
@@ -74,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 6,
   "hora": "23/12 10:00"
  },
  {
@@ -87,7 +100,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 6,
+  "n": 7,
   "hora": "23/12 07:41"
  },
  {
@@ -100,7 +113,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": true,
-  "n": 7,
+  "n": 8,
   "hora": "23/12 07:20"
  },
  {
@@ -113,7 +126,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 8,
+  "n": 9,
   "hora": "23/12 06:04"
  },
  {
@@ -126,7 +139,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 9,
+  "n": 10,
   "hora": "23/12 01:50"
  },
  {
@@ -139,7 +152,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 10,
+  "n": 11,
   "hora": "23/12 00:11"
  },
  {
@@ -152,7 +165,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 11,
+  "n": 12,
   "hora": "22/12 18:55"
  },
  {
@@ -165,7 +178,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 12,
+  "n": 13,
   "hora": "22/12 16:36"
  },
  {
@@ -178,7 +191,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 13,
+  "n": 14,
   "hora": "22/12 16:01"
  },
  {
@@ -191,7 +204,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 14,
+  "n": 15,
   "hora": "22/12 15:10"
  },
  {
@@ -204,7 +217,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 15,
+  "n": 16,
   "hora": "22/12 14:49"
  },
  {
@@ -217,7 +230,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 16,
+  "n": 17,
   "hora": "22/12 14:35"
  }
 ]
