@@ -118,32 +118,6 @@
  },
  {
   "bloco": "rmbh",
-  "fonte": "G1",
-  "titulo": "Previsão do tempo hoje para Caeté (MG): Muitas nuvens o dia todo, com aberturas de sol",
-  "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTzYwUE5JSEVjVUdKR3FFTzhxT0VRb2FNYzgwRURKdGlub0I2cFZQeGNRZ0RmX1FHbU9KSXJHQURKYmQ1d08wNnJpNEliQkxHWEZFMGhNbm9oUC1HZ3JfWVdrUGdkYXdodlBfbFBoQ01PRDdraW92VVh2RU1KSkpNa216NXRKdTdIN0tJWC0yeTU3ck5HY2dQSUtiSUFxaWhYYWtZTE81bzJlbTFUdWs0NEdfREVFd1hlVFVEUUJXWk15MV9PMmlDUHdPOUs5T1RmeWNvRjZMRC1taVNYZTBqQ1ZSaXNpVi15VTZsemk5VUVlWHl10gGDAkFVX3lxTFBSaDU1TUFiZ0Vib0ZTYnhtY1FERDdwQU50bm9pUEFDVGdQYmRHT0xidkxNQ3JMWFJPM0lBeWstYV9xOFhwdVdUYi1UMEFhQm1VaVhaREtadE5tRkxXVE5VSnZWOWw3TkJfNmJBYzJMVTlyRVhpeGtuZ25HZm1tZW9RQVQ5QUlxczdMUVZtM3lLWjBBaGNnOHJuVjUxQjFGZ09wSnNTWVRuRTYtSHRIZmVLVG5rTjJxUG9ibkdZV0RJNFZqeGpNT2pFdFNDamFmTUItdFB2WmdISXpwdUs0NlJWV0pKM0l1a0x3VnFXWGFtdWl2OFZxcExMSEZoaGxOVE5WWnM?oc=5",
-  "ts": 1798022495,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 9,
-  "hora": "23/12 07:41"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Por Dentro de Tudo",
-  "titulo": "Vespasiano não terá coleta de lixo no Natal e no Ano Novo; veja quando colocar o lixo na porta",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSGRWS0Z4MjdzQmFPM0RTbGY2ejJXRDE2ekYxNm56d3RJQUxMbUNOM0Z6WG1sV2tzT29xRnJuNjFnNlFwV2pVQ2pDOVFzcEdjMjFEazJLbmlTbmFQUEExVGNUQTB6SXdpMWZ4TmlkUGRLVWZaOG8wSjlKbnRJMG1Pdzl6cGJJRVZfcHphRXJ5TTRYUkRObFAzal85STFSVVg1eVh3VUFTWEpOLUxzM1JaaVBLWDV4NUY2SUtJVDZ3OWE0eFU?oc=5",
-  "ts": 1798021200,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": true,
-  "n": 10,
-  "hora": "23/12 07:20"
- },
- {
-  "bloco": "rmbh",
   "fonte": "Conexão 424",
   "titulo": "Praça do Wilson, em Santa Luzia, não recebe melhorias há 26 anos",
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa3FmWnNsTjhNQkdhbHBZWUs4dlFwRlFUcHlIMEI3R2F6R3N4YnMtNzhlMm5KUER2LVkwUlh4cUw1V1FIYTJCWDJjX05TQ05HampTWEVUazFxMGJFT2JxRjFhTW5GTjkwMEdQUlVjb1hsOHBLMHFoZFFwNkpSSXVxSkZhT19ibndvNzZBa2hmamVHQ0FZT3dhRUhzcFVvZ3FlMDFoeQ?oc=5",
@@ -152,7 +126,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 11,
+  "n": 9,
   "hora": "23/12 06:04"
  },
  {
@@ -165,7 +139,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 12,
+  "n": 10,
   "hora": "23/12 01:50"
  },
  {
@@ -178,20 +152,20 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 13,
+  "n": 11,
   "hora": "23/12 00:11"
  },
  {
   "bloco": "rmbh",
-  "fonte": "Roraima em Tempo",
-  "titulo": "Homem é investigado por estuprar adolescente de 12 anos no bairro Santa Luzia",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZlUzVUN5bHdnQ1BQZ2RBV0hOLTNGMGZaS0d5bmZJOUx1aTdPQmNGSWNKY2NTZmdJN0dpTUptalg2YVlRZ09ZS0FlaWxRWGlNY2NYbTE4c0pySXdmVTRuUGlFc0M2c2FmQ01JSFhoeHJEZFItdjQ0U3pqdjlaZEdzZWk5WW9FUnI2YUhremxodDJmYjh5ZS1iSU44NkxHSWhadnIxMTR0Y0t2MXA0TUk4dk9MR3A0V1nSAbwBQVVfeXFMTjJjVnB4MXBtTTd5eVJnYW1EblM3MG9XRmlGR2FSemZiLUtPQmktZkZmUTNuajQ1c0lTd3IxQnc0MHktN0d1aWtUVVB2VmJQS012aUxEUmlsOXgwLTY5SDVQM2x2ZzZmZzdqMVJQYWJFZVN6blFaeHp5NWN3VkJFdTBzeFRpNG1zNC1lTUh2OHRmaHZIN2wyb3JvX210c0xrMUNzVEJkb3IzSC1BcC1jM2ZmWXZmeERQZEdEZlE?oc=5",
-  "ts": 1797966060,
+  "fonte": "O Amarense – Jornal",
+  "titulo": "Amares: Ferreiros celebra Santa Luzia com quatro dias de devoção, folclore e música",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVjdRVWhybFY5VzRPNzhnZnZVQ1pqUUNhY0VqREFzZkdYc1RrcEU3TVVXMmJja3ctcXdGLTVSTVM4N3VXejBnLW1GM1NiMUNuN3dCNVhLVUprR0puWU5GZzBmVVFCeURRMnFWUGhjUEZPQlFQMHJVTkhYQzR6dUIxWGVDS0FCdjAzbkRtWHlucjFIWExVMGFsZWwxeGFETlY3RmxGRXFB?oc=5",
+  "ts": 1797968160,
   "gnews": true,
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 14,
-  "hora": "22/12 16:01"
+  "n": 12,
+  "hora": "22/12 16:36"
  }
 ]
