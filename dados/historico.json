@@ -608,5 +608,19 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "10:17",
+  "id": "131554_pios",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Surdos de Santa Luzia já têm intérprete de Libras grátis pelo celular, 24h por dia",
+  "titulo_orig": "Governo de Minas amplia atendimento da Central de Libras para os 853 municípios",
+  "link": "https://www.agenciaminas.mg.gov.br/noticia/governo-de-minas-amplia-atendimento-da-central-de-libras-para-os-853-municipios",
+  "fonte": "Agência Minas",
+  "arte": "artes/2026-12-23/131554_pios.jpg",
+  "media_id": "18126392294058027"
  }
 ]
