@@ -1,6 +1,32 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "Folha Vitória",
+  "titulo": "Farol Santa Luzia reabre nesta véspera de Natal em Vila Velha",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVUlvczF1aGhycW1GUlRiOEMyNzFuNGVtUmt6emxqY2VsZFo3b0dyUlNWOFRxb1Q0QWUxLU1iVmh2TzYtN1BqWjVydHc3dy1YaC1laVotcjdFSEF5S2NsVXlTQmlXeDBDaXk3MkFnSDhJWU5BQW04VFl0djI3N2VRcEY3TEQzb2JvQ2N4a0RxdVhJb1MxUnFVTEZ6d1kwcU52RFNoZjVVTGlsS1RXNEd4cEpsanZka0k?oc=5",
+  "ts": 1798048490,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "23/12 14:54"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Por Dentro de Tudo",
+  "titulo": "UBS do Célvia em obras: Vespasiano reforma unidade de saúde para atender melhor a população",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeVBneHY5U0lDVTR1Sm1LMEJYN0VNcGx6eW52bVpfLV96cVBsX1RaUVdCOHJDZFhjT0QyaUQxZk9ZSGRQVDZkeVFBNFg1YmtaVjlSVEExczh1NWxjR0ZhcXBMZUJ0Tmd5anZacmprblhYalFnOXAybVRBd0pwQl9SZ1hwclJoZDN2?oc=5",
+  "ts": 1798048200,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 1,
+  "hora": "23/12 14:50"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Conexão 424",
   "titulo": "Água parada na Avenida das Indústrias em Santa Luzia gera preocupação",
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObWxpdnI1VmQ1U05sa3hKcUlYYzVtSFpxM2hyN1h6bldZUWphNWdZellSbkZhRGJyekJ4MFQwREhaVVRoaFRPNVpNQW56TnFTMjlITmpzY2Z0N1lBLUFHQ2p3V0FUYlpGbDNoc2NTWUxYbVAxVGhtY0pRRXNNZUJ2U1dtUTZYOUljVzl0UDV3a2R4dnJGeXJuSkYyRWNlWm5KOVZnbl9hdw?oc=5",
@@ -9,7 +35,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 0,
+  "n": 2,
   "hora": "23/12 12:08"
  },
  {
@@ -22,7 +48,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 1,
+  "n": 3,
   "hora": "23/12 11:45"
  },
  {
@@ -35,7 +61,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 2,
+  "n": 4,
   "hora": "23/12 11:01"
  },
  {
@@ -48,7 +74,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 3,
+  "n": 5,
   "hora": "23/12 10:40"
  },
  {
@@ -61,7 +87,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 4,
+  "n": 6,
   "hora": "23/12 10:04"
  },
  {
@@ -74,7 +100,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 7,
   "hora": "23/12 10:03"
  },
  {
@@ -87,7 +113,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 6,
+  "n": 8,
   "hora": "23/12 10:00"
  },
  {
@@ -100,7 +126,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 7,
+  "n": 9,
   "hora": "23/12 07:41"
  },
  {
@@ -113,7 +139,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": true,
-  "n": 8,
+  "n": 10,
   "hora": "23/12 07:20"
  },
  {
@@ -126,7 +152,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 9,
+  "n": 11,
   "hora": "23/12 06:04"
  },
  {
@@ -139,7 +165,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 10,
+  "n": 12,
   "hora": "23/12 01:50"
  },
  {
@@ -152,21 +178,8 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 11,
+  "n": 13,
   "hora": "23/12 00:11"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Agora ES",
-  "titulo": "Farol Santa Luzia reabre nesta quinta-feira após manutenção",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRk1LX3ZTbWg2akREQmZXeDdYYW9VS051QW5qSVBKYzM5bnlUWk44Q1JRSl9uM0dGbkFvc3NaUnM4SW9kZHZzczZiX242bGFrSk02UUZXOFJqa0VseUFGaWQ2cnFzRnNTR3hPTTF0UE5oNmRnd05JOU1qNWZBa2M5UUs3Z1Q0cWNoNXVuVUVsQWEydGVialdlTXR5aG4?oc=5",
-  "ts": 1797976531,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 12,
-  "hora": "22/12 18:55"
  },
  {
   "bloco": "rmbh",
@@ -178,46 +191,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 13,
-  "hora": "22/12 16:01"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Por Dentro de Tudo",
-  "titulo": "Hilux clonada bate em viatura da PM em Santa Luzia e dois acabam detidos com drogas e revólver",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeEM2aHY5Z0VyYUY2ejZKMDBYN2VIcjdSX29sdzlvblYzcmI4OU9HWW5ydUJoeWkzUVdMc2hlSGd1ajNpa0xJbFlIcFpvMERGb09kUkVjZ2VZN05FSXJJZ0ptQ19RdTA0NFRYdEF0YVgyQV96Uk9HcTZTY200bVRERTNjdXotdTNqU3drTVBkMEs0Y28wYWRacHlUVXoxaXh5cGhyZ1dHMzU2R0NISnI0LVBMWmtwUUNISThGVGFBamxIVWZx?oc=5",
-  "ts": 1797963000,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
   "n": 14,
-  "hora": "22/12 15:10"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "BH 24 Horas",
-  "titulo": "Abordagem a Hilux com placas clonadas termina com colisão em viatura e apreensão de drogas em Santa Luzia",
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTXd2eVVVMHpUQnhIT2JuSkZYU2VGOFNGLXAxR0NvaVJhRFJpYWRVVGFvdDFlazhpNkVVQjRsYzlTR2NnUFdoZFU0NlJhLV9EVl9JYWVuS1ZORnpkczZnVm9UNWhPaHFxZXpud2dLQ0VmX3g4ZUc0bVlEbmY2bVRncFR3a0VqVU43T2ZVN1EtckswbUJTMEd3Y3BnN095ZEV4QklPMGFqbk5ad29ZN203eGwxS1RTQ2ZmcWhaTmZ3U1BpTHM3b1pOam9meVJxTjRxRE1lR2VCMUdscWhj?oc=5",
-  "ts": 1797961786,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 15,
-  "hora": "22/12 14:49"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Jornal Diário do Povo",
-  "titulo": "Guaraciaba do Norte inaugura brinquedopraça em Santa Luzia",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOejdXYldZTVEzbFFZRHJQTnNGT3JPLVBndS1UcDI3eVNPZHhGQzU1bHN4WmJFYmNacFVQanR0S0hKcnQyYTdvcnlhOUdxUkxtVWdXUFJlX2U5QWJzWEN3WDFqT2trbUNLUzZDZGlmYTNSbHJRaXU2R0dqejJ4NnlkYjdlM1Z1cUIxdkRZc0k4SnZ5M2xXdUJMSVNfblFUdlRhbVgw?oc=5",
-  "ts": 1797960900,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 16,
-  "hora": "22/12 14:35"
+  "hora": "22/12 16:01"
  }
 ]
