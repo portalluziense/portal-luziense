@@ -44,5 +44,17 @@
   "ed": "BELO HORIZONTE",
   "so_site": true,
   "legenda": ""
+ },
+ {
+  "id": "site_vespasiano_lixo",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "VESPASIANO",
+  "titulo": "Vespasiano não terá coleta de lixo no Natal e no Ano-Novo; veja quando colocar na rua",
+  "titulo_orig": "Vespasiano não terá coleta de lixo no Natal e no Ano Novo; veja quando colocar o lixo na porta",
+  "link": "https://pordentrodetudo.com.br/vespasiano-nao-tera-coleta-de-lixo-no-natal-e-no-ano-novo-veja-quando-colocar-o-lixo-na-porta/",
+  "fonte": "Por Dentro de Tudo",
+  "foto": "fotos/site_vespasiano_lixo.jpg",
+  "so_site": true
  }
 ]

@@ -566,5 +566,47 @@
   "fonte": "Prefeitura de Belo Horizonte",
   "arte": "artes/2026-12-23/113500_natalbh.jpg",
   "media_id": "17918656122480915"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "09:17",
+  "id": "121350_aler",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "MINAS GERAIS",
+  "titulo": "Conta da Copasa terá reajuste médio de 7,74% a partir de 22 de janeiro de 2027",
+  "titulo_orig": "Copasa terá reajuste médio de 7,74% nas tarifas em 2027; veja quando começa a valer",
+  "link": "https://www.otempo.com.br/economia/2026/12/23/copasa-tera-reajuste-medio-de-7-74-nas-tarifas-em-2027-veja-quando-comeca-a-valer",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-23/121350_aler.jpg",
+  "media_id": "18192858781413480"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "09:17",
+  "id": "site_vespasiano_lixo",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "VESPASIANO",
+  "titulo": "Vespasiano não terá coleta de lixo no Natal e no Ano-Novo; veja quando colocar na rua",
+  "titulo_orig": "Vespasiano não terá coleta de lixo no Natal e no Ano Novo; veja quando colocar o lixo na porta",
+  "link": "https://pordentrodetudo.com.br/vespasiano-nao-tera-coleta-de-lixo-no-natal-e-no-ano-novo-veja-quando-colocar-o-lixo-na-porta/",
+  "fonte": "Por Dentro de Tudo",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "09:17",
+  "id": "121352_m-bh",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Idosa de 66 anos é morta por engano em ataque a tiros no Primeiro de Maio, em BH",
+  "titulo_orig": "Idosa morre após ser baleada por engano durante ataque a tiros em BH",
+  "link": "https://www.otempo.com.br/cidades/2026/12/23/idosa-morre-apos-ser-baleada-por-engano-durante-ataque-a-tiros-em-bh",
+  "fonte": "O Tempo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
