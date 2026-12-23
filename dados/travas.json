@@ -1,9 +1,4 @@
 {
- "noticia-113500_natalbh": {
-  "quem": "robo-1983-1903",
-  "desde": 1798025524.027394,
-  "min": 180
- },
  "noticia-121350_aler": {
   "quem": "robo-979-1607",
   "desde": 1798028194.4880307,
@@ -28,5 +23,10 @@
   "quem": "claude-1412-622",
   "desde": 1798035459.0608008,
   "min": 180
+ },
+ "rodada-noticias": {
+  "quem": "claude-1412-622",
+  "desde": 1798036499.1323662,
+  "min": 55
  }
 }
