@@ -790,5 +790,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-23/191357_agua.jpg",
   "media_id": "17984457923917934"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "17:17",
+  "id": "201434_atal",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Correios abrem amanhã, véspera de Natal, a partir das 9h, e fecham no dia 25",
+  "titulo_orig": "As agências dos Correios estarão abertas no dia 24/12, véspera de Natal?",
+  "link": "https://www.otempo.com.br/economia/2026/12/23/as-agencias-dos-correios-estarao-abertas-no-dia-24-12-vespera-de-natal",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-23/201434_atal.jpg",
+  "media_id": "17976913965198514"
  }
 ]
