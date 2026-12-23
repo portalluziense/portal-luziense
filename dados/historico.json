@@ -412,5 +412,19 @@
   "fonte": "Rádio Universitária Unimontes / Cotec-Fadenor",
   "arte": "artes/2026-12-22/012501_mil.jpg",
   "media_id": "17881978683573950"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "22:29",
+  "id": "222000_agua",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Falta d'água pode atingir mais de 50 bairros de BH e Nova Lima até quarta à noite",
+  "titulo_orig": "",
+  "link": "https://www.otempo.com.br/cidades/2026/12/22/falta-de-agua-atinge-mais-de-50-bairros-de-bh-e-nova-lima-as-vesperas-do-natal",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-22/222000_agua.jpg",
+  "media_id": "18110836253527446"
  }
 ]
