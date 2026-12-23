@@ -454,5 +454,19 @@
   "fonte": "Arquidiocese de BH",
   "arte": "artes/2026-12-23/091405_8.jpg",
   "media_id": "18126190613070824"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "06:32",
+  "id": "091424_2027",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "MINAS GERAIS",
+  "titulo": "Multas do Detran-MG vão chegar pelo celular a partir de 1º de janeiro de 2027",
+  "titulo_orig": "Multas de trânsito em MG passarão a ser notificadas automaticamente pelo celular em 2027",
+  "link": "https://www.agenciaminas.mg.gov.br/noticia/notificacoes-de-autuacoes-de-transito-do-detran-mg-serao-digitais-a-partir-de-112027",
+  "fonte": "Agência Minas",
+  "arte": "artes/2026-12-23/091424_2027.jpg",
+  "media_id": "17918673096587836"
  }
 ]
