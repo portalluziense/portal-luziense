@@ -53,19 +53,6 @@
  },
  {
   "bloco": "rmbh",
-  "fonte": "Portal Diário do Aço",
-  "titulo": "Diretor da ANTT garante que governo tem orçamento para desapropriações na BR-381 entre BH e Caeté",
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYWhCeF9TcXYyMWppajF2Z0V2TVBPYVBlSVVhZmdrMkMyb1FsSVZaU3YwNWpINHhkVTBrcnV3TlZFOFJYalJsWmFpeDFaMTFSTlQ0Ti1qeFpwY0gteDA1cEZvc0swczZsak83MjhoSEhmbFY0Z1gtUVBFV0Y5VS1IQUN2Z3l5cjdfd3FBWUt2QmNmSlFhWTE2TU4wMGxlMG5YdHU0M0oxaGk5TVlyUzZqQnZZVmpOQnBuVjhvV2VBYmlDa004OHJGR2JfWU5jS1RnUUw0NHhaSGQzeXM?oc=5",
-  "ts": 1797962880,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 4,
-  "hora": "22/12 15:08"
- },
- {
-  "bloco": "rmbh",
   "fonte": "BH 24 Horas",
   "titulo": "Abordagem a Hilux com placas clonadas termina com colisão em viatura e apreensão de drogas em Santa Luzia",
   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTXd2eVVVMHpUQnhIT2JuSkZYU2VGOFNGLXAxR0NvaVJhRFJpYWRVVGFvdDFlazhpNkVVQjRsYzlTR2NnUFdoZFU0NlJhLV9EVl9JYWVuS1ZORnpkczZnVm9UNWhPaHFxZXpud2dLQ0VmX3g4ZUc0bVlEbmY2bVRncFR3a0VqVU43T2ZVN1EtckswbUJTMEd3Y3BnN095ZEV4QklPMGFqbk5ad29ZN203eGwxS1RTQ2ZmcWhaTmZ3U1BpTHM3b1pOam9meVJxTjRxRE1lR2VCMUdscWhj?oc=5",
@@ -74,21 +61,8 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 4,
   "hora": "22/12 14:49"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "AdoroCinema",
-  "titulo": "Angry Birds 3: O Filme: Programação e Sessões Taquaraçu de Minas",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRkw3NXdLWFdBRGxzOGJSbWJaRWxPQV9QOFlGZHBsTUZ5WFh2bHRqWVNCUUU5TDlmZ0Rob1hWV3p3SjIxS0w3UmJlZU8tSVFpWVJvVDRqWHdPSGZHQ256azVweE5IcV9PUmNsOXBSZE1DeHptVWhEcG8tYkJoTzZqOTVqLWZ6X0k?oc=5",
-  "ts": 1797961147,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 6,
-  "hora": "22/12 14:39"
  },
  {
   "bloco": "rmbh",
@@ -100,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 7,
+  "n": 5,
   "hora": "22/12 14:35"
  },
  {
@@ -113,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 8,
+  "n": 6,
   "hora": "22/12 13:50"
  },
  {
@@ -126,7 +100,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 9,
+  "n": 7,
   "hora": "22/12 12:07"
  },
  {
@@ -139,7 +113,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 10,
+  "n": 8,
   "hora": "22/12 09:32"
  },
  {
@@ -152,7 +126,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 11,
+  "n": 9,
   "hora": "22/12 01:13"
  },
  {
@@ -165,7 +139,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 12,
+  "n": 10,
   "hora": "21/12 22:56"
  }
 ]
