@@ -804,5 +804,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-23/201434_atal.jpg",
   "media_id": "17976913965198514"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "17:33",
+  "id": "201433_tsul",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "BH pode ter o fim de ano mais quente da história, com até 38°C, projeta MetSul",
+  "titulo_orig": "Belo Horizonte vai enfrentar o fim de ano mais quente da história, projeta meteorologista da MetSul",
+  "link": "https://www.otempo.com.br/cidades/2026/12/23/belo-horizonte-vai-enfrentar-o-fim-de-ano-mais-quente-da-historia-projeta-meteorologista-da-metsul",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-23/201433_tsul.jpg",
+  "media_id": "18448033990179507"
  }
 ]
