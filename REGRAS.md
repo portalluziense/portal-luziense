@@ -25,6 +25,7 @@ O Portal Luziense é um **portal independente**: tem perfil próprio, marca pró
 
 ## 3. ONDE BUSCAR NOTÍCIA
 - `python3 robo/radar.py 8` grava `dados/radar.json` com as notícias novas das fontes (Google Notícias com buscas de Santa Luzia, bairros, cidades de fronteira e estradas em volta; Prefeitura de Santa Luzia; BHAZ). Ele já tira o que já foi postado.
+- **GRANDE BH LIBERADA PARA NÃO FICAR SEM POST (Israel, 22/12/2026, 21h55):** Santa Luzia continua sempre em primeiro lugar. Se na rodada não houver pauta nova de Santa Luzia ou das cidades em volta, publique de 1 a 2 notícias de **toda a Grande BH** que interessem ao morador: falta de água, ônibus, trânsito, temporal, segurança, saúde, emprego, serviços. Use `plantao.py 180` e as matérias da região dos grandes portais. Balão com o nome da cidade. Não descarte mais por "fora da região" quando for Grande BH, e a rodada não termina sem post se houver pauta boa. Matéria que acusa ou cobra alguém continua esperando o OK dele.
 - Campo `prio`: **1 = Santa Luzia** (vem primeiro; **tudo que cita Santa Luzia MG entra**), 2 = cidades de fronteira e estradas em volta, 3 = BH Norte/Venda Nova, metrô e ônibus metropolitano.
 - Os perfis de Instagram, secretarias, sites e grupos que o Israel mandar depois entram como fontes aqui.
 - **Cuidado com "Santa Luzia" de outro lugar**: Santa Luzia (PB), (MA), (BA), Santa Luzia d'Oeste (RO), bairro Santa Luzia de Juiz de Fora, Soledad (Colômbia) etc. **Só vale Santa Luzia, Minas Gerais, região metropolitana de BH.** Na dúvida, abra o link e confira.
