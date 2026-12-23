@@ -53,19 +53,6 @@
  },
  {
   "bloco": "rmbh",
-  "fonte": "Por Dentro de Tudo",
-  "titulo": "Duas picapes somem em quatro dias e moradores de bairro de Vespasiano cobram mais segurança",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdi1ONWx0Nmprei0xTS1nMnJ4NG1xSHA0cExteUpfbmNZZlZCdHp1eG10S1ZfMHBBV0ZReDlnbFgtYmQxLVVpT0xjdERVYmtzUnlNYm1wMXhaNV9wc3ZGSUpxMXZ0a01HSEVSMWxtaUNnWjhNYllEZkFwTEtYVW9SSk0xbmFUQXhsbXZaV1VHYUVRRktIWWhmeTZUazY1Z3BqaWt1cnNNWUhDam1HOWZmaUt4YzZGWVp6ekkyZVowYU8?oc=5",
-  "ts": 1798037100,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 4,
-  "hora": "23/12 11:45"
- },
- {
-  "bloco": "rmbh",
   "fonte": "ONDA SUL",
   "titulo": "Ação solidária de Natal presenteia crianças da Escola Municipal Santa Luzia e da creche do Itaci em Carmo",
   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaGFSbWo0T1FpbDNJRHhLQTlkNWU5R2twZ1Nma2NxTzloajlKWmpPWGtTS0E0M01Hai1ZSTZjQmhCZWpoMC02Q1F0TlFGZDUtelVUNW13YnU4X2UxVFQ5WVNpZXBtSnhycE4zaHFOaGd0OTN0V0NoU3h3b2FhMnVydFJqaURDQXlhdl9INDYwNm1MM1JscFgtSHlFVkhXVlhxeFNOcDh4MXA0Ri1RSlZLa0hFTVNjbG1PdVJ6b0ZzTkhmdGZuZmJyMnEtMXRQT09YSEwxOURn?oc=5",
@@ -74,7 +61,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 4,
   "hora": "23/12 10:03"
  },
  {
@@ -87,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 6,
+  "n": 5,
   "hora": "23/12 10:00"
  },
  {
@@ -100,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 7,
+  "n": 6,
   "hora": "23/12 06:04"
  },
  {
@@ -113,7 +100,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 8,
+  "n": 7,
   "hora": "23/12 01:50"
  },
  {
@@ -126,7 +113,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 9,
+  "n": 8,
   "hora": "23/12 00:11"
  }
 ]
