@@ -71,5 +71,29 @@
   "portal": "luziense",
   "ed": "BELO HORIZONTE",
   "so_site": true
+ },
+ {
+  "id": "104500_catira",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Filipe Catira segue em estado crítico no Hospital João XXIII, em BH, dizem fontes",
+  "titulo_orig": "Filipe Catira segue em estado crítico no Hospital João XXIII, em BH, dizem fontes",
+  "link": "",
+  "fonte": "Portal Luziense",
+  "foto": "fotos/104500_catira.jpg",
+  "assunto": [
+   0.18,
+   0,
+   0.8,
+   0.44
+  ],
+  "legenda": "🙏 O estado de saúde de Filipe Catira é crítico. O influenciador luziense está internado no Hospital João XXIII, em Belo Horizonte.\n\nA informação é de pessoas que acompanham o caso dentro do hospital. Segundo elas, o quadro é de grande gravidade e exige cuidados intensivos.\n\nA família já pediu orações, e o Portal Luziense se une a esse pedido: vamos todos orar pelo Filipe.\n\nAs informações não são de boletim médico oficial. Vamos atualizar assim que houver novidades.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #FilipeCatira\n\nFonte da foto: Reprodução/Redes sociais\nFonte da matéria: Portal Luziense",
+  "foco": "0.0px 0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-23/104500_catira.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-23/104500_catira.jpg",
+  "pedido_israel": true
  }
 ]
