@@ -1,19 +1,6 @@
 [
  {
   "bloco": "rmbh",
-  "fonte": "bhaz.com.br",
-  "titulo": "Obras da trincheira da Cristiano Machado avançam para escavação do túnel em BH",
-  "link": "https://bhaz.com.br/noticias/bh/obras-da-trincheira-na-cristiano-machado-com-a-vilarinho-entra-em-nova-fase/",
-  "ts": 1798129763,
-  "gnews": false,
-  "concorrente": false,
-  "prio": 3,
-  "ja_no_site": false,
-  "n": 0,
-  "hora": "24/12 13:29"
- },
- {
-  "bloco": "rmbh",
   "fonte": "Edenevaldo Alves",
   "titulo": "“Tem que juntar os lixos no meio da rua por causa da lagoa de esgoto, o carro do lixo não passa”, diz morador do Santa Luzia em Petrolina",
   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQQXJTNnh5aGdpWW9oVEU3VnB6Vk9oRDlzc2ZpaUxld1VCNTBsM2lDVkdvUFhTazlDNWY4MHdVSEZfSHVtYWViUUhLbDIzLWp0Sy1ycDM4cnVkQUtRa0tPel9DT00tNGtMWW5CUjIwWlA2alFpUS1hZlBNbTRLWmMxbUtKWV80cGZtOTNDOVZLTkV1S0xRSmlkakJfNnd3MlRtZExoRThjSVpNekFURzlidlg3QWtaclJYNmFEYnVVNjhSRVJuVmJIYXQ3bDFTeTZodGU3Zk1nVUpVNHBJUFcwbHhSS2FDbXhUbFFLaVZFNzZXSWs5Y2MtXw?oc=5",
@@ -22,7 +9,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 1,
+  "n": 0,
   "hora": "24/12 13:00"
  },
  {
@@ -35,7 +22,7 @@
   "concorrente": false,
   "prio": 3,
   "ja_no_site": false,
-  "n": 2,
+  "n": 1,
   "hora": "24/12 12:10"
  },
  {
@@ -48,7 +35,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 2,
   "hora": "24/12 11:15"
  },
  {
@@ -56,6 +43,19 @@
   "fonte": "Jornal Opinião :. Caeté MG",
   "titulo": "Analisando nossa Caeté",
   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNVTM5N3pGZjhvb1lWRzlQeHMwdUd5WnFUQlNMZEkzSko4MUxheWQxclFnc0E4ODFrSG5YVXpYTi1lZ1pQVFJyMTJnVzhleGowQlgtai1jZG16M2VIWTE3TkNhdFF4QQ?oc=5",
+  "ts": 1798120800,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 3,
+  "hora": "24/12 11:00"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Jornal Opinião :. Caeté MG",
+  "titulo": "Caeté terá Natal e Réveillon de sol e calor, com temperaturas de até 33ºC",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQXzl0TUduNlFJUFQ0SmtYZ25jaEluQTFrRG1WNDJ4a0pPUGU0UkJUbXFLalZENURiUDFuektqRFFIMFJKRTRzdy1aZ0lNTE1XeWtwaGNXTF9QYUFqMHR5YlZYM05rSGpuLXhVaEFDVHBNT3N3RXBPenJFN3BjU3hQVWNGZS1ubnJxRTlCOEpDTjdkMkxJU3Y3NDVzQUhxdi1SM3hwRmN6dGM?oc=5",
   "ts": 1798120800,
   "gnews": true,
   "concorrente": false,
@@ -92,29 +92,16 @@
  },
  {
   "bloco": "rmbh",
-  "fonte": "n3news.com.br",
-  "titulo": "Trânsito intenso e dois acidentes marcam a BR-381 na véspera de Natal em BH",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcklkcTQxd3JsMlZicTRWWjV2ZlJzSkMtNXRxRGVpLU5rVWhTellzblF5RHlZNXBLQUFCanJJRFFEbURTbjhWYWRqRmRwaUgtelJEd0FlUC1PQjFYdFlwTUFGR0l6al9RQ055MkdnUHBZMWJwNFRMWmJTMUt4WVI5UnB6dThEVXBo?oc=5",
-  "ts": 1798110360,
+  "fonte": "Jornal Opinião :. Caeté MG",
+  "titulo": "Muito além dos presentes: uma corrente de amor transforma o Natal de cerca de 100 idosos em Caeté",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa2hkZnFIYzNLQkRHX2hXUmZzQmFiaXRELW96cEFHOWtIVDV1cTNkeWhZUmt6b1BsUm1uVHJyeW5hNjh5WGZUY0lwRUN2d01QUVRpckQ2Qks2dXdEWTRQQ3VEZFh1dWFJZmxiUU1EQWwzd2dPcW0waU8wYnpTYlNjRl9JSlVDekpFMExFdWgwcTBRMnYtcGRVOU5tN1h5Nmo5cEJnTGEzQnJjVnZzdmZna1Rlb2lCaXJNU2l1SDdSS2tUTG9ZU1FibA?oc=5",
+  "ts": 1798120800,
   "gnews": true,
   "concorrente": false,
   "prio": 2,
-  "ja_no_site": true,
+  "ja_no_site": false,
   "n": 7,
-  "hora": "24/12 08:06"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Rádio Itatiaia",
-  "titulo": "Saída para o Natal tem trânsito intenso na BR-381, em BH; veja vídeo",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMFdWOUJpVTdORHlWZUJYNjBrUjFFMDZENW9fN3hMcGI3cU91TGVsVkRsMDNWTzFleVRlZVpRaC1aSmYyWFAySDBsTkpKTjBSeW1MdERURjRiNW9Qd09BY180Q1BrMUNtMGhKb2xWRHNFMllRNGNfZGZoM19ibHdqRk9ZRVU2alpzWFZhTnpNa0hnT1o4WmxuYUJmVEZYNDNQaWFmX042NWVtTUVOaXR0WE5YZw?oc=5",
-  "ts": 1798108871,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": true,
-  "n": 8,
-  "hora": "24/12 07:41"
+  "hora": "24/12 11:00"
  },
  {
   "bloco": "rmbh",
@@ -126,7 +113,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 9,
+  "n": 8,
   "hora": "24/12 07:10"
  },
  {
@@ -139,7 +126,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": true,
-  "n": 10,
+  "n": 9,
   "hora": "24/12 06:03"
  },
  {
@@ -152,7 +139,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 11,
+  "n": 10,
   "hora": "24/12 03:25"
  },
  {
@@ -165,7 +152,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 12,
+  "n": 11,
   "hora": "24/12 01:49"
  },
  {
@@ -178,7 +165,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 13,
+  "n": 12,
   "hora": "24/12 00:09"
  },
  {
@@ -191,7 +178,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 14,
+  "n": 13,
   "hora": "23/12 22:25"
  },
  {
@@ -204,20 +191,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 15,
+  "n": 14,
   "hora": "23/12 17:29"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "SpaceRef",
-  "titulo": "Tempo em Sítio Santa Luzia (São Paulo) – Hora a hora, satélite ao vivo e 15 dias",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORDFpRl9GSi1DcE9WX0JKcG5XWUdKMlJCUXN2QmFEclkzNmZkWklXMzRVMmp5NDlNMElqQnJkQjg5NHZOcjc3NGRNRWhnZ21MRXo3QzBHZHNnMjBxMjdtay02Z2h6Z1NwVUtqWWlkd1dYUGN6QkpVSUU0SHJoaWp2Y0pR?oc=5",
-  "ts": 1798052400,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 16,
-  "hora": "23/12 16:00"
  }
 ]
