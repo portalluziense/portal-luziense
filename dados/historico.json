@@ -1000,5 +1000,61 @@
   "fonte": "Conexão 424",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "09:18",
+  "id": "2412_radar",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "MG-010",
+  "titulo": "MG-010 tem 16 radares até a Serra do Cipó; veja o limite de velocidade de cada ponto",
+  "titulo_orig": "Radar no caminho do Natal: quantos pontos esperam quem vai à Serra do Cipó, Capitólio e Tiradentes",
+  "link": "https://www.otempo.com.br/cidades/2026/12/23/radar-no-caminho-do-natal-quantos-pontos-esperam-quem-vai-a-serra-do-cipo-capitolio-e",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-24/2412_radar.jpg",
+  "media_id": "17999989092116558"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "09:19",
+  "id": "2412_catraca",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Ônibus de BH não cobram passagem amanhã, dia de Natal, nem no domingo; veja a regra",
+  "titulo_orig": "Catraca Livre aumenta em 40% o número de passageiros aos domingos e feriados em BH, informa a PBH | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/catraca-livre-aumenta-em-40-o-numero-de-passageiros-aos-domingos-e-feriados-em-bh-informa-a-pbh/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "09:19",
+  "id": "121512_idos",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Carro bate em mureta do Anel Rodoviário e deixa 2 feridos na Pampulha, em BH",
+  "titulo_orig": "Acidente no Anel Rodoviário de BH deixa dois feridos",
+  "link": "https://www.otempo.com.br/cidades/2026/12/24/acidente-no-anel-rodoviario-de-bh-deixa-dois-feridos",
+  "fonte": "O Tempo",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "09:19",
+  "id": "121515_pios",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "VESPASIANO",
+  "titulo": "Detran-MG troca papel por aplicativo na prova de direção em Vespasiano e região",
+  "titulo_orig": " Detran-MG moderniza exames práticos de direção com aplicativo em 24 municípios",
+  "link": "https://www.agenciaminas.mg.gov.br/noticia/detran-mg-moderniza-exames-praticos-de-direcao-com-aplicativo-em-24-municipios",
+  "fonte": "Agência Minas",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]

@@ -70,12 +70,12 @@
   "id": "121512_idos",
   "foto": "fotos/121512_idos.jpg",
   "portal": "luziense",
-  "ed": "SITE",
+  "ed": "BELO HORIZONTE",
   "so_site": true
  },
  {
   "link": "https://www.agenciaminas.mg.gov.br/noticia/detran-mg-moderniza-exames-praticos-de-direcao-com-aplicativo-em-24-municipios",
-  "titulo": "Exame de direção troca papel por aplicativo em Vespasiano e Lagoa Santa",
+  "titulo": "Detran-MG troca papel por aplicativo na prova de direção em Vespasiano e região",
   "fonte": "Agência Minas",
   "bloco": "rmbh",
   "concorrente": false,
@@ -87,7 +87,7 @@
   "id": "121515_pios",
   "foto": "fotos/121515_pios.jpg",
   "portal": "luziense",
-  "ed": "SITE",
+  "ed": "VESPASIANO",
   "so_site": true
  }
 ]
