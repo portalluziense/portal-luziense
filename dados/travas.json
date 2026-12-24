@@ -1,9 +1,4 @@
 {
- "noticia-2412_cesta": {
-  "quem": "robo-20134-9291",
-  "desde": 1798139891.2899477,
-  "min": 180
- },
  "noticia-2412_recorde": {
   "quem": "robo-18627-3474",
   "desde": 1798143418.5950263,
@@ -27,6 +22,11 @@
  "noticia-2412_drone": {
   "quem": "robo-5878-9327",
   "desde": 1798150612.2075992,
+  "min": 180
+ },
+ "noticia-2412_adocao": {
+  "quem": "robo-6620-8873",
+  "desde": 1798151583.3754623,
   "min": 180
  }
 }
