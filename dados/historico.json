@@ -1140,5 +1140,19 @@
   "fonte": "Rede 98",
   "arte": "artes/2026-12-24/2412_confins.jpg",
   "media_id": "18038990267672970"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "13:31",
+  "id": "2412_barbearia",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BETIM",
+  "titulo": "Homem é morto a tiros enquanto cortava o cabelo em barbearia de Betim, diz PM",
+  "titulo_orig": "Homem é morto a tiros enquanto corta cabelo em barbearia no bairro Granja Verde",
+  "link": "https://www.otempobetim.com.br/cidades/2026/12/23/homem-e-morto-a-tiros-enquanto-corta-cabelo-em-barbearia-no-bairro-granja-verde",
+  "fonte": "O Tempo Betim",
+  "arte": "artes/2026-12-24/2412_barbearia.jpg",
+  "media_id": "17961421455275702"
  }
 ]
