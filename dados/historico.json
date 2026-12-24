@@ -1182,5 +1182,19 @@
   "fonte": "Prefeitura de Belo Horizonte",
   "arte": "artes/2026-12-24/2412_trincheira.jpg",
   "media_id": "18023112632998091"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "16:19",
+  "id": "2412_cesta",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Cesta de alimentos grátis em BH: prazo para retirar acaba na segunda-feira (28)",
+  "titulo_orig": "Prazo para retirar cesta nas férias em BH termina na próxima segunda (28); saiba como garantir o benefício",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/prazo-para-retirar-cesta-nas-ferias-em-bh-termina-na-proxima-segunda-28-saiba-como-garantir-o-beneficio/",
+  "fonte": "Itatiaia",
+  "arte": "artes/2026-12-24/2412_cesta.jpg",
+  "media_id": "17960647914033329"
  }
 ]
