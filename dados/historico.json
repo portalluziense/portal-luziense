@@ -1266,5 +1266,19 @@
   "fonte": "Prefeitura de Betim",
   "arte": "artes/2026-12-24/2412_adocao.jpg",
   "media_id": "17913535830332075"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "20:15",
+  "id": "2412_catedral",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Catedral Cristo-Rei, na região Norte de BH, deve ficar pronta em 2029, diz arcebispo",
+  "titulo_orig": "Dom Walmor celebra Missa de Natal e prevê conclusão da Catedral Cristo-Rei, em BH, em 2029",
+  "link": "https://www.otempo.com.br/cidades/2026/12/24/dom-walmor-celebra-missa-de-natal-e-preve-conclusao-da-catedral-cristo-rei-em-bh-em-2029",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-24/2412_catedral.jpg",
+  "media_id": "18236347495336284"
  }
 ]
