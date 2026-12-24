@@ -916,5 +916,19 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "06:36",
+  "id": "2412_abre",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Zoológico de BH fecha às 12h hoje; veja o que muda na capital até domingo (27)",
+  "titulo_orig": "Veja o que abre e o que fecha em BH no feriado de Natal",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/24/veja-o-que-abre-e-o-que-fecha-em-bh-no-feriado-de-natal.ghtml",
+  "fonte": "g1",
+  "arte": "artes/2026-12-24/2412_abre.jpg",
+  "media_id": "17980522002175723"
  }
 ]
