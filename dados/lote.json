@@ -1,26 +1,53 @@
 [
  {
-  "id": "2412_cesta",
+  "id": "2412_recorde",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "VENDA NOVA",
+  "titulo": "Venda Nova chega a 35,3°C e tem o 3º dia de dezembro mais quente desde 1960",
+  "titulo_orig": "Véspera de Natal de 2026 é o 3º dia mais quente de dezembro da história de BH",
+  "link": "https://www.otempo.com.br/cidades/2026/12/24/vespera-de-natal-de-2026-e-o-3-dia-mais-quente-de-dezembro-da-historia-de-bh",
+  "fonte": "O Tempo",
+  "foto": "fotos/2412_recorde.jpg",
+  "assunto": [
+   0.3,
+   0.02,
+   0.6,
+   0.3
+  ],
+  "credito_foto": "Gladyston Rodrigues/EM/D.A Press",
+  "legenda": "🌡️ Véspera de Natal de calor histórico aqui do lado!\n\nVenda Nova marcou 35,3 °C às 14h45 desta quinta-feira (24). Segundo a Defesa Civil de BH, é a 3ª maior temperatura registrada em dezembro na capital desde 1960. Só perde para 1º de dezembro de 2023 (35,7 °C) e 28 de dezembro de 2025 (35,5 °C).\n\nAmanhã, dia de Natal, a previsão é de 35 °C de novo, com pouca chance de chuva e ar muito seco. Santa Luzia segue no alerta vermelho de onda de calor, que vai até segunda-feira (28).\n\nBeba bastante água, prefira comida leve e evite o sol entre 10h e 17h. Atenção redobrada com crianças, idosos e pets.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #VendaNova #Calor\n\nFonte da foto: Gladyston Rodrigues/EM/D.A Press\nFonte da matéria: O Tempo, Estado de Minas e Defesa Civil de BH",
+  "texto_site": "Os termômetros chegaram a 35,3 °C em Venda Nova, às 14h45 desta quinta-feira (24), véspera de Natal. Segundo a Defesa Civil de Belo Horizonte, é a terceira maior temperatura já registrada em um mês de dezembro na capital, em uma série que começa em 1960.\n\nSó dois dias de dezembro foram mais quentes: 1º de dezembro de 2023, com 35,7 °C, e 28 de dezembro de 2025, com 35,5 °C. As duas marcas também são de Venda Nova, região vizinha a Santa Luzia.\n\nO dia entrou ainda na lista dos mais quentes de 2026, em quinto lugar. O recorde do ano é de 29 de setembro, quando a capital teve 36,6 °C.\n\nO calor não vai embora no Natal. A previsão da Defesa Civil para esta sexta-feira (25) é de máxima de 35 °C, com pouca chance de chuva e umidade do ar perto de 20% nas horas mais secas.\n\nSanta Luzia também está sob o alerta vermelho de onda de calor do Instituto Nacional de Meteorologia (Inmet), válido até segunda-feira (28).\n\nA orientação é beber água ao longo do dia, preferir comida leve na ceia e no almoço, deixar a casa arejada e evitar sol e exercício ao ar livre entre 10h e 17h. Uma bacia com água no quarto ajuda a aliviar o ar seco.\n\nEm caso de incêndio em lote vago ou mata, os telefones são 193 (Bombeiros) e 199 (Defesa Civil).",
+  "foco": "-67.5px 0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-24/2412_recorde.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-24/2412_recorde.jpg"
+ },
+ {
+  "id": "2412_ferias",
   "bloco": "rmbh",
   "portal": "luziense",
   "ed": "BELO HORIZONTE",
-  "fonte": "Itatiaia",
-  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/prazo-para-retirar-cesta-nas-ferias-em-bh-termina-na-proxima-segunda-28-saiba-como-garantir-o-beneficio/",
-  "titulo_orig": "Prazo para retirar cesta nas férias em BH termina na próxima segunda (28); saiba como garantir o benefício",
-  "titulo": "Cesta de alimentos grátis em BH: prazo para retirar acaba na segunda-feira (28)",
-  "foto": "fotos/2412_cesta.jpg",
-  "credito_foto": "Foto: Divulgação/PBH",
+  "titulo": "Ônibus de BH terão horário de férias a partir de segunda (28); veja o que muda",
+  "titulo_orig": "Ônibus de BH passam a circular com horário de férias a partir de segunda (28), alerta prefeitura",
+  "link": "https://www.otempo.com.br/cidades/2026/12/24/onibus-de-bh-passam-a-circular-com-horario-de-ferias-a-partir-de-segunda-28-alerta-prefeitura",
+  "fonte": "O Tempo",
+  "foto": "fotos/2412_ferias.jpg",
   "assunto": [
-   0.35,
-   0.09,
-   0.78,
-   0.62
+   0.262,
+   0.275,
+   0.75,
+   0.655
   ],
-  "legenda": "🛒 Tem direito à cesta de alimentos da Prefeitura de BH? O tempo está acabando: a retirada vai só até segunda-feira (28), e a Prefeitura avisa que não vai prorrogar.\n\nO Cesta nas Férias é para famílias de alunos da rede municipal e das creches parceiras. É preciso morar em Belo Horizonte, ter renda de até R$ 218 por pessoa e estar com o CadÚnico atualizado até 7 de agosto de 2026. Pouco mais de 19,4 mil cestas já foram entregues.\n\nPara retirar, o responsável pela matrícula consulta o voucher no site da Prefeitura, com o primeiro nome e o CPF. Depois, é só ir ao supermercado indicado com um documento com foto e o número do voucher. Outra pessoa também pode buscar, com procuração assinada e os documentos dos dois.\n\nDúvidas: (31) 3277-8870. O telefone volta a atender na segunda (28), das 8h às 12h e das 13h às 17h.\n\nConhece alguém de BH com filho na escola municipal? Manda este post pra essa pessoa.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #CestaNasFérias\n\nFonte da foto: Divulgação/PBH\nFonte da matéria: Itatiaia e O Tempo",
-  "foco": "-857.4px 0.0px",
+  "zoom": 108,
+  "credito_foto": "Amira Hissa/PBH",
+  "legenda": "🚌 Vai pegar ônibus em BH na semana que vem? Confira o horário antes de sair!\n\nA partir de segunda-feira (28), as linhas convencionais e suplementares da capital rodam com quadro de férias nos dias úteis. A mudança vale até 29 de janeiro.\n\nSegundo a Prefeitura de BH, serão cerca de 7,6% menos viagens, porque o número de passageiros também cai nas férias. Aos sábados, nada muda, e a passagem segue gratuita aos domingos e feriados.\n\nA regra é para os ônibus municipais de BH. Quem sai de Santa Luzia e troca de ônibus na capital deve ficar atento. Os horários estarão nos ônibus, nas estações e no portal da PBH, em \"Dia Útil Férias Verão\".\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #Ônibus\n\nFonte da foto: Amira Hissa/PBH (arquivo)\nFonte da matéria: O Tempo, Estado de Minas e Prefeitura de BH",
+  "texto_site": "Quem pega ônibus em Belo Horizonte precisa conferir o horário antes de sair de casa. A partir de segunda-feira (28), as linhas convencionais e suplementares da capital passam a rodar com o quadro de férias nos dias úteis. A mudança vale até 29 de janeiro de 2027.\n\nDe acordo com a Prefeitura de Belo Horizonte, a oferta de viagens cai cerca de 7,6% no período. A redução esperada no número de passageiros é maior, de 12%, por causa das férias escolares e do trabalho.\n\nSerão 22.647 viagens por dia útil, 74 a mais que na temporada de férias passada, quando foram 22.573.\n\nNem todas as linhas mudam: algumas seguem com o horário de sempre. Aos sábados, nada muda. Aos domingos e feriados, a passagem continua gratuita nos ônibus da capital.\n\nA regra é para os ônibus municipais de BH. O morador de Santa Luzia que desce em uma estação da capital e segue viagem em uma linha municipal deve ficar atento ao novo quadro.\n\nOs horários estarão em cartazes dentro dos ônibus e nas estações. Também podem ser consultados no portal da Prefeitura de BH, na opção \"Dia Útil Férias Verão\".",
+  "foco": "-571.0px -108.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-24/2412_cesta.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-24/2412_cesta.jpg"
+  "arte": "artes/2026-12-24/2412_ferias.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-24/2412_ferias.jpg"
  }
 ]
