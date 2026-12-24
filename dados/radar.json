@@ -1,6 +1,19 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "RCWTV",
+  "titulo": "Prefeitura rescinde contrato de R$ 161 milhões para obras no Santa Luzia",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdzN4S3hqeTRvTHctbnU0YkFYZW5PekcwXzNpemREWndfekw0ckFxb3puaFNab2JEUzNIODFBNTcwYXB0TnlXdlVRU3lDeWNRSjVDRHJlcjFtV0JpdkNKakxyNmE3ZDdUSDUzc0ZYX28wdEVVYVpQek1FNlZyb2lhcDRKbGxMdlFhTkV4ekR0QTFiOHZqc2tsWnR6dEp4dnNkMzY5VEd3MA?oc=5",
+  "ts": 1798070040,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "23/12 20:54"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "GPS Brasília",
   "titulo": "Santa Luzia ganha novas oportunidades de qualificação profissional e geração de renda",
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLVJlendxT0RGdk5YdVhyNWFoVXp3clFhYUtoZ1NLTDBOeXNrTWQyWVFmRDZtMjh2eS15cmlqR2FDMTR2SFVadG8xbGVLeHdrblhfRkRRUDgzeFFndVBITHA2WUd4N1NCa0FiamxVamlOcDhPYnN5UkN1cGF5YjhqcXZvX2hyTFZNSTNZcjJPYXRabnRES3NDOE9xT0dtVTJqUUpYbExIbHIyZ2FFWXBfdU1STQ?oc=5",
@@ -9,7 +22,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 0,
+  "n": 1,
   "hora": "23/12 17:29"
  },
  {
@@ -22,7 +35,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 1,
+  "n": 2,
   "hora": "23/12 14:54"
  },
  {
@@ -35,7 +48,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 2,
+  "n": 3,
   "hora": "23/12 14:50"
  },
  {
@@ -48,7 +61,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 4,
   "hora": "23/12 12:08"
  },
  {
@@ -61,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 5,
   "hora": "23/12 10:03"
  },
  {
@@ -74,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 6,
   "hora": "23/12 10:00"
  },
  {
@@ -87,7 +100,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 6,
+  "n": 7,
   "hora": "23/12 06:04"
  },
  {
@@ -100,7 +113,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 7,
+  "n": 8,
   "hora": "23/12 01:50"
  },
  {
@@ -113,7 +126,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 8,
+  "n": 9,
   "hora": "23/12 00:11"
  }
 ]
