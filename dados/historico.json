@@ -930,5 +930,33 @@
   "fonte": "g1",
   "arte": "artes/2026-12-24/2412_abre.jpg",
   "media_id": "17980522002175723"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "07:15",
+  "id": "2412_br040",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "GRANDE BH",
+  "titulo": "Vai pegar a BR-040? Pico de hoje vai das 6h às 18h; veja os próximos dias cheios",
+  "titulo_orig": "BR-040 deve receber 657 mil veículos no Natal e Réveillon; veja horários de maior movimento",
+  "link": "https://www.otempo.com.br/cidades/2026/12/23/br-040-deve-receber-657-mil-veiculos-no-natal-e-reveillon-veja-horarios-de-maior-movimento",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-24/2412_br040.jpg",
+  "media_id": "18134239489854851"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "07:15",
+  "id": "2412_castelo",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Jovem é preso suspeito de tentar furtar caminhonete com aparelho eletrônico em BH",
+  "titulo_orig": "Homem que furtava carros no Castelo é preso com equipamentos de alta tecnologia",
+  "link": "https://www.otempo.com.br/cidades/2026/12/23/homem-que-furtava-carros-no-castelo-e-preso-com-equipamentos-de-alta-tecnologia",
+  "fonte": "O Tempo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
