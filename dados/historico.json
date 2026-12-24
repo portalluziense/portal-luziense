@@ -1126,5 +1126,19 @@
   "fonte": "Moon BH",
   "arte": "artes/2026-12-24/1224_arcond.jpg",
   "media_id": "18093391979687340"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "13:16",
+  "id": "2412_confins",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "CONFINS",
+  "titulo": "Confins tem 250 voos extras em dezembro e estreia amanhã rota direta para o Uruguai",
+  "titulo_orig": "Confins terá 250 voos extras para atender passageiros no fim de ano",
+  "link": "https://rede98.com.br/98-news/confins-tera-250-voos-extras-para-atender-passageiros-no-fim-de-ano/",
+  "fonte": "Rede 98",
+  "arte": "artes/2026-12-24/2412_confins.jpg",
+  "media_id": "18038990267672970"
  }
 ]
