@@ -1070,5 +1070,19 @@
   "fonte": "O Tempo Betim",
   "arte": "artes/2026-12-24/131414_etim.jpg",
   "media_id": "18137677057916971"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "10:32",
+  "id": "131436_html",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BRASIL",
+  "titulo": "Conta de luz não terá cobrança extra em janeiro; bandeira verde continua valendo",
+  "titulo_orig": "Conta de luz: Aneel mantém bandeira tarifária verde em janeiro",
+  "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
+  "fonte": "g1",
+  "arte": "artes/2026-12-24/131436_html.jpg",
+  "media_id": "18439878070150319"
  }
 ]
