@@ -1,9 +1,4 @@
 {
- "noticia-131414_etim": {
-  "quem": "robo-19158-3907",
-  "desde": 1798118203.059441,
-  "min": 180
- },
  "noticia-131436_html": {
   "quem": "robo-19413-6739",
   "desde": 1798119135.0130732,
@@ -27,6 +22,11 @@
  "noticia-2412_confins": {
   "quem": "robo-20195-5949",
   "desde": 1798128986.4769754,
+  "min": 180
+ },
+ "noticia-2412_barbearia": {
+  "quem": "robo-20424-5090",
+  "desde": 1798129873.547089,
   "min": 180
  }
 }
