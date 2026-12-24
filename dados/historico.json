@@ -1168,5 +1168,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-24/171351_lima.jpg",
   "media_id": "18157123297472038"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "15:16",
+  "id": "2412_trincheira",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BH NORTE",
+  "titulo": "Trincheira da Cristiano Machado com a Vilarinho começa a ser escavada na região Norte",
+  "titulo_orig": "Obras da trincheira da Cristiano Machado com a Vilarinho entram em nova fase com início das escavações",
+  "link": "https://prefeitura.pbh.gov.br/noticias/obras-da-trincheira-da-cristiano-machado-com-vilarinho-entram-em-nova-fase-com-inicio-das",
+  "fonte": "Prefeitura de Belo Horizonte",
+  "arte": "artes/2026-12-24/2412_trincheira.jpg",
+  "media_id": "18023112632998091"
  }
 ]
