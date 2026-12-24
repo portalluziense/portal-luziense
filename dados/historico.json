@@ -1084,5 +1084,33 @@
   "fonte": "g1",
   "arte": "artes/2026-12-24/131436_html.jpg",
   "media_id": "18439878070150319"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "11:17",
+  "id": "141438_tal",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "LAGOA SANTA",
+  "titulo": "Polícia prende suspeito de envolvimento na morte de diarista de Lagoa Santa",
+  "titulo_orig": "Suspeito de matar diarista é preso na manhã da véspera de Natal em Lagoa Santa",
+  "link": "https://pordentrodetudo.com.br/suspeito-matar-diarista-preso-lagoa-santa-vespera-de-natal/",
+  "fonte": "Por Dentro de Tudo",
+  "arte": "artes/2026-12-24/141438_tal.jpg",
+  "media_id": "18124232218953652"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "11:17",
+  "id": "2412_abreu",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Homem é preso suspeito de tentar matar a mãe acamada e o primo no Ribeiro de Abreu",
+  "titulo_orig": "Homem é preso suspeito de tentar matar a mãe e o primo em BH",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/homem-e-preso-suspeito-de-tentar-matar-a-mae-e-o-primo-em-bh/",
+  "fonte": "Itatiaia",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
