@@ -902,5 +902,19 @@
   "fonte": "Prefeitura de BH / g1",
   "arte": "artes/2026-12-24/2412_almoco.jpg",
   "media_id": "18025572728956288"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "06:21",
+  "id": "2412_rodovias",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "MINAS",
+  "titulo": "Vai viajar? Rodovias federais de Minas têm 5 trechos com interdição parcial",
+  "titulo_orig": "Vai viajar no Natal e Réveillon? Confira onde tem obras e interdições em rodovias de Minas",
+  "link": "https://www.otempo.com.br/cidades/2026/12/23/vai-viajar-no-natal-e-reveillon-confira-onde-tem-obras-e-interdicoes-em-rodovias-de-minas",
+  "fonte": "O Tempo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
