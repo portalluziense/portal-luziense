@@ -1,14 +1,4 @@
 {
- "noticia-201434_atal": {
-  "quem": "rodada-x9smgc",
-  "desde": 1798057010.274727,
-  "min": 180
- },
- "noticia-201433_tsul": {
-  "quem": "rodada-x9smgc",
-  "desde": 1798057951.0924163,
-  "min": 180
- },
  "noticia-211425_fra": {
   "quem": "robo-1007-5494",
   "desde": 1798060623.9607444,
@@ -23,5 +13,10 @@
   "quem": "robo-1627-7812",
   "desde": 1798065098.8212256,
   "min": 180
+ },
+ "rodada-noticias": {
+  "quem": "robo-615-5902",
+  "desde": 1798071193.9174302,
+  "min": 55
  }
 }
