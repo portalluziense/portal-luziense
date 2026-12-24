@@ -1,42 +1,26 @@
 [
  {
-  "link": "https://pordentrodetudo.com.br/suspeito-matar-diarista-preso-lagoa-santa-vespera-de-natal/",
-  "titulo": "Polícia prende suspeito de envolvimento na morte de diarista de Lagoa Santa",
-  "fonte": "Por Dentro de Tudo",
+  "id": "1224_arcond",
+  "link": "https://moonbh.com.br/capital-m/2026/12/24/quanto-custa-ar-condicionado-ligado-conta-cemig-onda-calor/",
+  "titulo": "Ar-condicionado por 5 noites pode somar R$ 47 à conta de luz; veja simulação",
+  "titulo_orig": "Onda de calor em Minas: quanto cinco noites de ar-condicionado acrescentam à conta da Cemig?",
+  "fonte": "Moon BH",
   "bloco": "rmbh",
-  "concorrente": false,
-  "gnews": false,
-  "titulo_orig": "Suspeito de matar diarista é preso na manhã da véspera de Natal em Lagoa Santa",
-  "img": "https://pordentrodetudo.com.br/wp-content/uploads/2026/12/preso-suspeito-diarista-lagoa-santa.jpg",
-  "texto": "A Polícia Civil prendeu, na manhã desta quinta-feira (24), véspera de Natal, um jovem de 21 anos suspeito de envolvimento na morte da diarista de 39 anos que estava desaparecida em Lagoa Santa. A prisão foi feita por equipes da Delegacia de Polícia Civil do município.\nA diarista estava desaparecida desde o dia 10 de dezembro. O corpo dela foi encontrado no dia 16, em uma região de mata às margens da rodovia MG-424, em Confins, com sinais de extrema violência.\nDesde o registro do desaparecimento, os investigadores fizeram uma série de diligências, identificaram suspeitos e reuniram elementos de prova sobre o crime. Com o avanço da apuração, a Polícia Civil pediu à Justiça três mandados de busca e apreensão domiciliar e dois mandados de prisão temporária, com prazo de 30 dias — e os pedidos foram deferidos.\nNa operação deflagrada nesta manhã, os policiais cumpriram os três mandados de busca e apreensão e um dos mandados de prisão temporária. O jovem preso foi encaminhado à delegacia.\nSegundo a corporação, as investigações seguem de forma ininterrupta para localizar e prender outros suspeitos, esclarecer a motivação e a dinâmica do crime e responsabilizar todos os envolvidos. Por causa do sigilo das investigações, novas informações serão divulgadas oportunamente, para não comprometer as diligências em andamento.\nFonte: @sjlnaescuta (Instagram)\nFoto: @sjlnaescuta (Instagram)\nEspalhe esta notícia\nA arte vai pronta pra Stories e Reels, com a foto, o título e a marca do portal.\nNão consegui montar o Reel aqui — a legenda está abaixo, é só copiar.\nSalvar o Reel no aparelho",
-  "credito_foto": "Reprodução/SJL na Escuta",
-  "id": "141438_tal",
-  "foto": "fotos/141438_tal_crop.jpg",
   "portal": "luziense",
-  "ed": "LAGOA SANTA",
+  "ed": "GRANDE BH",
+  "foto": "fotos/1224_arcond.jpg",
+  "credito_foto": "Reprodução/Envato",
   "assunto": [
-   0,
-   0.28,
-   0.74,
+   0.22,
+   0.08,
+   0.75,
    0.6
   ],
-  "foco": "0.0px 0.0px",
+  "legenda": "❄️ Vai dormir com o ar-condicionado ligado nesta onda de calor? Uma simulação mostra quanto isso pode pesar na conta da Cemig.\n\nUm aparelho de 12 mil BTUs, ligado 8 horas por noite, acrescenta cerca de R$ 47 em 5 noites. No de 9 mil BTUs, são R$ 37. No de 18 mil, R$ 82. O ventilador de mesa de 40 cm fica em pouco mais de R$ 6.\n\nA conta é do portal Moon BH e considera R$ 1,15 por kWh, já com impostos, e o aparelho em potência nominal o tempo todo. Modelos inverter costumam gastar menos, e o valor muda de casa para casa.\n\nSanta Luzia está em alerta vermelho de calor até segunda-feira (28). Em dezembro e janeiro, a bandeira é verde, sem cobrança extra na conta de luz.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #ContaDeLuz #OndaDeCalor\n\nFonte da foto: Reprodução/Envato\nFonte da matéria: Moon BH",
+  "foco": "-442.1px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-24/141438_tal.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-24/141438_tal.jpg",
-  "legenda": "🚔 Avança a investigação sobre a morte da diarista de Lagoa Santa: um jovem de 21 anos foi preso na manhã desta quinta-feira (24), véspera de Natal.\n\nA Polícia Civil cumpriu um mandado de prisão temporária, que vale por 30 dias, e três mandados de busca e apreensão. Ele é suspeito de envolvimento no crime e foi levado para a delegacia.\n\nA vítima, Luiza Ferreira Costa, de 39 anos, sumiu em 10 de dezembro, quando saiu para trabalhar. O corpo foi achado no dia 16, em uma área de mata às margens da MG-424.\n\nA Justiça autorizou duas prisões, e a polícia ainda procura outros suspeitos. A motivação não foi divulgada, porque o caso corre em sigilo.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #LagoaSanta #GrandeBH\n\nFonte da foto: Reprodução/SJL na Escuta\nFonte da matéria: Polícia Civil, Por Dentro de Tudo e Itatiaia"
- },
- {
-  "id": "2412_abreu",
-  "bloco": "rmbh",
-  "portal": "luziense",
-  "ed": "BELO HORIZONTE",
-  "so_site": true,
-  "titulo": "Homem é preso suspeito de tentar matar a mãe acamada e o primo no Ribeiro de Abreu",
-  "titulo_orig": "Homem é preso suspeito de tentar matar a mãe e o primo em BH",
-  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/homem-e-preso-suspeito-de-tentar-matar-a-mae-e-o-primo-em-bh/",
-  "fonte": "Itatiaia",
-  "foto": "fotos/2412_abreu.jpg"
+  "arte": "artes/2026-12-24/1224_arcond.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-24/1224_arcond.jpg"
  }
 ]
