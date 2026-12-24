@@ -1154,5 +1154,19 @@
   "fonte": "O Tempo Betim",
   "arte": "artes/2026-12-24/2412_barbearia.jpg",
   "media_id": "17961421455275702"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "14:15",
+  "id": "171351_lima",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BH E NOVA LIMA",
+  "titulo": "Água volta a 80% da área afetada em BH e Nova Lima; resto deve voltar até a noite",
+  "titulo_orig": "Rompimento de adutora: 20% da região afetada ainda está sem água em BH e Nova Lima",
+  "link": "https://www.otempo.com.br/cidades/2026/12/24/rompimento-de-adutora-20-da-regiao-afetada-ainda-esta-sem-agua-em-bh-e-nova-lima",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-24/171351_lima.jpg",
+  "media_id": "18157123297472038"
  }
 ]
