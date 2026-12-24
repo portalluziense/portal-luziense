@@ -1210,5 +1210,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-24/2412_recorde.jpg",
   "media_id": "18141118309661606"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "17:32",
+  "id": "2412_ferias",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Ônibus de BH terão horário de férias a partir de segunda (28); veja o que muda",
+  "titulo_orig": "Ônibus de BH passam a circular com horário de férias a partir de segunda (28), alerta prefeitura",
+  "link": "https://www.otempo.com.br/cidades/2026/12/24/onibus-de-bh-passam-a-circular-com-horario-de-ferias-a-partir-de-segunda-28-alerta-prefeitura",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-24/2412_ferias.jpg",
+  "media_id": "18087436391769256"
  }
 ]
