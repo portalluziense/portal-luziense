@@ -1224,5 +1224,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-24/2412_ferias.jpg",
   "media_id": "18087436391769256"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "18:16",
+  "id": "2412_fiscal",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "CONTAGEM",
+  "titulo": "Fiscal de mercado impede furto de picanha e é agredido com muleta em Contagem, diz PM",
+  "titulo_orig": "Fiscal de supermercado da Grande BH é agredido com golpes de muleta por impedir furto de picanha",
+  "link": "https://www.otempo.com.br/cidades/2026/12/24/fiscal-de-supermercado-da-grande-bh-e-agredido-com-golpes-de-muleta-por-impedir-furto-de-picanha",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-24/2412_fiscal.jpg",
+  "media_id": "18354880750285553"
  }
 ]
