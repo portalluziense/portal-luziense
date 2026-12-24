@@ -1,6 +1,19 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "bhaz.com.br",
+  "titulo": "Obras da trincheira da Cristiano Machado avançam para escavação do túnel em BH",
+  "link": "https://bhaz.com.br/noticias/bh/obras-da-trincheira-na-cristiano-machado-com-a-vilarinho-entra-em-nova-fase/",
+  "ts": 1798129763,
+  "gnews": false,
+  "concorrente": false,
+  "prio": 3,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "24/12 13:29"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Edenevaldo Alves",
   "titulo": "“Tem que juntar os lixos no meio da rua por causa da lagoa de esgoto, o carro do lixo não passa”, diz morador do Santa Luzia em Petrolina",
   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQQXJTNnh5aGdpWW9oVEU3VnB6Vk9oRDlzc2ZpaUxld1VCNTBsM2lDVkdvUFhTazlDNWY4MHdVSEZfSHVtYWViUUhLbDIzLWp0Sy1ycDM4cnVkQUtRa0tPel9DT00tNGtMWW5CUjIwWlA2alFpUS1hZlBNbTRLWmMxbUtKWV80cGZtOTNDOVZLTkV1S0xRSmlkakJfNnd3MlRtZExoRThjSVpNekFURzlidlg3QWtaclJYNmFEYnVVNjhSRVJuVmJIYXQ3bDFTeTZodGU3Zk1nVUpVNHBJUFcwbHhSS2FDbXhUbFFLaVZFNzZXSWs5Y2MtXw?oc=5",
@@ -9,7 +22,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 0,
+  "n": 1,
   "hora": "24/12 13:00"
  },
  {
@@ -22,7 +35,7 @@
   "concorrente": false,
   "prio": 3,
   "ja_no_site": false,
-  "n": 1,
+  "n": 2,
   "hora": "24/12 12:10"
  },
  {
@@ -35,7 +48,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 2,
+  "n": 3,
   "hora": "24/12 11:15"
  },
  {
@@ -48,7 +61,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 3,
+  "n": 4,
   "hora": "24/12 11:00"
  },
  {
@@ -61,7 +74,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 4,
+  "n": 5,
   "hora": "24/12 11:00"
  },
  {
@@ -74,7 +87,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 5,
+  "n": 6,
   "hora": "24/12 11:00"
  },
  {
@@ -87,7 +100,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": true,
-  "n": 6,
+  "n": 7,
   "hora": "24/12 08:06"
  },
  {
@@ -100,7 +113,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": true,
-  "n": 7,
+  "n": 8,
   "hora": "24/12 07:41"
  },
  {
@@ -113,7 +126,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 8,
+  "n": 9,
   "hora": "24/12 07:10"
  },
  {
@@ -126,21 +139,8 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": true,
-  "n": 9,
-  "hora": "24/12 06:03"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Por Dentro de Tudo",
-  "titulo": "URGENTE: dois cães desaparecem em Vespasiano e família pede ajuda para encontrá-los",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbF9fM3pTYmp3Z1pSaU5XclZ4WjFONm5OaFBFNWNIVUtZamRXU3VTQUluMVpWemJpNVJaRWN1aTdONzR4Mzc0U3NQTnpQUWxFaC1KVDZUcUNtSzJsUU9mU1JhWUtlQVJMV203TGRnaFRVNXU2RVFiNl9oMDR4anEzaW1NZjliSERMbjh4dVZ3WmVwc3VGbnk4YXIzOFEwc2ZYVV9nVHpjRVBuRVF6bVhUaWV4QUo?oc=5",
-  "ts": 1798102800,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
   "n": 10,
-  "hora": "24/12 06:00"
+  "hora": "24/12 06:03"
  },
  {
   "bloco": "rmbh",
