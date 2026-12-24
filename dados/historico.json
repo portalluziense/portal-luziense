@@ -874,5 +874,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-23/011600_missa.jpg",
   "media_id": "18063444131802499"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "22:22",
+  "id": "catira_nota",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Equipe de Filipe Catira divulga nova nota e diz que ele continua internado no CTI",
+  "titulo_orig": "Equipe de Filipe Catira divulga nova nota e diz que ele continua internado no CTI",
+  "link": "",
+  "fonte": "Portal Luziense",
+  "arte": "artes/2026-12-23/catira_nota.jpg",
+  "media_id": "18094473203283364"
  }
 ]
