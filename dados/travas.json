@@ -1,9 +1,4 @@
 {
- "noticia-2412_trincheira": {
-  "quem": "robo-8808-3128",
-  "desde": 1798136167.1150882,
-  "min": 180
- },
  "noticia-2412_cesta": {
   "quem": "robo-20134-9291",
   "desde": 1798139891.2899477,
@@ -23,5 +18,10 @@
   "quem": "robo-19331-3141",
   "desde": 1798146965.6686628,
   "min": 180
+ },
+ "rodada-noticias": {
+  "quem": "robo-5424-6646",
+  "desde": 1798150399.5255275,
+  "min": 55
  }
 }
