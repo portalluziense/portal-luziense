@@ -11,21 +11,21 @@
   "texto": "A Prefeitura de Betim realiza neste sábado (26) o último Dia de Adoção de cães e gatos de 2026. O evento é gratuito e vai das 9h às 13h, na sede da Secretaria Adjunta de Proteção Animal (Sepa), na rua do Rosário, 1.840, no bairro Angola.\nSegundo a prefeitura, os animais adultos que estarão disponíveis já são castrados. No caso dos filhotes, a Sepa garante a castração quando eles atingirem a idade adequada.\nDurante o evento, a equipe da Sepa orienta os futuros tutores sobre guarda responsável, cuidados veterinários e adaptação do animal à nova casa.\nEm edições anteriores, como o evento de adoção realizado em julho de 2024, a prefeitura pediu que o interessado tivesse mais de 18 anos e levasse documento de identidade e comprovante de residência. A divulgação deste sábado não traz a lista de documentos, então vale confirmar com a Sepa antes de ir.",
   "credito_foto": "Foto: Prefeitura de Betim/Divulgação",
   "id": "2412_adocao",
-  "foto": "fotos/221537_ado.jpg",
+  "foto": "fotos/2412_adocao.jpg",
   "portal": "luziense",
   "ed": "BETIM",
   "assunto": [
-   0.36,
-   0.03,
-   0.68,
-   0.58
+   0.2,
+   0.04,
+   0.93,
+   0.56
   ],
-  "foco": "-429.9px 0.0px",
   "linhas": 3,
   "balao_ok": true,
   "arte": "artes/2026-12-24/2412_adocao.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-24/2412_adocao.jpg",
-  "legenda": "🐶 Quem quer começar 2027 com um novo amigo tem uma última chance neste ano: o Dia de Adoção de cães e gatos de Betim é neste sábado (26).\n\nO evento é gratuito e vai das 9h às 13h, na sede da Secretaria Adjunta de Proteção Animal (Sepa), na Rua do Rosário, 1.840, bairro Angola.\n\nOs animais adultos já estão castrados. Para os filhotes, a Sepa garante a castração quando chegarem à idade certa. A equipe também orienta sobre cuidados veterinários e a adaptação do bicho à nova casa.\n\nA prefeitura não informou quais documentos são exigidos, então vale confirmar com a Sepa antes de sair de casa.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Betim #Adoção\n\nFonte da foto: Prefeitura de Betim/Divulgação\nFonte da matéria: Prefeitura de Betim"
+  "legenda": "🐶 Quem quer começar 2027 com um novo amigo tem uma última chance neste ano: o Dia de Adoção de cães e gatos de Betim é neste sábado (26).\n\nO evento é gratuito e vai das 9h às 13h, na sede da Secretaria Adjunta de Proteção Animal (Sepa), na Rua do Rosário, 1.840, bairro Angola.\n\nOs animais adultos já estão castrados. Para os filhotes, a Sepa garante a castração quando chegarem à idade certa. A equipe também orienta sobre cuidados veterinários e a adaptação do bicho à nova casa.\n\nA prefeitura não informou quais documentos são exigidos, então vale confirmar com a Sepa antes de sair de casa.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Betim #Adoção\n\nFonte da foto: Prefeitura de Betim/Divulgação\nFonte da matéria: Prefeitura de Betim",
+  "foco": "0.0px 0.0px"
  },
  {
   "link": "https://www.poder360.com.br/poder-brasil/pm-usa-drone-para-alertar-contra-rolezinhos-do-grau-em-bh/",

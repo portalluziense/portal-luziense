@@ -1238,5 +1238,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-24/2412_fiscal.jpg",
   "media_id": "18354880750285553"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "19:17",
+  "id": "2412_drone",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Drone da PM com alto-falante dá aviso contra \"rolezinhos\" de moto na Serra, em BH",
+  "titulo_orig": "PM usa drone para alertar contra \"rolezinhos do grau\" em BH",
+  "link": "https://www.poder360.com.br/poder-brasil/pm-usa-drone-para-alertar-contra-rolezinhos-do-grau-em-bh/",
+  "fonte": "g1 Minas e Poder360",
+  "arte": "artes/2026-12-24/2412_drone.jpg",
+  "media_id": "18140366317596460"
  }
 ]
