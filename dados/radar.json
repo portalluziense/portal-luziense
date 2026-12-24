@@ -1,16 +1,29 @@
 [
  {
   "bloco": "rmbh",
-  "fonte": "Rádio Itatiaia",
-  "titulo": "Saída para o Natal tem trânsito intenso na BR-381, em BH; veja vídeo",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMFdWOUJpVTdORHlWZUJYNjBrUjFFMDZENW9fN3hMcGI3cU91TGVsVkRsMDNWTzFleVRlZVpRaC1aSmYyWFAySDBsTkpKTjBSeW1MdERURjRiNW9Qd09BY180Q1BrMUNtMGhKb2xWRHNFMllRNGNfZGZoM19ibHdqRk9ZRVU2alpzWFZhTnpNa0hnT1o4WmxuYUJmVEZYNDNQaWFmX042NWVtTUVOaXR0WE5YZw?oc=5",
-  "ts": 1798108936,
+  "fonte": "n3news.com.br",
+  "titulo": "Trânsito intenso e dois acidentes marcam a BR-381 na véspera de Natal em BH",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcklkcTQxd3JsMlZicTRWWjV2ZlJzSkMtNXRxRGVpLU5rVWhTellzblF5RHlZNXBLQUFCanJJRFFEbURTbjhWYWRqRmRwaUgtelJEd0FlUC1PQjFYdFlwTUFGR0l6al9RQ055MkdnUHBZMWJwNFRMWmJTMUt4WVI5UnB6dThEVXBo?oc=5",
+  "ts": 1798110360,
   "gnews": true,
   "concorrente": false,
   "prio": 2,
-  "ja_no_site": false,
+  "ja_no_site": true,
   "n": 0,
-  "hora": "24/12 07:42"
+  "hora": "24/12 08:06"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Rádio Itatiaia",
+  "titulo": "Saída para o Natal tem trânsito intenso na BR-381, em BH; veja vídeo",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMFdWOUJpVTdORHlWZUJYNjBrUjFFMDZENW9fN3hMcGI3cU91TGVsVkRsMDNWTzFleVRlZVpRaC1aSmYyWFAySDBsTkpKTjBSeW1MdERURjRiNW9Qd09BY180Q1BrMUNtMGhKb2xWRHNFMllRNGNfZGZoM19ibHdqRk9ZRVU2alpzWFZhTnpNa0hnT1o4WmxuYUJmVEZYNDNQaWFmX042NWVtTUVOaXR0WE5YZw?oc=5",
+  "ts": 1798108871,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": true,
+  "n": 1,
+  "hora": "24/12 07:41"
  },
  {
   "bloco": "rmbh",
@@ -22,7 +35,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 1,
+  "n": 2,
   "hora": "24/12 07:10"
  },
  {
@@ -34,8 +47,8 @@
   "gnews": true,
   "concorrente": false,
   "prio": 1,
-  "ja_no_site": false,
-  "n": 2,
+  "ja_no_site": true,
+  "n": 3,
   "hora": "24/12 06:03"
  },
  {
@@ -48,7 +61,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 3,
+  "n": 4,
   "hora": "24/12 06:00"
  },
  {
@@ -56,13 +69,13 @@
   "fonte": "Conexão 424",
   "titulo": "Previsão do tempo para Vespasiano (MG) em 24 de dezembro de 2026",
   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNT2ZwN29ROC1wUG9vd1RqbFRNVWhIZjhrQjBlNGFFQS02djZjamRhX2lJMU5BcjhVUzhDQ3B1b3Ztc0hySVlsU1JoSjBhaTZVdk1HYjQ3bFFxMWllM1ZERGQzTFdoRW1EU3dFV2owX1hmRy0zZTkxaW5UMjRad2VkTDFnQVBDVHl3cDRjdHVMYTY0M3l3Rjl2OFlvWFVnajBsNkEwYmYtSzF4SXNDTEZNUFdvOUNfMnpEUWRVWWdreVpKX0VpWXd1SUdQSm02aTBiQnhKZ2RSanU0NVU0a3JDZGFudGRpSnBsRGc?oc=5",
-  "ts": 1798095483,
+  "ts": 1798095760,
   "gnews": true,
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 4,
-  "hora": "24/12 03:58"
+  "n": 5,
+  "hora": "24/12 04:02"
  },
  {
   "bloco": "rmbh",
@@ -74,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 6,
   "hora": "24/12 03:25"
  },
  {
@@ -87,7 +100,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 6,
+  "n": 7,
   "hora": "24/12 01:51"
  },
  {
@@ -100,7 +113,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 7,
+  "n": 8,
   "hora": "24/12 00:09"
  },
  {
@@ -113,7 +126,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 8,
+  "n": 9,
   "hora": "23/12 22:25"
  },
  {
@@ -126,7 +139,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 9,
+  "n": 10,
   "hora": "23/12 17:29"
  },
  {
@@ -139,7 +152,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 10,
+  "n": 11,
   "hora": "23/12 16:00"
  },
  {
@@ -152,7 +165,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 11,
+  "n": 12,
   "hora": "23/12 14:54"
  },
  {
@@ -165,7 +178,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 12,
+  "n": 13,
   "hora": "23/12 12:08"
  },
  {
@@ -178,7 +191,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 13,
+  "n": 14,
   "hora": "23/12 10:03"
  },
  {
@@ -191,7 +204,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 14,
+  "n": 15,
   "hora": "23/12 10:00"
  }
 ]
