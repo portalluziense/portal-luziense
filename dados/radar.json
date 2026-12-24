@@ -1,6 +1,32 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "O Tempo",
+  "titulo": "Moradora da Pampulha enfrenta trânsito da BR-381 para celebrar o Natal na Catedral Cristo-Rei, em BH",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZ0lKNmJmV1p0Yk1YUmFXY29NSEZEVEFEa2xfWnJ1VW1heWlKS18yZzhIYlV5Q0E5SWZhVk5RVjVIeXB4RkxreDlfSFRoTTh0bDZhSURwMnIwdXZRSk83TjczWFJqcU5zdWVxeW9tU3lCeDR3WUhQMWxkSFY0VC1DVkN0TkJwTzJINnpzUkJSQ3QtbDNSS1k3ck5QRUh4ekpxZGJhSXZ2YnlBYlFiSkxJa1M3MVA2eG1MTnoxZU1RMW1WZEhmOWdTTDZ1a3hkYjBtSHlpMWRGQU5NUEI2?oc=5",
+  "ts": 1798148549,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "24/12 18:42"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Tribuna Online",
+  "titulo": "Farol de Santa Luzia reabre para turistas após manutenção em Vila Velha",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa2pOMldUTnhyYkMzYkFITzIwMDNsRVRCSjVHcjRBUk1CYTYtQ0NvdlJWdS1QVEpaQ1ZzWFdlQjBRQTJVdGZmbTAxLV9xLUxyV3IxTnRDTW9TVkdLVFlJZTJYdENLZE11ck5FczJKZFFncGJMVkZVcTJTdzdsU0M2OTVIcjBjT2l2UUdkNmloYzR2R0pVMVhVdmw4Tm0xcHNhVEluYmptc0ZqTkpxaGs3Xw?oc=5",
+  "ts": 1798146611,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 1,
+  "hora": "24/12 18:10"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Edenevaldo Alves",
   "titulo": "“Tem que juntar os lixos no meio da rua por causa da lagoa de esgoto, o carro do lixo não passa”, diz morador do Santa Luzia em Petrolina",
   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQQXJTNnh5aGdpWW9oVEU3VnB6Vk9oRDlzc2ZpaUxld1VCNTBsM2lDVkdvUFhTazlDNWY4MHdVSEZfSHVtYWViUUhLbDIzLWp0Sy1ycDM4cnVkQUtRa0tPel9DT00tNGtMWW5CUjIwWlA2alFpUS1hZlBNbTRLWmMxbUtKWV80cGZtOTNDOVZLTkV1S0xRSmlkakJfNnd3MlRtZExoRThjSVpNekFURzlidlg3QWtaclJYNmFEYnVVNjhSRVJuVmJIYXQ3bDFTeTZodGU3Zk1nVUpVNHBJUFcwbHhSS2FDbXhUbFFLaVZFNzZXSWs5Y2MtXw?oc=5",
@@ -9,7 +35,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 0,
+  "n": 2,
   "hora": "24/12 13:00"
  },
  {
@@ -22,7 +48,7 @@
   "concorrente": false,
   "prio": 3,
   "ja_no_site": false,
-  "n": 1,
+  "n": 3,
   "hora": "24/12 12:10"
  },
  {
@@ -35,73 +61,8 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 2,
-  "hora": "24/12 11:15"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Jornal Opinião :. Caeté MG",
-  "titulo": "Analisando nossa Caeté",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNVTM5N3pGZjhvb1lWRzlQeHMwdUd5WnFUQlNMZEkzSko4MUxheWQxclFnc0E4ODFrSG5YVXpYTi1lZ1pQVFJyMTJnVzhleGowQlgtai1jZG16M2VIWTE3TkNhdFF4QQ?oc=5",
-  "ts": 1798121069,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 3,
-  "hora": "24/12 11:04"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Jornal Opinião :. Caeté MG",
-  "titulo": "Caeté terá Natal e Réveillon de sol e calor, com temperaturas de até 33ºC",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQXzl0TUduNlFJUFQ0SmtYZ25jaEluQTFrRG1WNDJ4a0pPUGU0UkJUbXFLalZENURiUDFuektqRFFIMFJKRTRzdy1aZ0lNTE1XeWtwaGNXTF9QYUFqMHR5YlZYM05rSGpuLXhVaEFDVHBNT3N3RXBPenJFN3BjU3hQVWNGZS1ubnJxRTlCOEpDTjdkMkxJU3Y3NDVzQUhxdi1SM3hwRmN6dGM?oc=5",
-  "ts": 1798120800,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
   "n": 4,
-  "hora": "24/12 11:00"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Jornal Opinião :. Caeté MG",
-  "titulo": "Bancos de Caeté terão atendimento alterado no Natal e no Ano-Novo",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLVEzbTM0OVM5UHBYQ0RiOGZoMmhTVmZmbUY4OGlqTXl1UTdsZzQ0R1RMQmcxQnMzYmQzNzJ3RWQ0Q05DZjdMRFhzWU5LLXVMNkVkYVdEM0ZQXzR4TmNFQkRXb095SElLZDRQVGhzQUpiV05Hdl9vS19TaTJWbC13eXBkaDFmdFRXS2lkRGtMZFRBajVmdzhyM1NSWWNHdEU?oc=5",
-  "ts": 1798120800,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 5,
-  "hora": "24/12 11:00"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Jornal Opinião :. Caeté MG",
-  "titulo": "Ceia de Natal para 6 pessoas pode custar cerca de R$ 190 em Caeté",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTjJybmhMeGJZeXdSMXdDaXk0NGxQM2dsUmh4S1ZqNzA1T1M0anltRGNFMGxhcjdmaXhFbVduZ2NNNzZ2MjRhYjhydUdoOFJ6Y09hWGdkSm9KUXI5Yi1lajBnYU82Z2h4UjlKdmQ3T3lZdnFEWU5ScWZXWlE0bkMzUFVaQ1oxMEN0Z2xSOEZac0tSQ3dGdHZBYUpOWlAzUQ?oc=5",
-  "ts": 1798120800,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 6,
-  "hora": "24/12 11:00"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Jornal Opinião :. Caeté MG",
-  "titulo": "Muito além dos presentes: uma corrente de amor transforma o Natal de cerca de 100 idosos em Caeté",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa2hkZnFIYzNLQkRHX2hXUmZzQmFiaXRELW96cEFHOWtIVDV1cTNkeWhZUmt6b1BsUm1uVHJyeW5hNjh5WGZUY0lwRUN2d01QUVRpckQ2Qks2dXdEWTRQQ3VEZFh1dWFJZmxiUU1EQWwzd2dPcW0waU8wYnpTYlNjRl9JSlVDekpFMExFdWgwcTBRMnYtcGRVOU5tN1h5Nmo5cEJnTGEzQnJjVnZzdmZna1Rlb2lCaXJNU2l1SDdSS2tUTG9ZU1FibA?oc=5",
-  "ts": 1798120800,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 7,
-  "hora": "24/12 11:00"
+  "hora": "24/12 11:15"
  },
  {
   "bloco": "rmbh",
@@ -113,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 8,
+  "n": 5,
   "hora": "24/12 07:10"
  },
  {
@@ -126,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": true,
-  "n": 9,
+  "n": 6,
   "hora": "24/12 06:03"
  },
  {
@@ -139,7 +100,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 10,
+  "n": 7,
   "hora": "24/12 03:25"
  },
  {
@@ -152,7 +113,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 11,
+  "n": 8,
   "hora": "24/12 01:49"
  },
  {
@@ -165,7 +126,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 12,
+  "n": 9,
   "hora": "24/12 00:09"
  },
  {
@@ -178,7 +139,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 13,
+  "n": 10,
   "hora": "23/12 22:25"
  }
 ]
