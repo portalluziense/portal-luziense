@@ -1,6 +1,32 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "Rádio Itatiaia",
+  "titulo": "Saída para o Natal tem trânsito intenso na BR-381, em BH; veja vídeo",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMFdWOUJpVTdORHlWZUJYNjBrUjFFMDZENW9fN3hMcGI3cU91TGVsVkRsMDNWTzFleVRlZVpRaC1aSmYyWFAySDBsTkpKTjBSeW1MdERURjRiNW9Qd09BY180Q1BrMUNtMGhKb2xWRHNFMllRNGNfZGZoM19ibHdqRk9ZRVU2alpzWFZhTnpNa0hnT1o4WmxuYUJmVEZYNDNQaWFmX042NWVtTUVOaXR0WE5YZw?oc=5",
+  "ts": 1798108936,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "24/12 07:42"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Por Dentro de Tudo",
+  "titulo": "Tragédia anunciada: erosão abre cratera em rua em frente a posto de saúde em Santa Luzia",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNczhTa1c0cDc4UXNkcmNMTVFYazdCaFBtOWVRS2oyUkVnX1hiMk9abXZnMFZlVmJlTjhfSDZKb3ppZjRYYmNQQkNtSlA2QW9UNEdpNzZSdHBjaXltcEQwVDVlN1V0OFVkX2NFWFhLMnVlVzdnMnAxTW0zWDZBaC1PaWdPc0NnMU1TWlk4MkVobmZtbFExZHIzeUZXcUNOYmhCbWtxLWphUDlhQTVsZ1pzX0ZkbzVSOFhCOEVN?oc=5",
+  "ts": 1798107000,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 1,
+  "hora": "24/12 07:10"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Conexão 424",
   "titulo": "Trabalhadores da limpeza fazem oração antes do serviço em Santa Luzia",
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcFNJaHVOOXlwUmFLN1h1UmlJTmx5VGdFc2FBZkEwanVqSENFSkV6MWhTdVI3cWNoTXhPanE4bGtNLTV6bE1QbXB2cFZ6d1kwdExHRXJMbGVkNGhPRGY1Smh6TndXc3c4MFlJLVd6TXptYVY1WFo4a1BiV05OX0ZyWVkzNzJJWm12Ync0eEZJTTN0eGxSZXBEWFFhb0dBeEhaOXgzdEl4cw?oc=5",
@@ -9,7 +35,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 0,
+  "n": 2,
   "hora": "24/12 06:03"
  },
  {
@@ -22,7 +48,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 1,
+  "n": 3,
   "hora": "24/12 06:00"
  },
  {
@@ -35,7 +61,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 2,
+  "n": 4,
   "hora": "24/12 03:58"
  },
  {
@@ -48,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 5,
   "hora": "24/12 03:25"
  },
  {
@@ -61,7 +87,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 4,
+  "n": 6,
   "hora": "24/12 01:51"
  },
  {
@@ -74,7 +100,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 7,
   "hora": "24/12 00:09"
  },
  {
@@ -87,7 +113,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 6,
+  "n": 8,
   "hora": "23/12 22:25"
  },
  {
@@ -100,7 +126,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 7,
+  "n": 9,
   "hora": "23/12 17:29"
  },
  {
@@ -113,7 +139,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 8,
+  "n": 10,
   "hora": "23/12 16:00"
  },
  {
@@ -126,7 +152,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 9,
+  "n": 11,
   "hora": "23/12 14:54"
  },
  {
@@ -139,7 +165,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 10,
+  "n": 12,
   "hora": "23/12 12:08"
  },
  {
@@ -152,7 +178,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 11,
+  "n": 13,
   "hora": "23/12 10:03"
  },
  {
@@ -165,7 +191,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 12,
+  "n": 14,
   "hora": "23/12 10:00"
  }
 ]

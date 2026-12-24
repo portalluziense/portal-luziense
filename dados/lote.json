@@ -1,28 +1,74 @@
 [
  {
   "bloco": "rmbh",
-  "fonte": "O Tempo",
-  "titulo": "Vai pegar a BR-040? Pico de hoje vai das 6h às 18h; veja os próximos dias cheios",
-  "link": "https://www.otempo.com.br/cidades/2026/12/23/br-040-deve-receber-657-mil-veiculos-no-natal-e-reveillon-veja-horarios-de-maior-movimento",
+  "fonte": "DeFato Online",
+  "titulo": "PRF reforça a fiscalização nas estradas a partir de hoje; veja o que pode dar multa",
+  "link": "https://defatoonline.com.br/policia-rodoviaria-federal-inicia-operacao-natal-nesta-quinta-feira-saiba-mais/",
   "prio": 2,
-  "titulo_orig": "BR-040 deve receber 657 mil veículos no Natal e Réveillon; veja horários de maior movimento",
-  "credito_foto": "EPR/Divulgação",
-  "id": "2412_br040",
-  "foto": "fotos/2412_br040.jpg",
+  "titulo_orig": "Polícia Rodoviária Federal inicia operação \"Natal\" nesta quinta-feira; saiba mais",
+  "credito_foto": "PRF/Divulgação",
+  "id": "2412_prf",
+  "foto": "fotos/2412_prf.jpg",
   "portal": "luziense",
-  "ed": "GRANDE BH",
-  "legenda": "🚗 Vai pegar a BR-040 neste fim de ano? Hoje, véspera de Natal, o movimento deve ser mais pesado das 6h às 18h.\n\nA EPR Via Mineira, que administra a rodovia entre Belo Horizonte e Juiz de Fora, calcula que 657 mil veículos passem pelo trecho até 4 de janeiro. São 13,55% a mais que no período usado como comparação.\n\nAnote os próximos horários de pico:\n▪️ Domingo (27): das 6h às 22h\n▪️ Quarta (30): das 6h às 19h\n▪️ Quinta (31): das 6h às 18h\n▪️ Domingo (3 de janeiro): das 6h às 22h\n\nPara quem sai de Santa Luzia, a dica é escolher um horário fora dessas faixas e revisar pneus, estepe, freios, luzes e óleo antes de partir. As equipes de socorro médico e mecânico da concessionária atendem 24 horas.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BR040 #Natal #Estrada\n\nFonte da foto: EPR/Divulgação\nFonte da matéria: O Tempo e Estado de Minas",
+  "ed": "MINAS GERAIS",
+  "legenda": "🚔 Vai viajar hoje? A Polícia Rodoviária Federal começou nesta quinta-feira (24) a Operação Natal, com mais policiais e mais fiscalização nas rodovias federais de todo o país, até domingo (27).\n\nPara quem sai de Santa Luzia, o caminho mais comum é a BR-381, que já amanheceu com trânsito pesado na altura do bairro Jardim Vitória, em BH.\n\nAs equipes usam bafômetro e radar portátil. Neste ano, a atenção maior é com a viagem em família:\n▪️ Ninguém além da lotação do carro\n▪️ Cinto para todos, também no banco de trás\n▪️ Criança em bebê-conforto, cadeirinha ou assento de elevação\n▪️ Pet preso, em caixa própria ou com cinto peitoral\n▪️ Malas no porta-malas, sem tapar a visão do motorista\n\nDe janeiro a novembro, a PRF flagrou 113.481 motoristas sem cinto no país, mais do que em todo o ano de 2025.\n\nMande para quem vai pegar a estrada com você.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #PRF #BR381 #Natal\n\nFonte da foto: PRF/Divulgação\nFonte da matéria: PRF, DeFato Online e Rádio Itatiaia",
   "assunto": [
-   0.38,
-   0,
-   0.6,
-   0.62
+   0.435,
+   0.19,
+   0.86,
+   0.605
   ],
-  "texto": "",
-  "foco": "-636.0px 0.0px",
+  "foco": "-921.7px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-24/2412_br040.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-24/2412_br040.jpg"
+  "arte": "artes/2026-12-24/2412_prf.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-24/2412_prf.jpg"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Rádio Itatiaia",
+  "titulo": "BR-381 trava em BH na manhã desta quinta (24) e tem 2 acidentes na saída do Natal",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/saida-para-o-natal-tem-transito-intenso-na-br-381-em-bh-veja-video/",
+  "ts": 1798108936,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "24/12 07:42",
+  "titulo_orig": "Saída para o Natal tem trânsito intenso na BR-381, em BH; veja vídeo | Rádio Itatiaia",
+  "img": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/12/IMAGENS-PORTAL-ITATIAIA-2026-12-24T073918.346.jpg?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
+  "texto": "Saída para o Natal tem trânsito intenso na BR-381, em BH; veja vídeo\nAté o momento, foram registrados dois acidentes na via, um deles foi em Nova União e o outro foi próximo ao trevo de Caeté, na Grande BH; não há registro de feridos O outro acidente envolveu uma carreta e um carro\nA saída para o feriado de Natal na BR-381, na altura do bairro Jardim Vitória, em Belo Horizonte, já tem trânsito caótico nesta quinta-feira (24).\nPor volta das 6h50 da manhã, imagens já mostravam a via já estava com bastante congestionamento.\nAté o momento, foram registrados dois acidentes na BR-381. Um deles foi um capotamento em Nova União, no sentido Belo Horizonte, próximo ao km 400.\nO outro acidente envolveu uma carreta e um carro próximo ao trevo de Caeté, no sentido João Monlevade. A carreta teria fechado o carro, que saiu da pista.\nAté o momento, não há registro de feridos.\nFormada pela PUC Minas, Maria Fernanda Ramos é repórter das editorias Minas Gerais, Brasil e Mundo na Itatiaia. Antes, passou pelo portal R7, da Record.\nJornalista em formação pelo Centro Universitário de Belo Horizonte (UniBH). Integra a equipe da Itatiaia desde 2024 com foco na editoria Minas Gerais.",
+  "credito_foto": "Imagens cedidas à Itatiaia | Geraldo Júnior/ Drone Itatiaia",
+  "id": "111432_0",
+  "foto": "fotos/111432_0.jpg",
+  "portal": "luziense",
+  "ed": "BR-381",
+  "assunto": [
+   0.35,
+   0,
+   0.65,
+   0.95
+  ],
+  "so_site": true
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Conexão 424",
+  "titulo": "Trabalhadores da limpeza fazem oração na avenida antes do serviço em Santa Luzia",
+  "link": "https://conexao424.com.br/trabalhadores-da-limpeza-fazem-oracao-antes-do-servico-na-av-senhor-do-bonfim/",
+  "titulo_orig": "Trabalhadores da limpeza fazem oração antes do serviço em Santa Luzia",
+  "credito_foto": "Reprodução",
+  "id": "111442_2",
+  "foto": "fotos/111442_2.jpg",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "so_site": true,
+  "assunto": [
+   0.3,
+   0.1,
+   0.78,
+   1
+  ]
  }
 ]
