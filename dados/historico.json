@@ -958,5 +958,47 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "08:18",
+  "id": "2412_prf",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "MINAS GERAIS",
+  "titulo": "PRF reforça a fiscalização nas estradas a partir de hoje; veja o que pode dar multa",
+  "titulo_orig": "Polícia Rodoviária Federal inicia operação \"Natal\" nesta quinta-feira; saiba mais",
+  "link": "https://defatoonline.com.br/policia-rodoviaria-federal-inicia-operacao-natal-nesta-quinta-feira-saiba-mais/",
+  "fonte": "DeFato Online",
+  "arte": "artes/2026-12-24/2412_prf.jpg",
+  "media_id": "18409921525205318"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "08:18",
+  "id": "111432_0",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BR-381",
+  "titulo": "BR-381 trava em BH na manhã desta quinta (24) e tem 2 acidentes na saída do Natal",
+  "titulo_orig": "Saída para o Natal tem trânsito intenso na BR-381, em BH; veja vídeo | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/saida-para-o-natal-tem-transito-intenso-na-br-381-em-bh-veja-video/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "08:18",
+  "id": "111442_2",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Trabalhadores da limpeza fazem oração na avenida antes do serviço em Santa Luzia",
+  "titulo_orig": "Trabalhadores da limpeza fazem oração antes do serviço em Santa Luzia",
+  "link": "https://conexao424.com.br/trabalhadores-da-limpeza-fazem-oracao-antes-do-servico-na-av-senhor-do-bonfim/",
+  "fonte": "Conexão 424",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
