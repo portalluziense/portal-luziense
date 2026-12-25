@@ -1,28 +1,28 @@
 [
  {
-  "fonte": "Itatiaia",
+  "fonte": "O Tempo",
   "bloco": "rmbh",
   "concorrente": false,
   "gnews": false,
   "portal": "luziense",
-  "id": "2512_energia",
-  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/falta-de-energia-causa-problemas-no-abastecimento-de-agua-em-oito-bairros-de-bh/",
-  "titulo": "Cabo de energia se rompe e 8 bairros de BH podem ficar sem água até sábado (26)",
-  "titulo_orig": "Falta de energia causa problemas no abastecimento de água em oito bairros de BH",
-  "ed": "BELO HORIZONTE",
-  "foto": "fotos/2512_energia.jpg",
-  "credito_foto": "Alex de Jesus/O TEMPO",
+  "id": "2512_sesc",
+  "link": "https://www.otempo.com.br/entretenimento/2026/12/25/biblioteca-virtual-do-sesc-em-minas-libera-acesso-gratuito-a-mais-de-120-mil-titulos",
+  "titulo": "Biblioteca virtual do Sesc libera mais de 120 mil títulos de graça; veja como usar",
+  "titulo_orig": "Biblioteca Virtual do Sesc em Minas libera acesso gratuito a mais de 120 mil títulos",
+  "ed": "MINAS GERAIS",
+  "foto": "fotos/2512_sesc.jpg",
+  "credito_foto": "Reprodução/O Tempo",
   "assunto": [
-   0.28,
-   0.1,
-   0.8,
-   0.6
+   0.495,
+   0.14,
+   0.762,
+   0.625
   ],
-  "legenda": "🚨 Mais bairros de BH com água falhando neste Natal: desta vez, 8 bairros podem ficar com o abastecimento instável nesta sexta-feira (25).\n\nSegundo a Copasa, um cabo da rede elétrica se rompeu e faltou energia nos sistemas de bombeamento Ferrobel e Marçola.\n\n📍 Bairros que podem ser afetados: Alto Vera Cruz, Fazendinha, Mangabeiras, Marçola, Nossa Senhora da Conceição, Nossa Senhora de Fátima, Serra e Vila Novo São Lucas.\n\n⏰ O conserto na rede elétrica deve terminar até a noite de hoje. A água volta aos poucos, até a manhã de sábado (26).\n\nQuem tem caixa-d'água pode não sentir a falta. Santa Luzia não aparece na lista divulgada, mas vale avisar parentes e amigos que moram nesses bairros. 💧\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #FaltaDeAgua #BeloHorizonte\n\nFonte da foto: Alex de Jesus/O TEMPO (imagem de arquivo)\nFonte da matéria: Itatiaia e Copasa",
-  "foco": "-462.9px 0.0px",
+  "legenda": "📚 Mais de 120 mil títulos no celular, sem pagar nada: a Biblioteca Virtual do Sesc em Minas agora está aberta para qualquer pessoa.\n\nAntes, só usava quem fazia o cadastro presencial nas unidades do Sesc Conecta em Contagem e Poços de Caldas. Agora dá para se cadastrar de casa, e quem mora em Santa Luzia também pode.\n\n📲 Como fazer:\n1. Baixe o aplicativo Sesc em Minas\n2. Na tela inicial, toque em \"Descubra Mais\"\n3. Entre em \"Sesc Conecta\" e preencha o cadastro\n4. O acesso chega por e-mail e vale na plataforma Árvore de Livros, no site ou no aplicativo\n\nO acervo tem livros digitais, quadrinhos, jornais, revistas e mais de 2 mil audiolivros. Também dá para baixar e ler sem internet, além de usar leitura em voz alta e letra adaptada para quem tem dislexia.\n\nMarque aquele amigo que adora ler! 👇\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Livros #Leitura\n\nFonte da foto: Reprodução/O Tempo\nFonte da matéria: O Tempo e Sesc em Minas",
+  "foco": "-592.0px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-25/2512_energia.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-25/2512_energia.jpg"
+  "arte": "artes/2026-12-25/2512_sesc.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-25/2512_sesc.jpg"
  }
 ]

@@ -40,19 +40,6 @@
  },
  {
   "bloco": "rmbh",
-  "fonte": "Portal Amazônia",
-  "titulo": "No estilo amazônico, Papai Noel troca trenó e chega de barco pelo Rio Caeté, no Pará",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xV2pYUVR0VmRxSWZDWWxoeVdnTkF2UEtqOTg5QkJDd0E0Sk4tU1liUHkzYzJXQWVWeTRqc2t6WDhDd0FKTTZRT05TeDFpRzJtU2Npc0pHb2RIVDBYVTVrWWRnN0hZdTBY?oc=5",
-  "ts": 1798200000,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 3,
-  "hora": "25/12 09:00"
- },
- {
-  "bloco": "rmbh",
   "fonte": "Blog do Carlos Britto",
   "titulo": "Final feliz: Após mais de 24h desaparecido, garotinho é encontrado no Santa Luzia",
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzFLZ3lJVXpYNmlkd3NsR1BoVjFBTVlwa09KaFZMSEYwMHNFQVZtQTl0cnE4LU83V0FxX1dNWVk5QUlYNzM3OXdwUkFLWEZoZ2lpNzF5a3lKbWlRb01OZFpBV1loVkNGV2RkREpiLTVfaTVnenlvaHpWX1FHZHhqTUp4S2VZSk5YbEZjOXJPdkViT1hIaU9NTEc0VkZpRm5HeDhoS0psbGdEZTRSTlE?oc=5",
@@ -61,7 +48,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 3,
   "hora": "25/12 08:43"
  },
  {
@@ -74,7 +61,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 4,
   "hora": "25/12 01:50"
  },
  {
@@ -87,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 6,
+  "n": 5,
   "hora": "25/12 00:09"
  },
  {
@@ -100,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 7,
+  "n": 6,
   "hora": "24/12 18:10"
  }
 ]
