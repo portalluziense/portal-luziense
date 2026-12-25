@@ -1686,5 +1686,19 @@
   "fonte": "Por Dentro de Tudo",
   "arte": "artes/2026-12-25/2512_vespasiano.jpg",
   "media_id": "18136424059833885"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "20:18",
+  "id": "2512_virada",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "GRANDE BH",
+  "titulo": "Calorão deve seguir até 1º de janeiro; Santa Luzia está em alerta até segunda (28)",
+  "titulo_orig": "Onda de calor deve persistir até pelo menos 1º de janeiro de 2027, aponta Climatempo",
+  "link": "https://www.itatiaia.com.br/brasil/onda-de-calor-deve-persistir-ate-pelo-menos-1o-de-janeiro-de-2027-aponta-climatempo/",
+  "fonte": "Itatiaia",
+  "arte": "artes/2026-12-25/2512_virada.jpg",
+  "media_id": "18137248795686245"
  }
 ]
