@@ -1406,5 +1406,47 @@
   "fonte": "Rádio Itatiaia e O Tempo",
   "arte": "artes/2026-12-25/2512_rolezinho.jpg",
   "media_id": "17924461119545873"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "10:16",
+  "id": "2512_fogo",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Homem é suspeito de atear fogo em casa com a mulher dentro na manhã de Natal em BH",
+  "titulo_orig": "BH: homem ateia fogo em casa com a esposa dentro",
+  "link": "https://www.em.com.br/gerais/2026/12/7559502-bh-homem-ateia-fogo-em-casa-com-a-esposa-dentro.html",
+  "fonte": "O Tempo, Estado de Minas e Rádio Itatiaia",
+  "arte": "artes/2026-12-25/2512_fogo.jpg",
+  "media_id": "18173648284484792"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "10:17",
+  "id": "2512_neves",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "RIB. DAS NEVES",
+  "titulo": "Homem é morto a tiros na manhã de Natal no bairro Guadalajara, em Ribeirão das Neves",
+  "titulo_orig": "Homem é encontrado morto com disparos de arma de fogo na Grande BH | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/homem-e-encontrado-morto-com-disparos-de-arma-de-fogo-na-grande-bh/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "10:17",
+  "id": "2512_shop",
+  "bloco": "comercio",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Shoppings de BH abrem hoje? Veja o horário da alimentação e dos cinemas no Natal",
+  "titulo_orig": "Shoppings de BH abrem no dia 25 de dezembro? Confira horários de Natal",
+  "link": "https://www.otempo.com.br/economia/2026/12/25/shoppings-de-bh-abrem-no-dia-25-de-dezembro-confira-horarios-de-natal0",
+  "fonte": "O Tempo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
