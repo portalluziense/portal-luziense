@@ -24,5 +24,31 @@
   "balao_ok": true,
   "arte": "artes/2026-12-25/2512_natalquente.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-25/2512_natalquente.jpg"
+ },
+ {
+  "fonte": "O Tempo Betim",
+  "bloco": "rmbh",
+  "concorrente": false,
+  "gnews": false,
+  "portal": "luziense",
+  "id": "2512_vargem",
+  "link": "https://www.otempobetim.com.br/cidades/2026/12/25/prefeitura-proibe-banho-pesca-e-eventos-na-represa-vargem-das-flores-ate-domingo-3",
+  "titulo": "Represa Vargem das Flores, em Betim, tem banho e pesca proibidos até 3 de janeiro",
+  "titulo_orig": "Prefeitura proíbe banho, pesca e eventos na represa Vargem das Flores até domingo (3)",
+  "ed": "BETIM",
+  "foto": "fotos/2512_vargem.jpg",
+  "credito_foto": "Prefeitura de Betim/Divulgação",
+  "assunto": [
+   0.54,
+   0.02,
+   0.96,
+   0.6
+  ],
+  "legenda": "🚫 Ia fugir do calorão na represa? Em Betim, banho, pesca e festa na Vargem das Flores estão proibidos até 3 de janeiro.\n\nA regra vale desde ontem (24), por decreto da Prefeitura de Betim, e cobre a orla, a água e as áreas de preservação que ficam dentro do município.\n\nTambém não pode:\n🚤 usar barco ou praticar esporte náutico por lazer\n⛺ acampar ou passar a noite\n🎆 soltar fogos\n🔊 levar trio elétrico ou carro de som para a orla\n\nSegundo a Prefeitura, a ideia é evitar acidentes e aglomeração e proteger a qualidade da água. Quem mora no entorno continua com acesso liberado à própria casa.\n\n📞 A fiscalização foi reforçada. Para falar com a Guarda Municipal de Betim, ligue 153. Denúncias também podem ser feitas à PM, no 190.\n\nConhece alguém que ia para lá no Réveillon? Manda este post! 👇\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Betim #VargemDasFlores #GrandeBH\n\nFonte da foto: Prefeitura de Betim/Divulgação\nFonte da matéria: O Tempo Betim e Prefeitura de Betim",
+  "foco": "-945.0px 0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-25/2512_vargem.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-25/2512_vargem.jpg"
  }
 ]
