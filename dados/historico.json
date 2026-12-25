@@ -1280,5 +1280,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-24/2412_catedral.jpg",
   "media_id": "18236347495336284"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "21:16",
+  "id": "2412_nogueira",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Morre José Nogueira, um dos fundadores do EPA; velório será no sábado (26), em BH",
+  "titulo_orig": "Morre o empresário José Nogueira, fundador da rede EPA Supermercados",
+  "link": "https://www.otempo.com.br/cidades/2026/12/24/morre-o-empresario-jose-nogueira-fundador-da-rede-epa-supermercados",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-24/2412_nogueira.jpg",
+  "media_id": "18101451662130271"
  }
 ]
