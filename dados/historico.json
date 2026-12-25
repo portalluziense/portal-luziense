@@ -1448,5 +1448,19 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "11:17",
+  "id": "2512_idoso",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Idoso de 85 anos morre atropelado na calçada por moto que fugia da PM em BH",
+  "titulo_orig": "Idoso de 85 anos morre e mulher de 80 fica ferida após motociclista fugir da PM e atropelar casal em BH",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/25/idoso-de-85-anos-morre-e-mulher-de-80-fica-ferida-apos-motociclista-fugir-da-pm-e-atropelar-casal-em-bh.ghtml",
+  "fonte": "g1",
+  "arte": "artes/2026-12-25/2512_idoso.jpg",
+  "media_id": "18121564163321928"
  }
 ]
