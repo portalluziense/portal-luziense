@@ -1,28 +1,28 @@
 [
  {
-  "fonte": "Brasil 61",
+  "fonte": "Itatiaia",
   "bloco": "rmbh",
   "concorrente": false,
   "gnews": false,
   "portal": "luziense",
-  "id": "2512_hemominas",
-  "link": "https://brasil61.com/n/estoques-de-sangue-preocupam-hemocentros-durante-as-festas-de-fim-de-ano-veja-onde-e-como-doar-bras2617684",
-  "titulo": "Hemominas de BH abre neste sábado (26); veja quem pode doar sangue e como agendar",
-  "titulo_orig": "Estoques de sangue preocupam hemocentros durante as festas de fim de ano; veja onde e como doar",
+  "id": "2512_energia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/falta-de-energia-causa-problemas-no-abastecimento-de-agua-em-oito-bairros-de-bh/",
+  "titulo": "Cabo de energia se rompe e 8 bairros de BH podem ficar sem água até sábado (26)",
+  "titulo_orig": "Falta de energia causa problemas no abastecimento de água em oito bairros de BH",
   "ed": "BELO HORIZONTE",
-  "foto": "fotos/2512_hemominas.jpg",
-  "credito_foto": "Julia Salim/Prefeitura de BH",
+  "foto": "fotos/2512_energia.jpg",
+  "credito_foto": "Alex de Jesus/O TEMPO",
   "assunto": [
-   0.271,
-   0.195,
-   0.823,
-   0.578
+   0.28,
+   0.1,
+   0.8,
+   0.6
   ],
-  "legenda": "🩸 Folga no fim de semana? O Hemocentro de Belo Horizonte reabre neste sábado (26) para quem quer doar sangue.\n\nAs unidades da Hemominas ficaram fechadas nesta sexta, dia de Natal. No sábado, funcionam as que já costumam atender nesse dia: os hemocentros de BH, Juiz de Fora e Uberaba e a unidade de coleta do Hospital Júlia Kubitschek, também em BH.\n\nNo fim do ano, muita gente viaja e o número de doadores costuma cair, mas os hospitais continuam precisando de sangue.\n\n✅ Quem pode doar:\n• A partir de 16 anos (menor de idade precisa de autorização dos responsáveis)\n• Peso de 50 kg ou mais\n• Boa saúde, descansado e alimentado\n• Documento oficial com foto\n\n📲 O agendamento é pelo site da Hemominas ou pelo aplicativo MG App.\n\nVocê já doou sangue? Marque nos comentários quem pode ir com você! 👇\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #DoeSangue #Hemominas\n\nFonte da foto: Julia Salim/Prefeitura de BH (arquivo)\nFonte da matéria: Fundação Hemominas, Ministério da Saúde e Brasil 61",
-  "balao_ok": true,
-  "foco": "0.0px 0.0px",
+  "legenda": "🚨 Mais bairros de BH com água falhando neste Natal: desta vez, 8 bairros podem ficar com o abastecimento instável nesta sexta-feira (25).\n\nSegundo a Copasa, um cabo da rede elétrica se rompeu e faltou energia nos sistemas de bombeamento Ferrobel e Marçola.\n\n📍 Bairros que podem ser afetados: Alto Vera Cruz, Fazendinha, Mangabeiras, Marçola, Nossa Senhora da Conceição, Nossa Senhora de Fátima, Serra e Vila Novo São Lucas.\n\n⏰ O conserto na rede elétrica deve terminar até a noite de hoje. A água volta aos poucos, até a manhã de sábado (26).\n\nQuem tem caixa-d'água pode não sentir a falta. Santa Luzia não aparece na lista divulgada, mas vale avisar parentes e amigos que moram nesses bairros. 💧\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #FaltaDeAgua #BeloHorizonte\n\nFonte da foto: Alex de Jesus/O TEMPO (imagem de arquivo)\nFonte da matéria: Itatiaia e Copasa",
+  "foco": "-462.9px 0.0px",
   "linhas": 3,
-  "arte": "artes/2026-12-25/2512_hemominas.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-25/2512_hemominas.jpg"
+  "balao_ok": true,
+  "arte": "artes/2026-12-25/2512_energia.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-25/2512_energia.jpg"
  }
 ]
