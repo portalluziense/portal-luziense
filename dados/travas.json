@@ -1,9 +1,4 @@
 {
- "noticia-2512_hemominas": {
-  "quem": "robo-30205-9198",
-  "desde": 1798222945.6033173,
-  "min": 180
- },
  "noticia-2512_energia": {
   "quem": "robo-14101-2211",
   "desde": 1798226292.3729017,
@@ -23,5 +18,10 @@
   "quem": "robo-17674-9843",
   "desde": 1798233331.7116258,
   "min": 180
+ },
+ "rodada-noticias": {
+  "quem": "robo-28084-4409",
+  "desde": 1798236813.0340269,
+  "min": 55
  }
 }
