@@ -27,19 +27,6 @@
  },
  {
   "bloco": "rmbh",
-  "fonte": "Por Dentro de Tudo",
-  "titulo": "Vespasiano não era imperador romano: foi o coronel do trem que batizou a cidade",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU0REMTBiNHBaeDF2NXdhQllDamZoOHdGSGxtVC01NjE2M18tbDA1VW9pTG5LR0FwaTN2elJlcldjOXVvZno0bUNTeVpTWXJaQmVaZnpla21GMGFWNG9PcDMzc2FsRmJWaEkwdHV4VXNndnpwZWhMTjZEM2xsaVpIMFlLVjdKWXU4aXVr?oc=5",
-  "ts": 1798203600,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": true,
-  "n": 2,
-  "hora": "25/12 10:00"
- },
- {
-  "bloco": "rmbh",
   "fonte": "Blog do Carlos Britto",
   "titulo": "Final feliz: Após mais de 24h desaparecido, garotinho é encontrado no Santa Luzia",
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzFLZ3lJVXpYNmlkd3NsR1BoVjFBTVlwa09KaFZMSEYwMHNFQVZtQTl0cnE4LU83V0FxX1dNWVk5QUlYNzM3OXdwUkFLWEZoZ2lpNzF5a3lKbWlRb01OZFpBV1loVkNGV2RkREpiLTVfaTVnenlvaHpWX1FHZHhqTUp4S2VZSk5YbEZjOXJPdkViT1hIaU9NTEc0VkZpRm5HeDhoS0psbGdEZTRSTlE?oc=5",
@@ -48,7 +35,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 2,
   "hora": "25/12 08:43"
  },
  {
@@ -61,7 +48,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 3,
   "hora": "25/12 01:50"
  },
  {
@@ -74,20 +61,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 4,
   "hora": "25/12 00:09"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Tribuna Online",
-  "titulo": "Farol de Santa Luzia reabre para turistas após manutenção em Vila Velha",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa2pOMldUTnhyYkMzYkFITzIwMDNsRVRCSjVHcjRBUk1CYTYtQ0NvdlJWdS1QVEpaQ1ZzWFdlQjBRQTJVdGZmbTAxLV9xLUxyV3IxTnRDTW9TVkdLVFlJZTJYdENLZE11ck5FczJKZFFncGJMVkZVcTJTdzdsU0M2OTVIcjBjT2l2UUdkNmloYzR2R0pVMVhVdmw4Tm0xcHNhVEluYmptc0ZqTkpxaGs3Xw?oc=5",
-  "ts": 1798146611,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 6,
-  "hora": "24/12 18:10"
  }
 ]

@@ -5,48 +5,24 @@
   "concorrente": false,
   "gnews": false,
   "portal": "luziense",
-  "id": "2512_sesc",
-  "link": "https://www.otempo.com.br/entretenimento/2026/12/25/biblioteca-virtual-do-sesc-em-minas-libera-acesso-gratuito-a-mais-de-120-mil-titulos",
-  "titulo": "Biblioteca virtual do Sesc libera mais de 120 mil títulos de graça; veja como usar",
-  "titulo_orig": "Biblioteca Virtual do Sesc em Minas libera acesso gratuito a mais de 120 mil títulos",
-  "ed": "MINAS GERAIS",
-  "foto": "fotos/2512_sesc.jpg",
-  "credito_foto": "Reprodução/O Tempo",
+  "id": "2512_natalquente",
+  "link": "https://www.otempo.com.br/cidades/2026/12/25/natal-de-2026-e-o-mais-quente-da-ultima-decada-em-belo-horizonte",
+  "titulo": "BH tem o Natal mais quente em 10 anos, com 34,9°C em Venda Nova, diz Defesa Civil",
+  "titulo_orig": "Natal de 2026 é o mais quente da última década em Belo Horizonte",
+  "ed": "BELO HORIZONTE",
+  "foto": "fotos/2512_natalquente_crop.jpg",
+  "credito_foto": "Daniel Cerqueira/O Tempo",
   "assunto": [
-   0.495,
-   0.14,
-   0.762,
-   0.625
-  ],
-  "legenda": "📚 Mais de 120 mil títulos no celular, sem pagar nada: a Biblioteca Virtual do Sesc em Minas agora está aberta para qualquer pessoa.\n\nAntes, só usava quem fazia o cadastro presencial nas unidades do Sesc Conecta em Contagem e Poços de Caldas. Agora dá para se cadastrar de casa, e quem mora em Santa Luzia também pode.\n\n📲 Como fazer:\n1. Baixe o aplicativo Sesc em Minas\n2. Na tela inicial, toque em \"Descubra Mais\"\n3. Entre em \"Sesc Conecta\" e preencha o cadastro\n4. O acesso chega por e-mail e vale na plataforma Árvore de Livros, no site ou no aplicativo\n\nO acervo tem livros digitais, quadrinhos, jornais, revistas e mais de 2 mil audiolivros. Também dá para baixar e ler sem internet, além de usar leitura em voz alta e letra adaptada para quem tem dislexia.\n\nMarque aquele amigo que adora ler! 👇\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Livros #Leitura\n\nFonte da foto: Reprodução/O Tempo\nFonte da matéria: O Tempo e Sesc em Minas",
-  "foco": "-592.0px 0.0px",
-  "linhas": 3,
-  "balao_ok": true,
-  "arte": "artes/2026-12-25/2512_sesc.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-25/2512_sesc.jpg"
- },
- {
-  "id": "catira_nota3",
-  "bloco": "rmbh",
-  "portal": "luziense",
-  "ed": "SANTA LUZIA",
-  "titulo": "Filipe Catira continua no CTI e não houve melhora no quadro, diz comunicado",
-  "titulo_orig": "Filipe Catira continua no CTI e não houve melhora no quadro, diz comunicado",
-  "link": "",
-  "fonte": "Portal Luziense",
-  "foto": "fotos/catira_nota3.jpg",
-  "assunto": [
-   0.09,
+   0.35,
    0.13,
-   0.92,
-   0.6
+   0.62,
+   0.587
   ],
-  "legenda": "🙏 Filipe Catira continua internado no CTI e não houve melhora no quadro de saúde dele. A atualização está em um novo comunicado sobre o influenciador luziense. Arraste para o lado e veja a nota completa.\n\nSegundo o texto, Filipe segue recebendo todos os cuidados necessários. O comunicado pede que amigos e familiares continuem firmes em oração pela recuperação dele.\n\nFilipe deu entrada no Hospital Madalena, em Santa Luzia, na terça-feira (22), com um ferimento a bala na cabeça, e foi transferido pelo helicóptero Pegasus, da Polícia Militar, para o Hospital João XXIII, em Belo Horizonte.\n\nMais atualizações a qualquer momento.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #FilipeCatira\n\nFonte da foto: Reprodução/Redes sociais\nFonte da matéria: Comunicado sobre o estado de saúde de Filipe Catira",
-  "pedido_israel": true,
-  "foco": "0.0px 0.0px",
+  "legenda": "🥵 34,9°C no dia de Natal! Belo Horizonte teve hoje (25) o Natal mais quente dos últimos 10 anos, e a marca saiu de Venda Nova, pertinho de Santa Luzia.\n\nO levantamento é da Defesa Civil da capital. O recorde anterior era do ano passado: 34,1°C na região Centro-Sul.\n\nOntem (24) o calor foi ainda maior: 35,3°C em Venda Nova, a terceira maior temperatura já registrada em um mês de dezembro na capital desde 1960.\n\n💧 O alerta de calor da Defesa Civil de BH vale até este sábado (26). Beba água mesmo sem sede, evite o sol entre 10h e 16h e fique de olho nas crianças, nos idosos e nos bichos de estimação.\n\nE aí na sua casa, como foi o Natal no calorão? Conta pra gente! 👇\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #VendaNova #Calor #Natal\n\nFonte da foto: Daniel Cerqueira/O Tempo\nFonte da matéria: Defesa Civil de Belo Horizonte, O Tempo e Itatiaia",
+  "foco": "-769.5px -0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-25/catira_nota3.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-25/catira_nota3.jpg"
+  "arte": "artes/2026-12-25/2512_natalquente.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-25/2512_natalquente.jpg"
  }
 ]
