@@ -1532,5 +1532,33 @@
   "fonte": "Estado de Minas",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "13:15",
+  "id": "2512_granizo",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "GRANDE BH",
+  "titulo": "Domingo (27) tem alerta de tempestade na Grande BH, com risco de granizo e ventania",
+  "titulo_orig": "",
+  "link": "https://www.otempo.com.br/tempo/2026/12/25/tempestade-com-granizo-e-ventos-de-ate-60-km-h-entra-em-alerta-amarelo-em-belo-horizonte-diz-inmet",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-25/2512_granizo.jpg",
+  "media_id": "18101396000148326"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "13:15",
+  "id": "2512_sabara",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SABARÁ",
+  "titulo": "PMs entregam cestas básicas, brinquedos e kits escolares em 5 bairros de Sabará",
+  "titulo_orig": "",
+  "link": "https://www.otempo.com.br/cidades/2026/12/25/policiais-militares-distribuem-cestas-basicas-brinquedos-e-kits-escolares-em-cidade-da-grande-bh",
+  "fonte": "O Tempo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
