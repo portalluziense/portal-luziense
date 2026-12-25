@@ -1644,5 +1644,19 @@
   "fonte": "Portal Luziense",
   "arte": "artes/2026-12-25/catira_nota3.jpg",
   "media_id": "18198455515405086"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "18:15",
+  "id": "2512_natalquente",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "BH tem o Natal mais quente em 10 anos, com 34,9°C em Venda Nova, diz Defesa Civil",
+  "titulo_orig": "Natal de 2026 é o mais quente da última década em Belo Horizonte",
+  "link": "https://www.otempo.com.br/cidades/2026/12/25/natal-de-2026-e-o-mais-quente-da-ultima-decada-em-belo-horizonte",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-25/2512_natalquente.jpg",
+  "media_id": "18123444335466139"
  }
 ]
