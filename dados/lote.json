@@ -24,5 +24,29 @@
   "balao_ok": true,
   "arte": "artes/2026-12-25/2512_sesc.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-25/2512_sesc.jpg"
+ },
+ {
+  "id": "catira_nota3",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Filipe Catira continua no CTI e não houve melhora no quadro, diz comunicado",
+  "titulo_orig": "Filipe Catira continua no CTI e não houve melhora no quadro, diz comunicado",
+  "link": "",
+  "fonte": "Portal Luziense",
+  "foto": "fotos/catira_nota3.jpg",
+  "assunto": [
+   0.09,
+   0.13,
+   0.92,
+   0.6
+  ],
+  "legenda": "🙏 Filipe Catira continua internado no CTI e não houve melhora no quadro de saúde dele. A atualização está em um novo comunicado sobre o influenciador luziense. Arraste para o lado e veja a nota completa.\n\nSegundo o texto, Filipe segue recebendo todos os cuidados necessários. O comunicado pede que amigos e familiares continuem firmes em oração pela recuperação dele.\n\nFilipe deu entrada no Hospital Madalena, em Santa Luzia, na terça-feira (22), com um ferimento a bala na cabeça, e foi transferido pelo helicóptero Pegasus, da Polícia Militar, para o Hospital João XXIII, em Belo Horizonte.\n\nMais atualizações a qualquer momento.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #FilipeCatira\n\nFonte da foto: Reprodução/Redes sociais\nFonte da matéria: Comunicado sobre o estado de saúde de Filipe Catira",
+  "pedido_israel": true,
+  "foco": "0.0px 0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-25/catira_nota3.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-25/catira_nota3.jpg"
  }
 ]
