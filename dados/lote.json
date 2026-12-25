@@ -31,5 +31,32 @@
   "balao_ok": true,
   "arte": "artes/2026-12-25/101353_0.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-25/101353_0.jpg"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Estado de Minas",
+  "titulo": "Luzes de Natal da Praça da Liberdade ficam até 6 de janeiro; veja os horários",
+  "link": "https://www.em.com.br/gerais/2026/12/7559118-luzes-de-natal-na-praca-da-liberdade-iluminam-encontros-e-lembrancas.html",
+  "titulo_orig": "Luzes de Natal na Praça da Liberdade iluminam encontros e lembranças",
+  "hora": "25/12 02:00",
+  "prio": 3,
+  "concorrente": false,
+  "id": "2512_liberdade",
+  "foto": "fotos/2512_liberdade.jpg",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "assunto": [
+   0.3,
+   0,
+   0.72,
+   0.62
+  ],
+  "credito_foto": "Foto: Agência Minas/Divulgação",
+  "legenda": "✨ Quer ver as luzes de Natal com a família? A decoração da Praça da Liberdade, em Belo Horizonte, continua até 6 de janeiro.\n\nA iluminação funciona de segunda a sábado, das 18h45 às 23h. Aos domingos, acende mais cedo, às 18h.\n\nSão cerca de 1,5 milhão de pontos de LED. Entre os destaques estão a Alameda dos Sinos, com 270 peças iluminadas, uma árvore de cerca de 11 metros e uma réplica da Igreja da Pampulha.\n\nA Fábrica do Noel, que ficava no Palácio da Liberdade, já terminou: funcionou até o dia 23.\n\nQuem sai de Santa Luzia de ônibus deve conferir o horário da volta: nos feriados e domingos há menos viagens. Leia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #Natal\n\nFonte da foto: Agência Minas/Divulgação\nFonte da matéria: Estado de Minas e Diário do Comércio",
+  "foco": "-492.8px 0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-25/2512_liberdade.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-25/2512_liberdade.jpg"
  }
 ]
