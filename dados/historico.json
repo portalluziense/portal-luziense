@@ -1504,5 +1504,33 @@
   "fonte": "Itatiaia",
   "arte": "artes/2026-12-25/2512_missa.jpg",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "12:16",
+  "id": "2512_agua",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BH E NEVES",
+  "titulo": "Falta água neste Natal em 12 bairros de BH e Ribeirão das Neves; veja a lista",
+  "titulo_orig": "Falta de água atinge BH e Ribeirão das Neves no Natal; saiba quais",
+  "link": "https://www.otempo.com.br/cidades/2026/12/25/falta-de-agua-atinge-bh-e-ribeirao-das-neves-no-natal-saiba-quais",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-25/2512_agua.jpg",
+  "media_id": "18119966714599309"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "12:16",
+  "id": "2512_telhado",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BETIM",
+  "titulo": "Homem morre ao cair do telhado de uma igreja na madrugada de Natal em Betim",
+  "titulo_orig": "Homem morre ao cair de telhado de igreja na Grande BH",
+  "link": "https://www.em.com.br/gerais/2026/12/7559531-homem-morre-ao-cair-de-telhado-de-igreja-na-grande-bh.html",
+  "fonte": "Estado de Minas",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
