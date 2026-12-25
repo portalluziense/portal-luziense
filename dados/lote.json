@@ -1,28 +1,28 @@
 [
  {
-  "id": "2512_expo",
+  "id": "2512_rolezinho",
   "bloco": "rmbh",
   "portal": "luziense",
-  "ed": "BELO HORIZONTE",
-  "fonte": "g1 Minas",
-  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/25/10-exposicoes-imperdiveis-para-visitar-em-bh-ate-o-fim-de-janeiro.ghtml",
-  "titulo_orig": "10 exposições imperdíveis para visitar em BH até o fim de janeiro",
-  "titulo": "BH tem 10 exposições de graça para ver nas férias; veja onde ficam e até quando vão",
-  "foto": "fotos/2512_expo.jpg",
-  "credito_foto": "Letícia Reis/Divulgação",
+  "ed": "GRANDE BH",
+  "fonte": "Rádio Itatiaia e O Tempo",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/rolezinho-do-grau-e-registrado-na-grande-bh-e-na-regiao-central-de-mg-pm-apreende-ao-menos-9-veiculos-em-bh/",
+  "titulo_orig": "'Rolezinho do Grau' é registrado na Grande BH e na região Central de MG; PM apreende ao menos 9 veículos em BH",
+  "titulo": "Noite de Natal tem \"rolezinho do grau\" na Grande BH; PM apreende 9 veículos",
+  "foto": "fotos/2512_rolezinho.jpg",
+  "credito_foto": "Reprodução/Redes sociais",
   "assunto": [
-   0.3,
-   0.16,
-   0.76,
-   0.62
+   0.25,
+   0.28,
+   0.77,
+   0.64
   ],
-  "legenda": "🎨 Férias com arte e sem gastar com ingresso: BH tem pelo menos 10 exposições gratuitas em cartaz, e algumas acabam já no começo de janeiro.\n\nOs endereços são quase todos na região central da capital. Só na Praça da Liberdade e no entorno dá para ver várias no mesmo dia: a dos personagens de Mauricio de Sousa no CCBB, as da Casa Fiat de Cultura e a do MM Gerdau.\n\n⏳ As primeiras a sair de cartaz são \"Jolly Chimp\", no Centro Cultural Minas Tênis Clube, e \"Centenários\", no Centro Cultural Sesiminas. As duas terminam em 3 de janeiro.\n\n📸 No Sesc Palladium, uma mostra de fotos conta a história de benzedeiras de Minas e vai até 28 de fevereiro.\n\nQuem sai de Santa Luzia deve confirmar o horário de cada espaço antes de ir, por causa do feriado de Ano-Novo. A lista com endereços e datas está na matéria.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #Férias\n\nFonte da foto: Letícia Reis/Divulgação\nFonte da matéria: g1 Minas",
+  "legenda": "🏍️ A noite de Natal teve \"rolezinho do grau\" em vários pontos da Grande BH, e a Polícia Militar apreendeu pelo menos 9 veículos na região Oeste da capital, segundo a Rádio Itatiaia. Entre eles há motos e bicicletas elétricas ou com motor a gasolina.\n\nOs encontros foram entre a noite de quinta (24) e a madrugada desta sexta (25). Em BH, os relatos citam Jardim América, Ventosa, Morro das Pedras, Estoril e Vila Pinho. O jornal O Tempo cita ainda vídeos que circulam nas redes e seriam de Vespasiano, cidade vizinha de Santa Luzia, de Justinópolis, em Ribeirão das Neves, e de Ibirité.\n\nA foto é de Itabirito, na região Central de Minas, onde policiais atiraram com balas de borracha para conter um grupo. Não há informação sobre presos, e o balanço completo da PM ainda não saiu.\n\n📞 Viu manobra perigosa ou barulho de escapamento de madrugada? Ligue 190 ou denuncie sem se identificar pelo 181.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #GrandeBH #Trânsito\n\nFonte da foto: Reprodução/Redes sociais\nFonte da matéria: Rádio Itatiaia e O Tempo",
   "concorrente": false,
   "gnews": false,
-  "foco": "-533.3px 0.0px",
+  "foco": "0.0px -386.2px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-25/2512_expo.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-25/2512_expo.jpg"
+  "arte": "artes/2026-12-25/2512_rolezinho.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-25/2512_rolezinho.jpg"
  }
 ]
