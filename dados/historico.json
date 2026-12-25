@@ -1658,5 +1658,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-25/2512_natalquente.jpg",
   "media_id": "18123444335466139"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "19:15",
+  "id": "2512_vargem",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BETIM",
+  "titulo": "Represa Vargem das Flores, em Betim, tem banho e pesca proibidos até 3 de janeiro",
+  "titulo_orig": "Prefeitura proíbe banho, pesca e eventos na represa Vargem das Flores até domingo (3)",
+  "link": "https://www.otempobetim.com.br/cidades/2026/12/25/prefeitura-proibe-banho-pesca-e-eventos-na-represa-vargem-das-flores-ate-domingo-3",
+  "fonte": "O Tempo Betim",
+  "arte": "artes/2026-12-25/2512_vargem.jpg",
+  "media_id": "18144291682649145"
  }
 ]
