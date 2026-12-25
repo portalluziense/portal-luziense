@@ -1,31 +1,30 @@
 [
  {
-  "link": "https://www.otempo.com.br/cidades/2026/12/24/dom-walmor-celebra-missa-de-natal-e-preve-conclusao-da-catedral-cristo-rei-em-bh-em-2029",
-  "titulo": "Catedral Cristo-Rei, na região Norte de BH, deve ficar pronta em 2029, diz arcebispo",
+  "link": "https://www.otempo.com.br/cidades/2026/12/24/morre-o-empresario-jose-nogueira-fundador-da-rede-epa-supermercados",
+  "titulo": "Morre José Nogueira, um dos fundadores do EPA; velório será no sábado (26), em BH",
   "fonte": "O Tempo",
   "bloco": "rmbh",
   "concorrente": false,
   "gnews": false,
-  "titulo_orig": "Dom Walmor celebra Missa de Natal e prevê conclusão da Catedral Cristo-Rei, em BH, em 2029",
-  "img": "https://www.otempo.com.br/content/dam/otempo/editorias/cidades/2026/12/24/cidades-catedral-natal-1798153414.jpeg",
-  "texto": "Celebrante da Missa da Véspera do Natal de Jesus Cristo, nesta quinta-feira (24/12), o arcebispo metropolitano de Belo Horizonte, dom Walmor Oliveira de Azevedo, afirmou que a obra da Catedral Cristo-Rei, no bairro Juliana, na região Norte da capital, deve ser concluída em 2029. A celebração é realizada no próprio templo religioso.\nConforme o arcebispo, as intervenções na catedral, que tem capacidade para receber cerca de 800 pessoas sentadas, devem avançar entre 2027 e 2028. Walmor afirmou que conta com as doações das famílias para arrecadar recursos destinados à compra de materiais de construção.\n\"Nossa previsão é avançar muito em 2027 e 2028 e chegarmos à conclusão em 2029. Muitas coisas já funcionam aqui, sobretudo as celebrações que fazemos. Estamos avançando com a bênção de Deus e a proteção de Nossa Senhora da Piedade\", disse o sacerdote.\nNatal para 'reavivar a fé'\nComo mensagem para este Natal, dom Walmor ressaltou que a celebração é um momento de reavivar a fé, fortalecer a esperança e ser instrumento do amor de Deus no mundo.\n\"É uma oportunidade para todos nós de reavivar a nossa fé, iluminar nossa esperança e, sobretudo, acender o fogo da caridade para que nós possamos ser instrumento do amor de Deus no coração do mundo. Essa é a grande mensagem desse tempo do Natal. Que seja uma experiência rica de humanidade e solidariedade entre nós, para que nós possamos merecer a salvação que o Senhor nos traz\", pontuou o arcebispo.\nComentários\nDenunciar comentário",
-  "credito_foto": "Foto: Reprodução/O Tempo",
-  "id": "2412_catedral",
-  "foto": "fotos/2412_catedral.jpg",
+  "titulo_orig": "Morre o empresário José Nogueira, fundador da rede EPA Supermercados",
+  "img": "https://amis.org.br/wp-content/uploads/2025/05/4-JOSE-NOGUEIRA-SOARES-NUNES-1994-1999.jpeg",
+  "texto": "",
+  "credito_foto": "Foto: Amis/Divulgação",
+  "id": "2412_nogueira",
+  "foto": "fotos/2412_nogueira.jpg",
   "portal": "luziense",
   "ed": "BELO HORIZONTE",
   "assunto": [
-   0.093,
-   0.24,
-   0.64,
-   0.47
+   0.17,
+   0.08,
+   0.83,
+   0.6
   ],
-  "legenda": "⛪ A Catedral Cristo-Rei, no bairro Juliana, região Norte de BH, deve ficar pronta em 2029. A previsão é do arcebispo dom Walmor Oliveira de Azevedo.\n\nEle falou sobre a obra nesta quinta-feira (24), dia em que celebrou a Missa da Véspera de Natal na própria catedral.\n\nA expectativa da Arquidiocese é avançar bastante em 2027 e 2028. Dom Walmor disse que conta com doações das famílias para comprar os materiais de construção.\n\nMesmo com a obra em andamento, o templo já recebe missas e tem lugar para cerca de 800 pessoas sentadas.\n\nNa mensagem de Natal, o arcebispo pediu fé, esperança e solidariedade.\n\nVocê já foi a uma missa na Catedral Cristo-Rei? Conta pra gente.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #CatedralCristoRei #Natal\n\nFonte da foto: Reprodução/O Tempo\nFonte da matéria: O Tempo",
-  "hora": "24/12 20:12",
-  "foco": "-119.7px 0.0px",
+  "legenda": "🖤 Luto no comércio mineiro: morreu nesta quinta-feira (24), em Belo Horizonte, o empresário José Nogueira Soares Nunes, o Zé Nogueira, um dos fundadores do EPA Supermercados.\n\nA morte foi comunicada pela Associação Mineira de Supermercados (Amis). A entidade não informou a causa.\n\nCom os irmãos, ele fez de uma mercearia da família uma das maiores redes de supermercados de Minas. Zé Nogueira também ajudou a criar a Amis, em 1971, e foi quem mais vezes presidiu a associação.\n\nO velório será no sábado (26), das 13h às 17h, no Memorial 1 do Cemitério Parque da Colina, no bairro Nova Cintra, em BH.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #GrandeBH #EPA\n\nFonte da foto: Amis/Divulgação\nFonte da matéria: Itatiaia e O Tempo",
+  "foco": "0.0px -24.8px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-24/2412_catedral.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-24/2412_catedral.jpg"
+  "arte": "artes/2026-12-24/2412_nogueira.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-24/2412_nogueira.jpg"
  }
 ]
