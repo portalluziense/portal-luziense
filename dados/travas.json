@@ -1,9 +1,4 @@
 {
- "noticia-2512_energia": {
-  "quem": "robo-14101-2211",
-  "desde": 1798226292.3729017,
-  "min": 180
- },
  "noticia-2512_sesc": {
   "quem": "robo-31227-1964",
   "desde": 1798229728.926951,
@@ -27,6 +22,11 @@
  "noticia-2512_vargem": {
   "quem": "robo-28450-7999",
   "desde": 1798236929.6420743,
+  "min": 180
+ },
+ "noticia-2512_vespasiano": {
+  "quem": "robo-28895-9294",
+  "desde": 1798237864.4743094,
   "min": 180
  }
 }
