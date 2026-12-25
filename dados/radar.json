@@ -1,19 +1,6 @@
 [
  {
   "bloco": "rmbh",
-  "fonte": "Por Dentro de Tudo",
-  "titulo": "Natal em Santa Luzia: UBSs fecham, coleta de lixo para no dia 25 e serviços mudam; programe-se",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOVNSdTNJT2ZmMk45ajBleXAyQWFkc3UxVEN2MFhnNlZtNTVFTWt6WmlUZFZRY3BCRkxkWVRpbzRWRGQ5Z21GcXM1dndFeTdVNnVaeGRWVk14dlN6UlAxQTB0dDJOd3N5YkJmU2lCbXVVcFF1aGlJeGU3R0NWOHRQdzhDTC00MFRLd0pEZkxDR0F1dGZxUW1DakttTlpqWXh5Q3Q0bTNFdGNZNjczMFlfV216bVduUHNaRTFBWlVRbHc?oc=5",
-  "ts": 1798192800,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 0,
-  "hora": "25/12 07:00"
- },
- {
-  "bloco": "rmbh",
   "fonte": "Semanário Alto Minho",
   "titulo": "Viana Ciclável defende criação de ciclovia na estrada de Santa Luzia",
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZEpobGdIWnBWZzZkcktOVVhNUkpOWXhPYlF4SVZDNXJ4dUlpMWhqUUs0SG14WU5pZHJ2OE84QmNxbVk3LXpsRVB6Nk9RelBjSEVuMXdVNUxiVnJDdGQ1ZHlnVE1FU3V5cEZSZnpqSXZ0QjNoeHpNWXVzNXBzbk1lVGw5dXU5SXM3T2wwNW1Pc1cySlA3Z1ZXYVpkZ3RsUTdveEY5Y0M5VzhTODJuVEE?oc=5",
@@ -22,8 +9,21 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 1,
+  "n": 0,
   "hora": "25/12 06:58"
+ },
+ {
+  "bloco": "comercio",
+  "fonte": "O Amarense – Jornal",
+  "titulo": "Amares: Ferreiros vive três dias de festa em honra de Santa Luzia, com música, folclore e tradição",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZW9NY1p2VHhMUnFqS0ZWbGY3T1FJbzlTWW9VdlN5VmNWSEVCMFlaeU95dFZ2SWRnRW5XdXlPRU51ZnY0dTA0S0RVcUNlWDFJakdWRUIxVVlZZmVGMkdQRDlEM1pUOXZ0RzQ1YU80bTN6ZzE1TVl2Z0xXODJvSWw1TFNZbFNGOWlfZXV6WVJtd0RMRWtrcGVvbk83Z3JYY1h1a2ZxWUNtREc5X0tObGZXR19KRFc2TEFv?oc=5",
+  "ts": 1798184160,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 1,
+  "hora": "25/12 04:36"
  },
  {
   "bloco": "rmbh",
