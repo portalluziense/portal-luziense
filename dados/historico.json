@@ -1602,5 +1602,19 @@
   "fonte": "Brasil 61",
   "arte": "artes/2026-12-25/2512_hemominas.jpg",
   "media_id": "18145796233724167"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "16:18",
+  "id": "2512_energia",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Cabo de energia se rompe e 8 bairros de BH podem ficar sem água até sábado (26)",
+  "titulo_orig": "Falta de energia causa problemas no abastecimento de água em oito bairros de BH",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/falta-de-energia-causa-problemas-no-abastecimento-de-agua-em-oito-bairros-de-bh/",
+  "fonte": "Itatiaia",
+  "arte": "artes/2026-12-25/2512_energia.jpg",
+  "media_id": "17948430729400220"
  }
 ]
