@@ -1,6 +1,19 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "Conexão 424",
+  "titulo": "Polícia Militar distribui cestas básicas e brinquedos em Sabará",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNlg1Q3hJYV9HQ1p3a1BYa253dTh3QVdJQ3dVbHVqRW1UNXJHQVp5LUtJbE5WaXhVLVpYS0NNdEFhY1VsVW51cDVTSnRxZGVGaE9Ldnh0QUtOVDVaVFdqa3RMajZpRWRxbG9PeEJXSXFXRGI5cllxUldYVFNHLU5jNkRpVTNMaGNQLUJRWFRZSE4wODU0M1BhSVhTTlQ4ekxETlV6Q25XeUlfQjFxZmZNU19FcWZubFlRekhDUW14d18?oc=5",
+  "ts": 1798219623,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": true,
+  "n": 0,
+  "hora": "25/12 14:27"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Portilho Online",
   "titulo": "👉🏻🗣🚨👺😱👽☠Banheiros ou pocilgas públicos-Praça Santa Luzia?👎🏻🤧👎🏻🤢🤮😷🪠 🚽",
   "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNaW4tNkdjZ2xzWElROV9XYXI5M3N0T1pDN05wS21Hd1cxN3hkN3YyclN6M1lCZ19qQmdXcW1jaUc0aGwxSTIyMmg2eXBJQkxzMEI0clFSNE5ubVgyVzVjUjZHNVNaZ1h0Tk5wMHBfR0tna2Z3c0NwdThsZThXSGJWcEE1MUUtZXFTS2FEYktnZ1NJb2dlc3hwbmNfYUNudTM0bE1YQmFuSmh4d194b2dLYjZqcHJoMTd4dU5XR3pyQm9PVC05eFVfSE0yaWhMazlBUDNrcHFfa0FYNjQyQmpoTWVkcm9WOTljck9Gc2dXR3VzQnVxY0JjUzAtcjhBYVZhUHRiMWppTUFnQmFUR3ZxQkZfYndFQWduQ1hnSEUySG4wUmxOTFE2R3NTbzJ2R0JVNmMzNHBocGlwQQ?oc=5",
@@ -9,7 +22,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 0,
+  "n": 1,
   "hora": "25/12 12:17"
  },
  {
@@ -21,8 +34,8 @@
   "gnews": true,
   "concorrente": false,
   "prio": 2,
-  "ja_no_site": false,
-  "n": 1,
+  "ja_no_site": true,
+  "n": 2,
   "hora": "25/12 10:00"
  },
  {
@@ -35,7 +48,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 2,
+  "n": 3,
   "hora": "25/12 09:00"
  },
  {
@@ -48,8 +61,21 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 4,
   "hora": "25/12 08:43"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Semanário Alto Minho",
+  "titulo": "Viana Ciclável defende criação de ciclovia na estrada de Santa Luzia",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZEpobGdIWnBWZzZkcktOVVhNUkpOWXhPYlF4SVZDNXJ4dUlpMWhqUUs0SG14WU5pZHJ2OE84QmNxbVk3LXpsRVB6Nk9RelBjSEVuMXdVNUxiVnJDdGQ1ZHlnVE1FU3V5cEZSZnpqSXZ0QjNoeHpNWXVzNXBzbk1lVGw5dXU5SXM3T2wwNW1Pc1cySlA3Z1ZXYVpkZ3RsUTdveEY5Y0M5VzhTODJuVEE?oc=5",
+  "ts": 1798192722,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 5,
+  "hora": "25/12 06:58"
  },
  {
   "bloco": "rmbh",
@@ -61,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 6,
   "hora": "25/12 01:50"
  },
  {
@@ -74,7 +100,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 7,
   "hora": "25/12 00:09"
  },
  {
@@ -87,7 +113,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 6,
+  "n": 8,
   "hora": "24/12 18:10"
  }
 ]
