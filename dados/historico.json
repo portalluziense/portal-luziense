@@ -1490,5 +1490,19 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "11:33",
+  "id": "2512_missa",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Fiéis celebram o Natal em missa na Catedral Cristo-Rei, no bairro Juliana, em BH",
+  "titulo_orig": "Fiéis comemoram o Natal em missa na Catedral Cristo Rei, em BH",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/fieis-comemoram-o-natal-em-missa-na-catedral-cristo-rei-em-bh/",
+  "fonte": "Itatiaia",
+  "arte": "artes/2026-12-25/2512_missa.jpg",
+  "media_id": "SITE"
  }
 ]

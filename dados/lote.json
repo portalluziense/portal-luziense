@@ -45,7 +45,8 @@
   "linhas": 3,
   "balao_ok": true,
   "arte": "artes/2026-12-25/2512_missa.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-25/2512_missa.jpg"
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-25/2512_missa.jpg",
+  "so_site": true
  },
  {
   "portal": "luziense",
