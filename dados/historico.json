@@ -1560,5 +1560,33 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "14:15",
+  "id": "2512_chapolin",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Chapolin faz a festa das crianças no almoço de Natal do Restaurante Popular de BH",
+  "titulo_orig": "Animador de festas alegra crianças no almoço de Natal no Restaurante Popular de BH",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/animador-de-festas-alegra-criancas-no-almoco-de-natal-no-restaurante-popular-de-bh-retribuindo-o-que-fizeram-por-mim/",
+  "fonte": "Itatiaia",
+  "arte": "artes/2026-12-25/2512_chapolin.jpg",
+  "media_id": "18043888163853729"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "14:30",
+  "id": "2512_vespasiano",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "VESPASIANO",
+  "titulo": "Vespasiano já foi parte de Santa Luzia; separação completa 78 anos neste domingo",
+  "titulo_orig": "Vespasiano não era imperador romano: foi o coronel do trem que batizou a cidade",
+  "link": "https://pordentrodetudo.com.br/vespasiano-nao-era-imperador-romano-coronel-do-trem/",
+  "fonte": "Por Dentro de Tudo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
