@@ -1,9 +1,4 @@
 {
- "noticia-2412_drone": {
-  "quem": "robo-5878-9327",
-  "desde": 1798150612.2075992,
-  "min": 180
- },
  "noticia-2412_adocao": {
   "quem": "robo-6620-8873",
   "desde": 1798151583.3754623,
@@ -27,6 +22,11 @@
  "noticia-2412_cnh": {
   "quem": "robo-20583-8373",
   "desde": 1798161359.885358,
+  "min": 180
+ },
+ "noticia-2412_natalquente": {
+  "quem": "robo-21008-2813",
+  "desde": 1798161446.6983974,
   "min": 180
  }
 }
