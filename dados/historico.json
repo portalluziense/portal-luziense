@@ -1462,5 +1462,33 @@
   "fonte": "g1",
   "arte": "artes/2026-12-25/2512_idoso.jpg",
   "media_id": "18121564163321928"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "11:17",
+  "id": "2512_som",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "RIB. DAS NEVES",
+  "titulo": "Vizinho reclama de som alto e festa de Natal termina em morte em Ribeirão das Neves",
+  "titulo_orig": "Homem morre esfaqueado durante confraternização de Natal após briga por som alto na Grande BH",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/homem-morre-esfaqueado-durante-confraternizacao-de-natal-apos-briga-por-som-alto-na-grande-bh/",
+  "fonte": "Itatiaia",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "11:17",
+  "id": "2512_troca",
+  "bloco": "comercio",
+  "portal": "luziense",
+  "ed": "SERVIÇO",
+  "titulo": "Ganhou roupa no Natal e não serviu? Veja quando a loja é obrigada a trocar",
+  "titulo_orig": "Confira quais são as regras para troca de roupas de presente de Natal",
+  "link": "https://www.otempo.com.br/economia/2026/12/25/confira-quais-sao-as-regras-para-troca-de-roupas-de-presente-de-natal",
+  "fonte": "O Tempo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
