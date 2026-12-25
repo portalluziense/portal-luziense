@@ -26,5 +26,32 @@
   "balao_ok": true,
   "arte": "artes/2026-12-24/2412_cnh.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-24/2412_cnh.jpg"
+ },
+ {
+  "link": "https://www.hojeemdia.com.br/minas/papai-noel-vai-trazer-picole-bh-pode-ter-o-natal-mais-quente-dos-ultimos-sete-anos-1.1145798",
+  "titulo_orig": "Papai Noel vai trazer picolé? BH pode ter o Natal mais quente dos últimos sete anos",
+  "titulo": "BH pode ter nesta sexta o Natal mais quente em 7 anos; chuva pode vir no domingo",
+  "fonte": "Hoje em Dia",
+  "bloco": "rmbh",
+  "concorrente": false,
+  "gnews": false,
+  "id": "2412_natalquente",
+  "foto": "fotos/2412_natalquente.jpg",
+  "portal": "luziense",
+  "ed": "GRANDE BH",
+  "credito_foto": "Gladyston Rodrigues/EM/D.A Press",
+  "texto": "",
+  "assunto": [
+   0.13,
+   0.06,
+   0.87,
+   0.62
+  ],
+  "legenda": "☀️ O Natal desta sexta-feira (25) pode ser o mais quente dos últimos 7 anos em Belo Horizonte.\n\nA Defesa Civil da capital prevê máxima de 35°C, com mínima de 20°C e céu claro a parcialmente nublado. O recorde do período é do ano passado, quando fez 34,1°C no dia 25 de dezembro.\n\nO ar também fica seco: a umidade deve cair para perto de 30% à tarde, abaixo do que a Organização Mundial da Saúde recomenda. O alerta vermelho de onda de calor do Inmet vale até segunda-feira (28) e inclui Santa Luzia.\n\nA chuva só tem chance de aparecer no domingo (27), a partir da tarde. Até lá, beba água mesmo sem sede, evite o sol entre 10h e 16h e cuide bem das crianças, dos idosos e dos animais. Em emergência, ligue 193 (Bombeiros) ou 199 (Defesa Civil).\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #GrandeBH #Natal #Calor\n\nFonte da foto: Gladyston Rodrigues/EM/D.A Press\nFonte da matéria: Hoje em Dia e Defesa Civil de BH",
+  "foco": "-135.0px 0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-24/2412_natalquente.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-24/2412_natalquente.jpg"
  }
 ]
