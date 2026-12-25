@@ -1,6 +1,32 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "Por Dentro de Tudo",
+  "titulo": "Natal em Santa Luzia: UBSs fecham, coleta de lixo para no dia 25 e serviços mudam; programe-se",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOVNSdTNJT2ZmMk45ajBleXAyQWFkc3UxVEN2MFhnNlZtNTVFTWt6WmlUZFZRY3BCRkxkWVRpbzRWRGQ5Z21GcXM1dndFeTdVNnVaeGRWVk14dlN6UlAxQTB0dDJOd3N5YkJmU2lCbXVVcFF1aGlJeGU3R0NWOHRQdzhDTC00MFRLd0pEZkxDR0F1dGZxUW1DakttTlpqWXh5Q3Q0bTNFdGNZNjczMFlfV216bVduUHNaRTFBWlVRbHc?oc=5",
+  "ts": 1798192800,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "25/12 07:00"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Semanário Alto Minho",
+  "titulo": "Viana Ciclável defende criação de ciclovia na estrada de Santa Luzia",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZEpobGdIWnBWZzZkcktOVVhNUkpOWXhPYlF4SVZDNXJ4dUlpMWhqUUs0SG14WU5pZHJ2OE84QmNxbVk3LXpsRVB6Nk9RelBjSEVuMXdVNUxiVnJDdGQ1ZHlnVE1FU3V5cEZSZnpqSXZ0QjNoeHpNWXVzNXBzbk1lVGw5dXU5SXM3T2wwNW1Pc1cySlA3Z1ZXYVpkZ3RsUTdveEY5Y0M5VzhTODJuVEE?oc=5",
+  "ts": 1798192722,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 1,
+  "hora": "25/12 06:58"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "G1",
   "titulo": "Previsão do tempo hoje para Taquaraçu de Minas (MG): Dia ensolarado, com nevoeiro ao amanhecer; as nuvens aumentam à noite",
   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOeUR6dFprVzFsVTcwVDZpV3FCbEJnSEs3YnZRcUs0TERfMi1ob0lzQWhGeEJyckNjVnVWbjJkOVZuXzh5TU9XNDZvX1RiYWw2ZE1URU9XZ0ZNTDc5ZFg4VGJKczQxcHgxTXhNOVVSaTAwelBmb0pDVFc1aEdmU0VtX3psalRjSzNwWERnTk1wWHBna0lFUWQ3YnV3UUdnTmVVUlVJTk9KMjhXZFQweUdhM2xZcTBIWDdxZDBWMmZ0ejRxdnRGMjFQRzBic2NCNGo2RWFCN2lqamlEOG96Q2tSQUF6bWZ1WlU3VnBWTlVBT3VCakJ0TjBQX3d3bElwaThVaVgtMUxvcXZtY1psdFdhbHREemxCcHFVQTUxc3Mza2NlaEnSAbICQVVfeXFMTmhOeUVUSWprVDV4S1RrSXVwWDN6X1AwUmVvQ05sXy1NOVBjVkRkMndSNnRVLXphLUxJQS11bDVrZTA3cFJqa1NDOHhmUHZzTEZ5a2pKOTdTSnROMXVrQUpiOEdVNE9heUtvSURTUG9Cdl92ak5aMTdMQ1FLc1liX1lWbXhMRFk3bXQtTnVNMTRjdnhFcmtpNG45VmJzSGJocXB1S1VyTTBLTE5QdS1JSHhGZkM5aG9GUkpJZTQ4ejQzRWlySzQzUFFhT1hOcUI4RjlOTWlwLXQ2NG55eXVmRXpneWlWemE5ZFhqTHJNbjZGMkpWc2x4VnpGMnJqM1J5czlWOWNvTDdoeWVqRnJKbVRHN3RJcktrenFJYktMMGNjbFNFMGQyU1RieGRWYXRDMkNB?oc=5",
@@ -9,7 +35,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 0,
+  "n": 2,
   "hora": "25/12 01:52"
  },
  {
@@ -22,7 +48,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 1,
+  "n": 3,
   "hora": "25/12 01:37"
  },
  {
@@ -35,7 +61,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 2,
+  "n": 4,
   "hora": "25/12 00:09"
  },
  {
@@ -48,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 5,
   "hora": "24/12 18:10"
  },
  {
@@ -61,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 6,
   "hora": "24/12 13:00"
  },
  {
@@ -74,20 +100,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 7,
   "hora": "24/12 11:00"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Por Dentro de Tudo",
-  "titulo": "Tragédia anunciada: erosão abre cratera em rua em frente a posto de saúde em Santa Luzia",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNczhTa1c0cDc4UXNkcmNMTVFYazdCaFBtOWVRS2oyUkVnX1hiMk9abXZnMFZlVmJlTjhfSDZKb3ppZjRYYmNQQkNtSlA2QW9UNEdpNzZSdHBjaXltcEQwVDVlN1V0OFVkX2NFWFhLMnVlVzdnMnAxTW0zWDZBaC1PaWdPc0NnMU1TWlk4MkVobmZtbFExZHIzeUZXcUNOYmhCbWtxLWphUDlhQTVsZ1pzX0ZkbzVSOFhCOEVN?oc=5",
-  "ts": 1798107000,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 6,
-  "hora": "24/12 07:10"
  }
 ]
