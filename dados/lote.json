@@ -1,52 +1,28 @@
 [
  {
-  "fonte": "O Tempo",
+  "fonte": "Itatiaia",
   "bloco": "rmbh",
   "concorrente": false,
   "gnews": false,
   "portal": "luziense",
-  "id": "2512_granizo",
-  "link": "https://www.otempo.com.br/tempo/2026/12/25/tempestade-com-granizo-e-ventos-de-ate-60-km-h-entra-em-alerta-amarelo-em-belo-horizonte-diz-inmet",
-  "titulo": "Domingo (27) tem alerta de tempestade na Grande BH, com risco de granizo e ventania",
-  "ed": "GRANDE BH",
-  "foto": "fotos/2512_granizo.jpg",
-  "credito_foto": "Flávio Tavares/O Tempo (imagem de arquivo)",
+  "id": "2512_chapolin",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/animador-de-festas-alegra-criancas-no-almoco-de-natal-no-restaurante-popular-de-bh-retribuindo-o-que-fizeram-por-mim/",
+  "titulo": "Chapolin faz a festa das crianças no almoço de Natal do Restaurante Popular de BH",
+  "titulo_orig": "Animador de festas alegra crianças no almoço de Natal no Restaurante Popular de BH",
+  "ed": "BELO HORIZONTE",
+  "foto": "fotos/2512_chapolin.jpg",
+  "credito_foto": "Gustavo Cícero/Itatiaia",
   "assunto": [
-   0.25,
-   0.28,
-   0.6,
+   0.59,
+   0.11,
+   0.82,
    0.6
   ],
-  "legenda": "🚨 Depois do calorão, o tempo pode virar: a Grande BH está em alerta amarelo de tempestade para este domingo (27).\n\nO aviso do Inmet vale da 0h às 23h59 de domingo, para Belo Horizonte e cidades da Região Metropolitana. A previsão é de chuva de até 50 mm no dia, vento de até 60 km/h e possibilidade de granizo.\n\nO alerta amarelo é o mais baixo dos 3 níveis, chamado de \"perigo potencial\". O risco de queda de árvore, alagamento e falta de energia é considerado baixo, mas vale se prevenir, ainda mais para quem volta de viagem no domingo. 🌧️\n\n📞 Emergência: Defesa Civil 199, Bombeiros 193 e Cemig 116.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #GrandeBH #Tempestade\n\nFonte da foto: Flávio Tavares/O Tempo (imagem de arquivo)\nFonte da matéria: Inmet e O Tempo",
-  "foco": "-320.0px 0.0px",
+  "legenda": "❤️ Não contavam com a astúcia dele: um animador de festas foi de Chapolin Colorado ao almoço de Natal do Restaurante Popular e fez a alegria da criançada em BH.\n\nVander Ferreira diz que não perde uma edição do almoço, servido nesta sexta-feira (25) no Restaurante Popular Josué de Castro, no bairro Santa Efigênia. Em anos anteriores, ele foi de Homem-Aranha.\n\nO motivo vem da infância: quando era pequeno e a família não tinha condições, era ele quem frequentava lugares assim. Hoje, com a vida um pouco melhor, quer devolver o carinho que recebeu.\n\n🍽️ A expectativa era de mais de 3 mil pessoas no almoço, com lombo ao molho de abacaxi, tutu de feijão e arroz com passas, além de opção vegetariana. Teve também música, brinquedos infláveis e presentes para as crianças.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #Natal\n\nFonte da foto: Gustavo Cícero/Itatiaia\nFonte da matéria: Itatiaia",
+  "foco": "-1152.0px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-25/2512_granizo.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-25/2512_granizo.jpg"
- },
- {
-  "fonte": "O Tempo",
-  "bloco": "rmbh",
-  "concorrente": false,
-  "gnews": false,
-  "portal": "luziense",
-  "id": "2512_sabara",
-  "link": "https://www.otempo.com.br/cidades/2026/12/25/policiais-militares-distribuem-cestas-basicas-brinquedos-e-kits-escolares-em-cidade-da-grande-bh",
-  "titulo": "PMs entregam cestas básicas, brinquedos e kits escolares em 5 bairros de Sabará",
-  "ed": "SABARÁ",
-  "foto": "fotos/2512_sabara.jpg",
-  "credito_foto": "Divulgação",
-  "assunto": [
-   0.285,
-   0.03,
-   0.765,
-   0.6
-  ],
-  "legenda": "🎁 Véspera de Natal com solidariedade aqui do lado: policiais militares levaram cestas básicas, brinquedos e kits escolares a famílias de 5 bairros de Sabará.\n\nA entrega foi na quinta-feira (24), nas comunidades General Carneiro, Terra Branca, Ipê Amarelo, Vila Marzagão e Várzea do Moinho.\n\nA ação se chama Natal Solidário e foi organizada pela 282ª Companhia do 61º Batalhão da PM, com o grupo que atua em áreas de risco (Gepar) e o apoio da Comunidade Base IDE.\n\nSegundo o sargento Max, um dos participantes, a ideia é ir além do policiamento do dia a dia e se aproximar dos moradores. 💙\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Sabara #NatalSolidario\n\nFonte da foto: Divulgação\nFonte da matéria: O Tempo",
-  "foco": "-641.3px 0.0px",
-  "linhas": 3,
-  "balao_ok": true,
-  "arte": "",
-  "so_site": true
+  "arte": "artes/2026-12-25/2512_chapolin.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-25/2512_chapolin.jpg"
  }
 ]
