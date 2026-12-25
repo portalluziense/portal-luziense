@@ -1378,5 +1378,19 @@
   "fonte": "Estado de Minas",
   "arte": "artes/2026-12-25/2512_liberdade.jpg",
   "media_id": "17985585186157197"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "08:16",
+  "id": "2512_expo",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "BH tem 10 exposições de graça para ver nas férias; veja onde ficam e até quando vão",
+  "titulo_orig": "10 exposições imperdíveis para visitar em BH até o fim de janeiro",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/25/10-exposicoes-imperdiveis-para-visitar-em-bh-ate-o-fim-de-janeiro.ghtml",
+  "fonte": "g1 Minas",
+  "arte": "artes/2026-12-25/2512_expo.jpg",
+  "media_id": "18142168936632014"
  }
 ]
