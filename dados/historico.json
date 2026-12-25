@@ -1336,5 +1336,19 @@
   "fonte": "SeteLagoas.com.br",
   "arte": "artes/2026-12-25/2512_cipo.jpg",
   "media_id": "17983274529150286"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "06:31",
+  "id": "2512_bolsa",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BRASIL",
+  "titulo": "Bolsa Família será pago em 4 dias por mês em 2027, e não mais em 10; veja as datas",
+  "titulo_orig": "Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis, entenda",
+  "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/calendario-do-bolsa-familia-sera-mais-concentrado-em-2027-veja-datas",
+  "fonte": "Agência Brasil",
+  "arte": "artes/2026-12-25/2512_bolsa.jpg",
+  "media_id": "18145688332623870"
  }
 ]
