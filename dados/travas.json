@@ -1,27 +1,7 @@
 {
- "noticia-2412_adocao": {
-  "quem": "robo-6620-8873",
-  "desde": 1798151583.3754623,
-  "min": 180
- },
- "noticia-2412_catedral": {
-  "quem": "robo-17358-3115",
-  "desde": 1798154126.6214347,
-  "min": 180
- },
- "noticia-2412_nogueira": {
-  "quem": "robo-10680-8669",
-  "desde": 1798157770.6793437,
-  "min": 180
- },
- "noticia-2412_cnh": {
-  "quem": "robo-20583-8373",
-  "desde": 1798161359.885358,
-  "min": 180
- },
- "noticia-2412_natalquente": {
-  "quem": "robo-21008-2813",
-  "desde": 1798161446.6983974,
-  "min": 180
+ "rodada-noticias": {
+  "quem": "robo-22869-7149",
+  "desde": 1798189985.8630161,
+  "min": 55
  }
 }
