@@ -1392,5 +1392,19 @@
   "fonte": "g1 Minas",
   "arte": "artes/2026-12-25/2512_expo.jpg",
   "media_id": "18142168936632014"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "09:17",
+  "id": "2512_rolezinho",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "GRANDE BH",
+  "titulo": "Noite de Natal tem \"rolezinho do grau\" na Grande BH; PM apreende 9 veículos",
+  "titulo_orig": "'Rolezinho do Grau' é registrado na Grande BH e na região Central de MG; PM apreende ao menos 9 veículos em BH",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/rolezinho-do-grau-e-registrado-na-grande-bh-e-na-regiao-central-de-mg-pm-apreende-ao-menos-9-veiculos-em-bh/",
+  "fonte": "Rádio Itatiaia e O Tempo",
+  "arte": "artes/2026-12-25/2512_rolezinho.jpg",
+  "media_id": "17924461119545873"
  }
 ]
