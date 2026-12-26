@@ -1,29 +1,30 @@
 [
  {
-  "id": "2612_matricula",
+  "link": "https://www.em.com.br/gerais/2026/12/7559775-incendio-atinge-loja-de-motos-eletricas-no-padre-eustaquio-em-bh.html",
+  "titulo": "Loja de motos elétricas pega fogo em BH; parte de cima do prédio desabou no combate",
+  "fonte": "www.em.com.br",
   "bloco": "rmbh",
-  "portal": "luziense",
-  "ed": "MINAS GERAIS",
-  "fonte": "Agência Minas",
-  "link": "https://www.agenciaminas.mg.gov.br/noticia/governo-de-minas-divulga-resultado-do-cadastramento-escolar-para-estudantes-inscritos-no-sucem-2027",
   "concorrente": false,
   "gnews": false,
-  "titulo": "Matrícula na rede estadual começa na segunda (28); veja prazo e como garantir a vaga",
-  "titulo_orig": "Matrícula da rede estadual para 2027 começa em 28 de dezembro",
-  "foto": "fotos/2612_matricula.jpg",
-  "credito_foto": "Foto: Agência Minas/Divulgação",
+  "titulo_orig": "Incêndio atinge loja de motos elétricas no Padre Eustáquio, em BH",
+  "img": "https://midias.em.com.br/_midias/jpg/2026/12/26/1000x1000/1_incendio-em-loja-de-motos-eletricas-em-bh-68503299.jpeg",
+  "texto": "Incêndio atinge loja de motos elétricas no Padre Eustáquio, em BH\nBateria de lÃtio pode ter causado o fogo no comércio localizado na Avenida Dom Pedro II. Bombeiros tentam combater o incêndio de grandes proporções\ncompartilhe\nUma loja de motos elétricas localizada na esquina da Avenida Pedro II com a Rua Perdizes, no Bairro Padre Eustáquio, na Região Noroeste de Belo Horizonte, foi atingida por um incêndio na manhã deste sábado (26/12).\nFique por dentro das notÃcias que importam para você!\nLeia Mais\nO Corpo de Bombeiros Militar (CBMMG) deslocou algumas equipes para combater o fogo. Segundo informações preliminares, o incêndio causou rachaduras na estrutura da edificação.\nDurante a atuação dos militares no combate ao fogo, a parte superior do imóvel desabou. De acordo com o Corpo de Bombeiros, o fogo pode ter começado em uma bateria de lítio.\nRelatos compartilhados nas redes sociais falam sobre a fumaça escura que podia ser observada em áreas próximas, como nos bairros Prado, Carlos Prates e Calafate.\nSiga nosso canal no WhatsApp e receba notÃcias relevantes para o seu dia\nAo todo, seis guarnições do Corpo de Bombeiros atuam no combate das chamas.",
+  "credito_foto": "Fumaça causada pelo incêndio é vista à distância em diferentes bairros da Região Noroeste de BH crédito: Redes sociais/Reprodução",
+  "id": "2612_motos",
+  "foto": "fotos/2612_motos_crop.jpg",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
   "assunto": [
    0.13,
-   0.16,
-   0.42,
-   0.62
+   0.2,
+   0.93,
+   0.45
   ],
-  "legenda": "🎒 Atenção, mães, pais e responsáveis: a matrícula nas escolas estaduais começa nesta segunda-feira (28) e vai até 15 de janeiro de 2027.\n\nO prazo é para quem fez o cadastro escolar de 2027, o Sucem, e foi encaminhado para uma escola da rede estadual. A confirmação é presencial, na escola indicada no resultado.\n\nAinda não sabe qual é a escola? A consulta é pela internet, em cadastroescolar.educacao.mg.gov.br. Antes de sair de casa, confirme com a escola o horário de atendimento nas férias e os documentos pedidos.\n\nQuem foi encaminhado para escola municipal segue outro calendário: nas cidades que aderiram ao Sucem, a confirmação começou em 16 de dezembro, e as datas são definidas pela Secretaria de Educação de cada município. Em Santa Luzia, confira direto com a escola ou com a Secretaria Municipal.\n\nConhece alguém que vai matricular o filho? Mande este post.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Matrícula2027 #Educação\n\nFonte da foto: Agência Minas/Divulgação\nFonte da matéria: Secretaria de Estado de Educação de Minas Gerais",
-  "texto": "",
-  "foco": "-120.0px 0.0px",
+  "foco": "0.0px -102.6px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-26/2612_matricula.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/2612_matricula.jpg"
+  "arte": "artes/2026-12-26/2612_motos.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/2612_motos.jpg",
+  "legenda": "🚨 Uma loja de motos elétricas pegou fogo na manhã deste sábado (26) no bairro Padre Eustáquio, na região Noroeste de BH. A parte de cima do imóvel desabou durante o combate às chamas, segundo o Corpo de Bombeiros.\n\nO comércio fica na Rua Perdizes, esquina com a Avenida Pedro II. A rua foi interditada e, por volta do meio-dia, seis guarnições trabalhavam no local. Quem passa pela região deve buscar outro caminho.\n\nA informação inicial, passada aos militares por quem pediu socorro, é de que o fogo começou em uma bateria de lítio. A causa ainda não foi confirmada.\n\nDuas casas vizinhas foram evacuadas, segundo a Itatiaia. Não havia registro de feridos até a última atualização. A fumaça escura foi vista de vários bairros.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #Bombeiros\n\nFonte da foto: Imagens cedidas a O Tempo\nFonte da matéria: Estado de Minas, Itatiaia, O Tempo e Metrópoles"
  }
 ]
