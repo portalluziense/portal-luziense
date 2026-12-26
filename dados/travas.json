@@ -1,9 +1,4 @@
 {
- "noticia-2612_cachoeiras": {
-  "quem": "robo-11404-5281",
-  "desde": 1798276645.8360848,
-  "min": 180
- },
  "noticia-2612_feriados": {
   "quem": "robo-19940-2614",
   "desde": 1798280152.4406238,
@@ -23,5 +18,10 @@
   "quem": "rodada-2612-09h",
   "desde": 1798287393.3956342,
   "min": 180
+ },
+ "rodada-noticias": {
+  "quem": "robo-21332-4664",
+  "desde": 1798290797.2277675,
+  "min": 55
  }
 }
