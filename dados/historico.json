@@ -2106,5 +2106,19 @@
   "fonte": "Itatiaia e O Tempo",
   "arte": "artes/2026-12-26/2612_vistoria.jpg",
   "media_id": "18014535356780618"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "19:32",
+  "id": "2612_mei",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SERVIÇO",
+  "titulo": "É MEI e deve ao INSS? Dívida será zerada a partir de 1º de janeiro; veja as regras",
+  "titulo_orig": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+  "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
+  "fonte": "Agência Brasil",
+  "arte": "artes/2026-12-26/2612_mei.jpg",
+  "media_id": "18109922270377440"
  }
 ]
