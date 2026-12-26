@@ -2022,5 +2022,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-26/2612_chuva.jpg",
   "media_id": "18228739414346178"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "16:32",
+  "id": "2612_vazamento",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "VESPASIANO",
+  "titulo": "Vazamento em laboratório de Vespasiano leva 23 pessoas ao Hospital João XXIII",
+  "titulo_orig": "Vinte e três pessoas são levadas ao hospital após vazamento em laboratório da Grande BH",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/26/vinte-e-tres-pessoas-sao-levadas-ao-hospital-joao-xxiii-apos-vazamento-de-produto-em-laboratorio-da-grande-bh.ghtml",
+  "fonte": "g1",
+  "arte": "artes/2026-12-26/2612_vazamento.jpg",
+  "media_id": "18125326892065757"
  }
 ]
