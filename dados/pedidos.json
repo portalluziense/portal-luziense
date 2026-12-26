@@ -1,15 +1,1 @@
-[
- {
-  "id": "213200_duquesa",
-  "titulo": "Carro de lanches pega fogo e fica destruído na Praça da Pedra Bonita, no Duquesa",
-  "portal": "luziense",
-  "ed": "DUQUESA",
-  "bloco": "rmbh",
-  "fonte": "Portal Luziense",
-  "link": "",
-  "video": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-25/213200_duquesa.mp4",
-  "legenda": "🚨 Um carro de lanches pegou fogo e ficou destruído na noite desta sexta-feira (25), na Praça da Pedra Bonita, no bairro Duquesa, em Santa Luzia.\n\nSegundo informações de populares, o fogo começou enquanto os funcionários trabalhavam, servindo lanches para clientes na praça.\n\nAs imagens mostram muita fumaça e chamas dentro do veículo. Até o momento, não há informações sobre feridos nem sobre a causa do incêndio.\n\nVocê estava na praça? Conte aqui nos comentários o que viu. 👇\n\n📲 Matéria completa em portalluziense.com.br\n\n📹 Imagens enviadas ao Portal Luziense\n\n#SantaLuzia #Duquesa #PortalLuziense",
-  "site_publicado": true,
-  "instrucao": "URGENTE, mandado pelo Israel em 25/12/2026 21h31 para sair em primeiro. O vídeo já está pronto (moldura e encerramento) e a matéria já está no site: só publicar como Reels com publicar_luziense.py --video. ANTES, pegue a trava 213200_duquesa e confira dados/historico.json: se já saiu pela conversa, só apague este pedido."
- }
-]
+[]

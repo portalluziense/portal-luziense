@@ -32,5 +32,29 @@
   "arte": "artes/2026-12-25/001338_0.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-25/001338_0.jpg",
   "zoom": 138
+ },
+ {
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "DUQUESA",
+  "link": "",
+  "fonte": "Portal Luziense",
+  "pedido_israel": true,
+  "id": "213200_duquesa",
+  "titulo": "Carro de lanches pega fogo e fica destruído na Praça da Pedra Bonita, no Duquesa",
+  "titulo_orig": "Carro de lanches pega fogo e fica destruído na Praça da Pedra Bonita, no Duquesa",
+  "arte": "artes/2026-12-25/213200_duquesa.mp4"
+ },
+ {
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "DUQUESA",
+  "link": "",
+  "fonte": "Portal Luziense",
+  "pedido_israel": true,
+  "id": "duquesa_bombeiros",
+  "titulo": "Bombeiros controlam fogo em carro de lanches no Duquesa; veículo ficou destruído",
+  "titulo_orig": "Bombeiros controlam fogo em carro de lanches no Duquesa; veículo ficou destruído",
+  "arte": "artes/2026-12-25/duquesa_bombeiros.mp4"
  }
 ]
