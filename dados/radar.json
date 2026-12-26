@@ -1,6 +1,19 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "Portal Canaã",
+  "titulo": "Caeté, de Bragança, mira o acesso no Parazão A2 de 2027 e reencontra o rival Bragantino",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNWhyQnhObFprb3FSZVJvdW1QSUZfTk13TGlLVks3NFRSMkhWZnRxWFRTbFV5dFZIUFF1bUJ6YzMtYTROUFRxMVJrbHZ5RVcwN2p1UHhMbUtOcTFQQUNJUkxVRk1RWkRhUHgzd3ZDLVlRaEhmUGtEU0tPWVhZb0FoMDlVc0pZWGM4NXc1YlRYTUx2UUpnYURNTG1tQ0lUa0VHMzVGUE5CODBwcUpObFRVWDVTYmthczdLNnpjLWtB?oc=5",
+  "ts": 1798320600,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "26/12 18:30"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Blog do Carlos Britto",
   "titulo": "Moradores clamam por providências para esgoto estourado em rua do Santa Luzia",
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTzRzV2l1NWphOTlmcGtDZnBrSHprU2x3MkJzUWNxQUpoVnlsSWFza2o1R08wVWwydWZ3clZJWFo3QjY0UU5QRzNrTVhhbU5uN3NYS2twcTlhR3pvaGI2MmpJMG5JY0pGeE5VbHZkMW5qNW9fNUd0QTBGeU53NnpQTFFmanhCQ1pjVmxWcmkyblpJVFFIN1JycGdvM3Fnc196Q3EwVG5CTlRiNmc?oc=5",
@@ -9,7 +22,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 0,
+  "n": 1,
   "hora": "26/12 17:43"
  },
  {
@@ -22,7 +35,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 1,
+  "n": 2,
   "hora": "26/12 16:17"
  },
  {
@@ -35,7 +48,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 2,
+  "n": 3,
   "hora": "26/12 15:34"
  },
  {
@@ -48,7 +61,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 4,
   "hora": "26/12 11:01"
  },
  {
@@ -61,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 5,
   "hora": "26/12 01:50"
  },
  {
@@ -74,21 +87,8 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
-  "hora": "26/12 00:12"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "PIRANOT",
-  "titulo": "Como votou a EMEIF. Santa Luzia III, em Acará (PA) – 2º turno 2026 por seção",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jajE3dzFLSlZPcjhSUXc4TVVLd3R2TFRzSkJpS0tGMS1CSHhoUHMtOWxudTVWdWxmS1BFZ1dma19QenVlNENlMERVbzIxc2JfeXNmS0M3eS02Y3ZEVlJnbENWQlUtT0NkbEVoSkdBQnRCSW5tNWZXMFJJUlRKek0?oc=5",
-  "ts": 1798251214,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
   "n": 6,
-  "hora": "25/12 23:13"
+  "hora": "26/12 00:12"
  },
  {
   "bloco": "rmbh",
