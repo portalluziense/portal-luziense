@@ -1,9 +1,4 @@
 {
- "noticia-2612_copa": {
-  "quem": "robo-25576-5209",
-  "desde": 1798306481.4849982,
-  "min": 180
- },
  "noticia-2612_reveillonbh": {
   "quem": "robo-5426-4617",
   "desde": 1798308998.7733512,
@@ -23,5 +18,10 @@
   "quem": "robo-22438-2563",
   "desde": 1798316876.5952437,
   "min": 180
+ },
+ "rodada-noticias": {
+  "quem": "robo-8933-2093",
+  "desde": 1798319590.5543766,
+  "min": 55
  }
 }
