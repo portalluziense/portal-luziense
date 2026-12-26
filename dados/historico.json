@@ -2036,5 +2036,33 @@
   "fonte": "g1",
   "arte": "artes/2026-12-26/2612_vazamento.jpg",
   "media_id": "18125326892065757"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "17:28",
+  "id": "2612_vendavent",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Calorão faz venda de ventilador subir 40% em loja de BH; climatizador está em falta",
+  "titulo_orig": "Causa de queixas para uns, onda de calor em MG é lucro para sorveterias e mais: 'A gente agradece'",
+  "link": "https://www.otempo.com.br/economia/2026/12/26/causa-de-queixas-para-uns-onda-de-calor-em-mg-e-lucro-para-sorveterias-e-mais-a-gente-agradece",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-26/2612_vendavent.jpg",
+  "media_id": "17960178267344148"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "17:28",
+  "id": "2612_mitosvent",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SERVIÇO",
+  "titulo": "Dormir com ventilador dá gripe? Veja 6 mitos e verdades para enfrentar o calorão",
+  "titulo_orig": "Faz mal dormir com ventilador, climatizador ou ar-condicionado? Veja mitos e verdades",
+  "link": "https://www.otempo.com.br/saude-e-bem-estar/2026/12/26/faz-mal-dormir-com-ventilador-climatizador-ou-ar-condicionado-veja-mitos-e-verdades",
+  "fonte": "O Tempo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
