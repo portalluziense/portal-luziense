@@ -1,9 +1,4 @@
 {
- "noticia-2612_reveillonbh": {
-  "quem": "robo-5426-4617",
-  "desde": 1798308998.7733512,
-  "min": 180
- },
  "noticia-2612_chuva": {
   "quem": "robo-23947-5860",
   "desde": 1798312582.4036086,
@@ -23,5 +18,10 @@
   "quem": "robo-8933-2093",
   "desde": 1798319590.5543766,
   "min": 55
+ },
+ "noticia-2612_ruanossa": {
+  "quem": "robo-9407-1203",
+  "desde": 1798319901.8655655,
+  "min": 180
  }
 }
