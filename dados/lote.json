@@ -9,24 +9,23 @@
   "titulo_orig": "Vinte e três pessoas são levadas ao hospital após vazamento em laboratório da Grande BH",
   "img": "https://s2-g1.glbimg.com/aT7-EOQRh370P4kcBNMAmHQ5z9A=/2000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/W/TTEfHoTvCEjy7QnkEyhQ/colagem-1798309356008.jpg",
   "texto": "Vazamento de produto em laboratório da Grande BH leva 23 pessoas ao Hospital João XXIII — Foto: Reprodução/Redes sociais\nAdicione o g1 aos Favoritos do Google\nAdicionar\nUm vazamento de produto em um laboratório do Instituto Hermes Pardini, em Vespasiano, na Grande BH, levou 23 pessoas ao Hospital João XXIII entre esta sexta-feira (25) e sábado (26).\nSegundo a Fundação Hospitalar do Estado de Minas Gerais (Fhemig), sete pacientes permaneciam na unidade de saúde até o início da tarde, em estado estável, sem gravidade e aguardando alta.\nEm nota, o Hermes Pardini informou que o incidente ocorreu na noite de sexta-feira e envolveu uma \"substância volátil\" no núcleo técnico operacional da empresa.\nAinda conforme o laboratório, a área foi imediatamente isolada, e os funcionários com suspeita de exposição ao produto foram encaminhados para atendimento médico.\n\"A empresa lamenta o ocorrido, presta assistência aos colaboradores e acompanha a evolução dos casos. As causas do incidente estão sendo apuradas, assim como os protocolos e as medidas de segurança adotados\", afirmou o Hermes Pardini.",
-  "credito_foto": "Reprodução/Redes sociais",
+  "credito_foto": "Fhemig/Divulgação (arquivo)",
   "id": "2612_vazamento",
-  "foto": "fotos/2612_vazamento.jpg",
+  "foto": "fotos/2612_vazamento_hosp.jpg",
   "portal": "luziense",
   "ed": "VESPASIANO",
   "assunto": [
-   0,
-   0.33,
-   0.43,
-   0.75
+   0.13,
+   0.1,
+   0.78,
+   0.5
   ],
-  "legenda": "🚨 Um vazamento em um laboratório de Vespasiano, cidade vizinha de Santa Luzia, levou 23 pessoas ao Hospital João XXIII, em Belo Horizonte.\n\nO caso aconteceu na noite de sexta-feira (25), no núcleo técnico operacional do Instituto Hermes Pardini. Os atendimentos no hospital foram registrados entre sexta e este sábado (26).\n\nSegundo a Fhemig, até o início da tarde de hoje 7 pacientes continuavam na unidade. Todos estavam estáveis, sem gravidade e à espera de alta.\n\nEm nota, o laboratório disse que o produto era uma \"substância volátil\", que isolou a área na hora e encaminhou para atendimento os funcionários com suspeita de exposição. A empresa lamentou o ocorrido, afirmou que dá assistência aos colaboradores e que as causas estão sendo apuradas.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Vespasiano #GrandeBH\n\nFonte da foto: Reprodução/Redes sociais\nFonte da matéria: g1",
-  "foco": "0.0px 0.0px",
+  "legenda": "🚨 Um vazamento em um laboratório de Vespasiano, cidade vizinha de Santa Luzia, levou 23 pessoas ao Hospital João XXIII, em Belo Horizonte.\n\nO caso aconteceu na noite de sexta-feira (25), no núcleo técnico operacional do Instituto Hermes Pardini. Os atendimentos no hospital foram registrados entre sexta e este sábado (26).\n\nSegundo a Fhemig, até o início da tarde de hoje 7 pacientes continuavam na unidade. Todos estavam estáveis, sem gravidade e à espera de alta.\n\nEm nota, o laboratório disse que o produto era uma \"substância volátil\", que isolou a área na hora e encaminhou para atendimento os funcionários com suspeita de exposição. A empresa lamentou o ocorrido, afirmou que dá assistência aos colaboradores e que as causas estão sendo apuradas.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Vespasiano #GrandeBH\n\nFonte da foto: Fhemig/Divulgação (arquivo)\nFonte da matéria: g1",
+  "foco": "-161.4px 0.0px",
   "linhas": 3,
   "balao_ok": true,
   "arte": "artes/2026-12-26/2612_vazamento.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/2612_vazamento.jpg",
-  "assunto_cortado": true
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/2612_vazamento.jpg"
  },
  {
   "link": "https://www.otempo.com.br/cidades/2026/12/26/calor-em-bh-saiba-quando-voltara-a-chover-na-capital-mineira",
