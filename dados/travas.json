@@ -1,27 +1,7 @@
 {
- "noticia-2512_vespasiano": {
-  "quem": "robo-28895-9294",
-  "desde": 1798237864.4743094,
-  "min": 180
- },
- "noticia-2512_virada": {
-  "quem": "robo-18691-3314",
-  "desde": 1798240665.1480565,
-  "min": 180
- },
- "noticia-001338_0": {
-  "quem": "robo-16944-7776",
-  "desde": 1798244171.8656504,
-  "min": 180
- },
- "noticia-duquesa_bombeiros": {
-  "quem": "robo-16250-7624",
-  "desde": 1798246611.7912655,
-  "min": 180
- },
- "noticia-2512_enteado": {
-  "quem": "robo-19968-6233",
-  "desde": 1798247875.891521,
-  "min": 180
+ "rodada-noticias": {
+  "quem": "robo-11089-2480",
+  "desde": 1798276455.0031009,
+  "min": 55
  }
 }
