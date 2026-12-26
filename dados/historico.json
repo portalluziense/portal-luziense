@@ -1952,5 +1952,19 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "13:18",
+  "id": "2612_calorterca",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Alerta de calor em BH sobe para \"risco muito alto\" e é prorrogado até terça (29)",
+  "titulo_orig": "Alerta de onda de calor é prorrogado em BH; temperaturas podem superar 35°C",
+  "link": "https://www.otempo.com.br/cidades/2026/12/26/alerta-de-onda-de-calor-e-prorrogado-em-bh-temperaturas-podem-superar-35-c",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-26/2612_calorterca.jpg",
+  "media_id": "18262390507308946"
  }
 ]
