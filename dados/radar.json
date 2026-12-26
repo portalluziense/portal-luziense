@@ -1,6 +1,32 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "Por Dentro de Minas",
+  "titulo": "Incêndio atinge empresa às margens da BR-381, em Sabará",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcGNoNmhtbzBLbG9CZW52NE5yX1h0QThRUHRXbXRORk04cDFMLVYzNTVRVHNQaThlRFJQblVYdkdRLTQtb0pyNVRfcE45MlVMRlJUOF9XSDZmSm9uLWRTcXpCck9GS1JrNFZTT0ItcnJ2ZnNqWVBwdGF1Y2NRZjJwSlA5UGpwSi1VSmVubHpyR1ZRdGd5V2NRMjVTRUowVXljNmRfcjAtR0RKdmk2SHhTNQ?oc=5",
+  "ts": 1798243831,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "25/12 21:10"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "g1.globo.com",
+  "titulo": "Motorista dorme ao volante e bate carro contra mureta na Avenida Cristiano Machado, em BH",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/25/motorista-dorme-ao-volante-e-bate-carro-contra-mureta-na-avenida-cristiano-machado-em-bh.ghtml",
+  "ts": 1798221540,
+  "gnews": false,
+  "concorrente": false,
+  "prio": 3,
+  "ja_no_site": false,
+  "n": 1,
+  "hora": "25/12 14:59"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Conexão 424",
   "titulo": "Polícia Militar distribui cestas básicas e brinquedos em Sabará",
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNlg1Q3hJYV9HQ1p3a1BYa253dTh3QVdJQ3dVbHVqRW1UNXJHQVp5LUtJbE5WaXhVLVpYS0NNdEFhY1VsVW51cDVTSnRxZGVGaE9Ldnh0QUtOVDVaVFdqa3RMajZpRWRxbG9PeEJXSXFXRGI5cllxUldYVFNHLU5jNkRpVTNMaGNQLUJRWFRZSE4wODU0M1BhSVhTTlQ4ekxETlV6Q25XeUlfQjFxZmZNU19FcWZubFlRekhDUW14d18?oc=5",
@@ -9,7 +35,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": true,
-  "n": 0,
+  "n": 2,
   "hora": "25/12 14:27"
  },
  {
@@ -22,7 +48,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 1,
+  "n": 3,
   "hora": "25/12 12:17"
  },
  {
@@ -35,7 +61,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 2,
+  "n": 4,
   "hora": "25/12 08:43"
  },
  {
@@ -48,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 5,
   "hora": "25/12 01:50"
  },
  {
@@ -61,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 6,
   "hora": "25/12 00:09"
  }
 ]
