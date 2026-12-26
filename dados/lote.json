@@ -27,5 +27,17 @@
   "balao_ok": true,
   "arte": "artes/2026-12-26/2612_bueiros.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/2612_bueiros.jpg"
+ },
+ {
+  "id": "2612_metro",
+  "so_site": true,
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Minas prevê R$ 74 milhões para fiscalizar o metrô de BH e o Rodoanel",
+  "titulo_orig": "Minas Gerais prevê R$ 41,16 milhões para reforçar fiscalização da concessão do Metrô de Belo Horizonte",
+  "link": "https://diariodotransporte.com.br/2026/12/25/minas-gerais-preve-r-4116-milhoes-para-reforcar-fiscalizacao-da-concessao-do-metro-de-belo-horizonte/",
+  "fonte": "Diário do Transporte",
+  "credito_foto": "MetrôBH/Divulgação"
  }
 ]
