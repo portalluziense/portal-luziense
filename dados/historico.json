@@ -1994,5 +1994,19 @@
   "fonte": "Itatiaia",
   "arte": "artes/2026-12-26/2612_copa.jpg",
   "media_id": "18086463347454471"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "15:17",
+  "id": "2612_reveillonbh",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "BH terá 2 festas de rua gratuitas no Réveillon; Exaltasamba canta na Pampulha",
+  "titulo_orig": "Réveillon 2027 na Grande BH: veja programação gratuita e festas pagas",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/17/reveillon-2027-na-grande-bh-veja-programacao-gratuita-e-festas-pagas.ghtml",
+  "fonte": "g1",
+  "arte": "artes/2026-12-26/2612_reveillonbh.jpg",
+  "media_id": "18144845023722985"
  }
 ]
