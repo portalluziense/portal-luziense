@@ -1910,5 +1910,19 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "11:18",
+  "id": "2612_matricula",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "MINAS GERAIS",
+  "titulo": "Matrícula na rede estadual começa na segunda (28); veja prazo e como garantir a vaga",
+  "titulo_orig": "Matrícula da rede estadual para 2027 começa em 28 de dezembro",
+  "link": "https://www.agenciaminas.mg.gov.br/noticia/governo-de-minas-divulga-resultado-do-cadastramento-escolar-para-estudantes-inscritos-no-sucem-2027",
+  "fonte": "Agência Minas",
+  "arte": "artes/2026-12-26/2612_matricula.jpg",
+  "media_id": "18122325812011052"
  }
 ]
