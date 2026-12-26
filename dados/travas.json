@@ -1,9 +1,4 @@
 {
- "noticia-catira_nota3": {
-  "quem": "robo-30125-2903",
-  "desde": 1798231415.3309975,
-  "min": 180
- },
  "noticia-2512_natalquente": {
   "quem": "robo-17674-9843",
   "desde": 1798233331.7116258,
@@ -23,5 +18,10 @@
   "quem": "robo-18691-3314",
   "desde": 1798240665.1480565,
   "min": 180
+ },
+ "rodada-noticias": {
+  "quem": "robo-16520-7283",
+  "desde": 1798243978.2759001,
+  "min": 55
  }
 }
