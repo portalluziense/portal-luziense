@@ -1,49 +1,30 @@
 [
  {
-  "id": "2612_cachoeiras",
+  "link": "https://www.metropoles.com/minas-gerais/bh-tera-13-feriados-em-2027-veja-os-que-emendam-com-o-fim-de-semana",
+  "titulo": "BH terá 13 feriados em 2027 e 3 deles esticam o fim de semana; veja as datas",
+  "fonte": "Metrópoles",
   "bloco": "rmbh",
+  "concorrente": false,
+  "gnews": false,
+  "titulo_orig": "BH terá 13 feriados em 2027; veja os que emendam com o fim de semana",
+  "img": "https://i.metroimg.com/YPHwB2bF3A4JYLemL5xs1rH-Xyv5Xa67mHLr5rRrY9g/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/malas-aeroporto-feriado.jpg",
+  "texto": "BH terá 13 feriados em 2027; veja os que emendam com o fim de semana\nTrês datas caem em segundas ou sextas-feiras. Outras quatro podem render folgas de quatro dias para quem conseguir emendar\nBelo Horizonte – A capital mineira terá 13 feriados em 2027, nove deles em dias úteis. Três vão prolongar o fim de semana para quem folga aos sábados e domingos: o Ano-Novo e a Sexta-feira da Paixão caem em sextas-feiras, e a Proclamação da República, em uma segunda-feira. O primeiro feriadão já abre o ano, de 1º a 3 de janeiro.\nOutras quatro datas podem render fins de semana de quatro dias. Corpus Christi cai em uma quinta-feira, 27 de maio. Independência do Brasil, Nossa Senhora Aparecida e Finados caem em terças-feiras. Nesses casos, a folga na sexta ou na segunda depende do calendário de cada órgão público ou da escala da empresa.\nQuatro feriados caem no sábado ou no domingo. Dia do Trabalho, Consciência Negra e Natal serão celebrados em sábados. A Assunção de Nossa Senhora, feriado municipal em BH, cai em um domingo. Tiradentes e Imaculada Conceição ficam no meio da semana, ambos em quartas-feiras.\nA terça-feira de Carnaval cai em 9 de fevereiro e fica fora da conta dos 13 feriados. A data costuma ser tratada como ponto facultativo no serviço público.\nVeja os 13 feriados de BH em 2027\n- 1º de janeiro (sexta) Confraternização Universal\n- 26 de março (sexta) Sexta-feira da Paixão\n- 21 de abril (quarta) Tiradentes\n- 1º de maio (sábado) Dia do Trabalho\n- 27 de maio (quinta-feira) Corpus Christi\n- 15 de agosto (domingo) Assunção de Nossa Senhora\n- 7 de setembro (terça) Independência do Brasil\n- 12 de outubro (terça) Nossa Senhora Aparecida\n- 2 de novembro (terça) Finados\n- 15 de novembro (segunda) Proclamação da República\n- 20 de novembro (sábado) Dia Nacional de Zumbi e da Consciência Negra\n- 8 de dezembro (quarta) Imaculada Conceição\n- 25 de dezembro (sábado) Natal",
+  "credito_foto": "Rafa Neddermeyer/ Agência Brasil",
+  "id": "2612_feriados",
+  "foto": "fotos/101515_mana.jpg",
   "portal": "luziense",
-  "ed": "GRANDE BH",
-  "titulo": "Sem carro? Veja 6 cachoeiras e poços da Grande BH onde dá para chegar de ônibus",
-  "titulo_orig": "Cachoeiras na Grande BH: dicas para explorar a natureza usando transporte público",
-  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/26/cachoeiras-na-grande-bh-dicas-para-explorar-a-natureza-usando-transporte-publico.ghtml",
-  "fonte": "g1 Minas",
-  "foto": "fotos/2612_cachoeiras.jpg",
-  "credito_foto": "Arquivo pessoal/Reprodução g1",
+  "ed": "BELO HORIZONTE",
   "assunto": [
-   0.36,
-   0.41,
-   0.72,
-   0.57
-  ],
-  "legenda": "💧 Calorão no fim de semana e sem carro? Dá para chegar de ônibus a 6 cachoeiras e poços da Grande BH.\n\nO roteiro foi publicado pelo g1 neste sábado (26) e montado pela influenciadora Joelma Marques, que mostra passeios para quem depende do transporte coletivo. As linhas saem do Centro de BH:\n\n🚌 Marumbé, em Macacos (Nova Lima): linha 3915\n🚌 Poço Azulão, em Honório Bicalho (Nova Lima): linha 3840\n🚌 Pitangueiras, no Parque do Rola-Moça (Barreiro): linha 30 até a Estação Diamante e depois a 342\n🚌 Poço Azul, em Raposos: linha 3842\n🚌 Dedé, em Casa Branca (Brumadinho): linha 3942\n🚌 Chaves, em Itatiaiuçu: linha 3802 e depois o ônibus Itaúna\n\nQuem sai de Santa Luzia precisa ir primeiro até o Centro da capital. Antes de sair, confira horários, passagem e se o local está aberto.\n\n⚠️ Não vá sozinho e cuidado com os trechos fundos. Domingo (27) tem alerta de tempestade na Grande BH: se o tempo fechar ou a água subir, saia na hora.\n\nOs pontos de embarque e as trilhas estão na matéria. Leia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #GrandeBH #Cachoeira\n\nFonte da foto: Arquivo pessoal/Reprodução g1\nFonte da matéria: g1 Minas",
-  "foco": "0.0px -463.0px",
-  "linhas": 3,
-  "balao_ok": true,
-  "arte": "artes/2026-12-26/2612_cachoeiras.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/2612_cachoeiras.jpg"
- },
- {
-  "id": "2612_contagem",
-  "bloco": "rmbh",
-  "portal": "luziense",
-  "ed": "CONTAGEM",
-  "titulo": "Contagem tira 100% da multa e dos juros de dívidas de ISS e taxas até quarta (30)",
-  "titulo_orig": "Contribuinte de Contagem tem até 30/12 para zerar multas e juros de dívidas",
-  "link": "https://www.diariodecontagem.com.br/Materia/21256/7/contribuinte-de-contagem-tem-ate-3012-para-zerar-multas-e-juros-de-dividas/",
-  "fonte": "Diário de Contagem",
-  "foto": "fotos/2612_contagem.jpg",
-  "credito_foto": "Newton de Castro Resende/PMC",
-  "assunto": [
-   0.25,
-   0.07,
-   0.65,
+   0,
+   0.08,
+   0.53,
    0.6
   ],
-  "legenda": "",
-  "foco": "-371.3px 0.0px",
+  "legenda": "📅 Já dá para planejar as folgas: Belo Horizonte terá 13 feriados em 2027, e 9 deles caem em dias úteis.\n\nTrês esticam o fim de semana de quem folga aos sábados e domingos: Ano-Novo (sexta, 1º de janeiro), Sexta-feira da Paixão (26 de março) e Proclamação da República (segunda, 15 de novembro).\n\nOutros quatro podem virar folga de 4 dias para quem conseguir emendar: Corpus Christi (quinta, 27 de maio), Independência (terça, 7 de setembro), Nossa Senhora Aparecida (terça, 12 de outubro) e Finados (terça, 2 de novembro).\n\nTiradentes (21 de abril) e Imaculada Conceição (8 de dezembro) caem em quartas. Dia do Trabalho, Consciência Negra e Natal serão em sábados, e a Assunção de Nossa Senhora, em um domingo.\n\nMora em Santa Luzia e trabalha na capital? Os feriados nacionais valem nas duas cidades, mas os municipais podem ser diferentes. O Carnaval, em 9 de fevereiro, não entra na conta: costuma ser ponto facultativo.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #Feriados2027\n\nFonte da foto: Rafa Neddermeyer/Agência Brasil\nFonte da matéria: Metrópoles",
+  "foco": "0.0px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "so_site": true
+  "arte": "artes/2026-12-26/2612_feriados.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/2612_feriados.jpg"
  }
 ]
