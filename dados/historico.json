@@ -2008,5 +2008,19 @@
   "fonte": "g1",
   "arte": "artes/2026-12-26/2612_reveillonbh.jpg",
   "media_id": "18144845023722985"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "16:16",
+  "id": "2612_chuva",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Chuva só deve voltar a BH em 2 de janeiro; calor forte vai até o dia 5, diz previsão",
+  "titulo_orig": "Calor em BH: Saiba quando voltará a chover na capital mineira",
+  "link": "https://www.otempo.com.br/cidades/2026/12/26/calor-em-bh-saiba-quando-voltara-a-chover-na-capital-mineira",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-26/2612_chuva.jpg",
+  "media_id": "18228739414346178"
  }
 ]
