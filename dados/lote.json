@@ -1,42 +1,29 @@
 [
  {
-  "link": "https://pordentrodetudo.com.br/lagoa-santa-cancela-queima-de-fogos-reveillon-2027/",
-  "titulo": "Lagoa Santa cancela fogos do Réveillon; empresa não assinou contrato, diz Prefeitura",
-  "fonte": "Prefeitura de Lagoa Santa",
+  "id": "2612_matricula",
   "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "MINAS GERAIS",
+  "fonte": "Agência Minas",
+  "link": "https://www.agenciaminas.mg.gov.br/noticia/governo-de-minas-divulga-resultado-do-cadastramento-escolar-para-estudantes-inscritos-no-sucem-2027",
   "concorrente": false,
   "gnews": false,
-  "titulo_orig": "Sem fogos na virada: Lagoa Santa cancela a queima do Réveillon 2027 e frustra moradores",
-  "img": "https://pordentrodetudo.com.br/wp-content/uploads/2026/12/fogos-orla-lagoa-santa-reveillon.jpg",
-  "texto": "A tradicional queima de fogos do Réveillon de Lagoa Santa não vai acontecer na virada para 2027. Em nota oficial divulgada neste sábado (26), a prefeitura anunciou o cancelamento do show pirotécnico, um dos momentos mais esperados da festa de fim de ano na cidade, e explicou que o problema foi a empresa vencedora da licitação, que não formalizou o contrato.\nSegundo a prefeitura, o município cumpriu todas as etapas exigidas para a contratação do serviço e a empresa vencedora participou do processo licitatório, mas, no momento final, não assinou o contrato, o que inviabilizou a realização da queima de fogos.\nCom a proximidade da virada do ano, a administração municipal avaliou que não há tempo hábil para contratar outra empresa cumprindo todas as exigências legais e garantindo a segurança do público. Por isso, a decisão foi cancelar o espetáculo deste ano.\nA prefeitura informou ainda que está adotando as providências para apurar a responsabilidade da empresa e aplicar as penalidades cabíveis. Na nota, a gestão lamentou profundamente o cancelamento e disse compartilhar a frustração de moradores e visitantes que aguardavam a festa.\nApesar do cancelamento dos fogos, a prefeitura reafirmou o compromisso com a transparência e afirmou que a chegada de 2027 será celebrada de outras formas na cidade, com melhorias que devem ser anunciadas já no início do ano. Moradores que programavam acompanhar a virada na cidade devem ficar atentos aos próximos comunicados oficiais.\nFonte: @prefeituralagoasanta (Instagram)\nFoto: Prefeitura de Lagoa Santa\nEspalhe esta notícia\nA arte vai pronta pra Stories e Reels, com a foto, o título e a marca do portal.\nNão consegui montar o Reel aqui — a legenda está abaixo, é só copiar.\nSalvar o Reel no aparelho",
-  "credito_foto": "Foto: Divulgação/Prefeitura de Lagoa Santa",
-  "id": "2612_fogos",
-  "foto": "fotos/2612_fogos.jpg",
-  "portal": "luziense",
-  "ed": "LAGOA SANTA",
+  "titulo": "Matrícula na rede estadual começa na segunda (28); veja prazo e como garantir a vaga",
+  "titulo_orig": "Matrícula da rede estadual para 2027 começa em 28 de dezembro",
+  "foto": "fotos/2612_matricula.jpg",
+  "credito_foto": "Foto: Agência Minas/Divulgação",
   "assunto": [
-   0.1,
-   0.35,
-   0.633,
-   0.56
+   0.13,
+   0.16,
+   0.42,
+   0.62
   ],
-  "legenda": "🎆 A virada em Lagoa Santa não vai ter queima de fogos neste ano. A Prefeitura anunciou o cancelamento em nota divulgada neste sábado (26).\n\nSegundo o município, a licitação chegou ao fim, mas a empresa vencedora não assinou o contrato. O nome dela não foi informado.\n\nFaltando 5 dias para a virada, a Prefeitura avaliou que não dá tempo de contratar outra empresa dentro da lei e com segurança para o público. A nota diz ainda que a responsabilidade da empresa será apurada.\n\nPara quem é de Santa Luzia e pensava em ver os fogos na orla da lagoa, vale refazer os planos e acompanhar os avisos oficiais da cidade vizinha.\n\nVocê costuma passar a virada em Lagoa Santa?\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #LagoaSanta #Réveillon\n\nFonte da foto: Divulgação/Prefeitura de Lagoa Santa\nFonte da matéria: Prefeitura de Lagoa Santa",
-  "foco": "-202.2px 0.0px",
+  "legenda": "🎒 Atenção, mães, pais e responsáveis: a matrícula nas escolas estaduais começa nesta segunda-feira (28) e vai até 15 de janeiro de 2027.\n\nO prazo é para quem fez o cadastro escolar de 2027, o Sucem, e foi encaminhado para uma escola da rede estadual. A confirmação é presencial, na escola indicada no resultado.\n\nAinda não sabe qual é a escola? A consulta é pela internet, em cadastroescolar.educacao.mg.gov.br. Antes de sair de casa, confirme com a escola o horário de atendimento nas férias e os documentos pedidos.\n\nQuem foi encaminhado para escola municipal segue outro calendário: nas cidades que aderiram ao Sucem, a confirmação começou em 16 de dezembro, e as datas são definidas pela Secretaria de Educação de cada município. Em Santa Luzia, confira direto com a escola ou com a Secretaria Municipal.\n\nConhece alguém que vai matricular o filho? Mande este post.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Matrícula2027 #Educação\n\nFonte da foto: Agência Minas/Divulgação\nFonte da matéria: Secretaria de Estado de Educação de Minas Gerais",
+  "texto": "",
+  "foco": "-120.0px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-26/2612_fogos.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/2612_fogos.jpg"
- },
- {
-  "id": "2612_volante",
-  "bloco": "rmbh",
-  "portal": "luziense",
-  "ed": "BELO HORIZONTE",
-  "fonte": "O Tempo",
-  "so_site": true,
-  "titulo": "Motorista de 62 anos dorme ao volante e bate na mureta do Move na Cristiano Machado",
-  "titulo_orig": "Idoso dorme ao volante e bate carro na mureta da pista do Move na Cristiano Machado, em BH",
-  "link": "https://www.otempo.com.br/cidades/2026/12/25/idoso-dorme-ao-volante-e-bate-carro-na-mureta-da-pista-do-move-na-cristiano-machado-em-bh",
-  "credito_foto": "Foto: CBMMG/Divulgação"
+  "arte": "artes/2026-12-26/2612_matricula.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/2612_matricula.jpg"
  }
 ]

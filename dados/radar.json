@@ -1,6 +1,19 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "Blog do Levi Dantas",
+  "titulo": "Santa Luzia terá sol e máxima de 36°C neste sábado",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOVFnYmhUMWNDYzZqVmg1WW5oYXpnUHBPWGZOSTdXckg1SmdLTGpUM1RxbGFpYTdfMHh3Rko1WkVwX1N5SENoRzdfcnFEUU5yNjN0N28wMlpEeU11WS1zd2pNdVhFY0Y4XzJ4X0YyMzJiZkp4TEp2ZjF6R0tMQ1A3ZEJZR0NFZw?oc=5",
+  "ts": 1798293717,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "26/12 11:01"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "bhaz.com.br",
   "titulo": "Incêndio em borrachas provoca fumaceira às margens da BR-381, na Grande BH",
   "link": "https://bhaz.com.br/noticias/minas-gerais/incendio-atinge-amontoado-de-borracha-as-margens-da-br-381-em-sabara/",
@@ -9,7 +22,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 0,
+  "n": 1,
   "hora": "26/12 09:42"
  },
  {
@@ -22,7 +35,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 1,
+  "n": 2,
   "hora": "26/12 08:00"
  },
  {
@@ -35,7 +48,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 2,
+  "n": 3,
   "hora": "26/12 06:00"
  },
  {
@@ -48,7 +61,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 4,
   "hora": "26/12 01:50"
  },
  {
@@ -61,8 +74,21 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 5,
   "hora": "26/12 00:12"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "PIRANOT",
+  "titulo": "Como votou a EMEIF. Santa Luzia III, em Acará (PA) – 2º turno 2026 por seção",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jajE3dzFLSlZPcjhSUXc4TVVLd3R2TFRzSkJpS0tGMS1CSHhoUHMtOWxudTVWdWxmS1BFZ1dma19QenVlNENlMERVbzIxc2JfeXNmS0M3eS02Y3ZEVlJnbENWQlUtT0NkbEVoSkdBQnRCSW5tNWZXMFJJUlRKek0?oc=5",
+  "ts": 1798251214,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 6,
+  "hora": "25/12 23:13"
  },
  {
   "bloco": "rmbh",
@@ -74,7 +100,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 7,
   "hora": "25/12 22:54"
  },
  {
@@ -87,7 +113,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 6,
+  "n": 8,
   "hora": "25/12 12:17"
  }
 ]
