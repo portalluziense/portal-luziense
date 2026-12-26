@@ -91,6 +91,19 @@
   "hora": "26/12 00:12"
  },
  {
+  "bloco": "comercio",
+  "fonte": "PIRANOT",
+  "titulo": "Como votou a EMEIF. Santa Luzia III, em Acará (PA) – 2º turno 2026 por seção",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jajE3dzFLSlZPcjhSUXc4TVVLd3R2TFRzSkJpS0tGMS1CSHhoUHMtOWxudTVWdWxmS1BFZ1dma19QenVlNENlMERVbzIxc2JfeXNmS0M3eS02Y3ZEVlJnbENWQlUtT0NkbEVoSkdBQnRCSW5tNWZXMFJJUlRKek0?oc=5",
+  "ts": 1798251214,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 7,
+  "hora": "25/12 23:13"
+ },
+ {
   "bloco": "rmbh",
   "fonte": "Conexão 424",
   "titulo": "Jovem esfaqueia madrasta em Santa Luzia e acredita ir ao paraíso",
@@ -100,7 +113,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 7,
+  "n": 8,
   "hora": "25/12 22:54"
  }
 ]

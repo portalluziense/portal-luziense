@@ -1,54 +1,26 @@
 [
  {
-  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/defesa-civil-aponta-risco-iminente-de-desabamento-apos-incendio-em-loja-de-motos-em-bh/",
-  "titulo": "Galpão de motos queimado em BH pode desabar; 2 imóveis vizinhos têm áreas isoladas",
-  "fonte": "Itatiaia e O Tempo",
-  "bloco": "rmbh",
-  "concorrente": false,
-  "gnews": false,
-  "titulo_orig": "Defesa Civil aponta risco iminente de desabamento após incêndio em loja de motos em BH | Rádio Itatiaia",
-  "img": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/12/IMAGENS-PORTAL-ITATIAIA-15-12.jpg?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
-  "texto": "Defesa Civil aponta risco iminente de desabamento após incêndio em loja de motos em BH\nVistoria na Rua Perdizes, no bairro Padre Eustáquio, constatou colapso total do telhado e risco iminente de queda da fachada; duas casas na Rua Três Pontas tiveram trincas e foram notificadas a isolar áreas comprometidas\nA Defesa Civil de Belo Horizonte apontou risco muito alto de desabamento no imóvel onde funcionava um depósito de motos elétricas atingido por um incêndio neste sábado (26), no bairro Padre Eustáquio, Região Noroeste da capital. Durante a vistoria realizada à tarde no endereço, localizado na Rua Perdizes, nº 316, os técnicos constataram danos estruturais severos no galpão e em duas edificações vizinhas.\nNo imóvel incendiado, houve o colapso total da estrutura do telhado e o desabamento parcial das paredes do mezanino. Segundo o órgão municipal, ainda há risco iminente de queda da fachada frontal, das paredes e da laje do mezanino, além da estrutura do escritório. Em razão do perigo e das condições de insalubridade do local, o responsável foi notificado a providenciar o isolamento total do prédio e a retirar os materiais queimados e inservíveis que ficaram na via pública.\nDanos nos imóveis vizinhos\nO impacto das chamas e do colapso interno também atingiu duas propriedades na Rua Três Pontas, que ficam nos fundos ou nas laterais do depósito. Em ambos os casos, a Defesa Civil determinou o isolamento preventivo das áreas comprometidas:\n- Rua Três Pontas, nº 1994: Foram identificadas trincas, rachaduras, fendas e deslocamentos nas junções das paredes da garagem e do escritório, gerando risco de desabamento.\n- Rua Três Pontas, nº 2010: O muro de divisa sofreu desabamento parcial e apresentou trincas, rachaduras e deslocamentos. Com o risco iminente de queda da parte restante da estrutura, toda a área dos fundos do imóvel deve permanecer isolada.\nFormada em jornalismo pelo Centro Universitário de Belo Horizonte (UniBH), Giullia Gurgel é repórter multimídia da Itatiaia. Atualmente escreve para as editorias de Agro e Brasil.",
-  "credito_foto": "CBMMG/ Divulgação",
-  "id": "2612_vistoria",
-  "foto": "fotos/221407_-bh.jpg",
-  "portal": "luziense",
-  "ed": "BELO HORIZONTE",
-  "assunto": [
-   0.22,
-   0,
-   0.66,
-   0.62
-  ],
-  "legenda": "⚠️ O fogo foi controlado, mas o perigo continua no Padre Eustáquio, em BH.\n\nA Defesa Civil vistoriou na tarde deste sábado (26) o galpão de motos elétricas da rua Perdizes, atingido por um incêndio pela manhã. O risco de desabamento foi classificado como muito alto: o telhado veio abaixo por completo e a fachada, as paredes e a laje do mezanino ainda podem cair.\n\nDois imóveis da rua Três Pontas também foram danificados. Em um deles, surgiram trincas na garagem e no escritório. No outro, parte do muro de divisa caiu. Os responsáveis foram orientados a isolar as áreas afetadas, e o galpão deve ficar totalmente isolado.\n\nCerca de 250 motos elétricas foram atingidas, e não houve registro de feridos. A suspeita inicial dos bombeiros é de que o fogo tenha começado em uma bateria de lítio, o que ainda não está confirmado.\n\nVai passar pela região? Não chegue perto do galpão nem dos muros com rachaduras.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #DefesaCivil\n\nFonte da foto: Corpo de Bombeiros (CBMMG)/Divulgação\nFonte da matéria: Itatiaia, O Tempo e Estado de Minas",
-  "foco": "-516.0px 0.0px",
-  "linhas": 3,
-  "balao_ok": true,
-  "arte": "artes/2026-12-26/2612_vistoria.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/2612_vistoria.jpg"
- },
- {
-  "id": "2612_mei",
+  "id": "2612_tarifa",
   "bloco": "rmbh",
   "portal": "luziense",
   "ed": "SERVIÇO",
-  "fonte": "Agência Brasil",
+  "fonte": "Cemig e g1",
   "concorrente": false,
-  "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
-  "titulo_orig": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
-  "foto": "fotos/2612_mei_crop.jpg",
+  "link": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/26/mais-de-19-mil-familias-podem-perder-tarifa-social-de-energia-no-norte-de-minas-prazo-para-regularizacao-termina-no-dia-31.ghtml",
+  "titulo_orig": "Mais de 19 mil famílias podem perder Tarifa Social de energia no Norte de Minas; prazo para regularização termina no dia 31",
+  "foto": "fotos/2612_tarifa_crop.jpg",
   "assunto": [
-   0.04,
-   0.043,
-   0.455,
-   0.596
+   0.4,
+   0.2502279635258359,
+   0.72,
+   0.6153343465045592
   ],
-  "titulo": "É MEI e deve ao INSS? Dívida será zerada a partir de 1º de janeiro; veja as regras",
-  "legenda": "💼 Tem MEI em Santa Luzia e está devendo o INSS? A dívida pode ser zerada sem você pagar nada.\n\nO perdão começa em 1º de janeiro de 2027, é automático e não precisa de pedido. Vale para a contribuição ao INSS vencida até 13 de outubro de 2026, com juros e multas. Cerca de 4 milhões de MEIs devem ser beneficiados no país, segundo a Procuradoria-Geral da Fazenda Nacional (PGFN).\n\n🔎 Como conferir: entre no portal Regularize, abra o extrato detalhado e procure o código de receita 1573. A recomendação é esperar até 10 de janeiro para ver se o saldo zerou. O que ainda não foi para a dívida ativa aparece no site da Receita Federal.\n\n⚠️ Atenção: quem continuar com o MEI ativo precisa pagar em dia o DAS de janeiro a junho de 2027. Se atrasar, perde o perdão e a cobrança volta. Quem discute a dívida na Justiça tem que desistir da ação.\n\n🚫 Cuidado com golpe: não existe taxa, boleto nem necessidade de contratar alguém para ter o benefício.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #MEI #Empreendedor\n\nFonte da foto: Rafa Neddermeyer/Agência Brasil\nFonte da matéria: Agência Brasil",
-  "foco": "-76.6px 0.0px",
+  "titulo": "Conta de luz: 190 mil famílias de Minas têm até quinta (31) para não perder desconto",
+  "legenda": "💡 Recebe desconto na conta de luz? Confira o seu cadastro: o prazo termina nesta quinta-feira (31).\n\nEm Minas Gerais, 190,7 mil famílias atendidas pela Cemig correm o risco de perder a Tarifa Social de Energia Elétrica por causa de dados errados ou desatualizados. O número é de um levantamento da companhia para todo o estado. A regra vale também para quem mora em Santa Luzia.\n\nO problema mais comum, em cerca de 82% dos casos, é a conta estar no nome de alguém que não faz parte da família beneficiada.\n\n🔎 O que conferir:\n• A conta de luz precisa estar no nome de alguém da família inscrito no CadÚnico ou que recebe o BPC.\n• O CadÚnico precisa ter sido atualizado nos últimos 2 anos.\n• O município do cadastro tem que ser o mesmo do endereço da conta.\n\n📍 Onde resolver: a troca do nome na conta é feita com a Cemig. Já o CadÚnico é atualizado na prefeitura, geralmente no CRAS. Antes de sair de casa, confirme o horário, porque é semana de Ano-Novo.\n\nA Tarifa Social zera a tarifa de energia no consumo de até 80 kWh por mês. Acima disso, a família paga o que passar.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #TarifaSocial #ContaDeLuz\n\nFonte da foto: Cemig/Divulgação\nFonte da matéria: Cemig e g1 Minas",
+  "foco": "-817.3px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-26/2612_mei.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/2612_mei.jpg"
+  "arte": "artes/2026-12-26/2612_tarifa.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/2612_tarifa.jpg"
  }
 ]
