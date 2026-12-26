@@ -2064,5 +2064,33 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "18:18",
+  "id": "2612_ruanossa",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Rua de BH vira área de lazer com infláveis e cama elástica neste domingo (27)",
+  "titulo_orig": "A Rua é Nossa terá edição especial de Natal no Bairro Santa Cruz no último domingo do ano",
+  "link": "https://prefeitura.pbh.gov.br/noticias/rua-e-nossa-tera-edicao-especial-de-natal-no-bairro-santa-cruz-no-ultimo-domingo-do-ano",
+  "fonte": "Prefeitura de Belo Horizonte",
+  "arte": "artes/2026-12-26/2612_ruanossa.jpg",
+  "media_id": "18240472207322201"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "18:19",
+  "id": "2612_seducacao",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "MINAS GERAIS",
+  "titulo": "Secretaria de Educação de Minas terá 2 mulheres no comando a partir de janeiro",
+  "titulo_orig": "Secretaria de Educação de Minas terá duas mulheres no comando no governo Cleitinho",
+  "link": "https://www.otempo.com.br/politica/2026/12/26/secretaria-de-educacao-de-minas-tera-duas-mulheres-no-comando-no-governo-cleitinho",
+  "fonte": "O Tempo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
