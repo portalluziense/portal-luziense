@@ -14,19 +14,6 @@
  },
  {
   "bloco": "rmbh",
-  "fonte": "Vakinha",
-  "titulo": "Ajude o Fábio do Pastel Cabuloso a reconstruir seu trailer após incêndio em Santa Luzia",
-  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRWZ1SU4xYjdEd0drcC1qLUx5MFpBSUFJRGFQa0d4RU00cHVDTk0yd2hieF9vekstVGZyYjMyU1hsNS1kaHJuY3B0dlV6djdWbVVsR3d1X1lHeXNiOVBud2FtMFdrUHJ4c2hYTlAtdi1ETVdiUkM0S0JpTGI1NnF0bTVOVzNzRVJvdS1uU29WTHRWYlBXdU1xSUt3b0dCQjdfcjdBZU9BYUFvTU92NFFQRTdmTWltZkkwOG9QcjkxZ3FYRm8xZWZFRXdRMnlJczByX0VhZ2t6SUdyTVZMT0V5NVVQUWJKdw?oc=5",
-  "ts": 1798291149,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 1,
-  "hora": "26/12 10:19"
- },
- {
-  "bloco": "rmbh",
   "fonte": "bhaz.com.br",
   "titulo": "Incêndio em borrachas provoca fumaceira às margens da BR-381, na Grande BH",
   "link": "https://bhaz.com.br/noticias/minas-gerais/incendio-atinge-amontoado-de-borracha-as-margens-da-br-381-em-sabara/",
@@ -35,7 +22,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 2,
+  "n": 1,
   "hora": "26/12 09:42"
  },
  {
@@ -48,7 +35,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 3,
+  "n": 2,
   "hora": "26/12 08:00"
  },
  {
@@ -61,7 +48,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 3,
   "hora": "26/12 06:00"
  },
  {
@@ -74,7 +61,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 4,
   "hora": "26/12 01:50"
  },
  {
@@ -87,11 +74,11 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 6,
+  "n": 5,
   "hora": "26/12 00:12"
  },
  {
-  "bloco": "comercio",
+  "bloco": "rmbh",
   "fonte": "PIRANOT",
   "titulo": "Como votou a EMEIF. Santa Luzia III, em Acará (PA) – 2º turno 2026 por seção",
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jajE3dzFLSlZPcjhSUXc4TVVLd3R2TFRzSkJpS0tGMS1CSHhoUHMtOWxudTVWdWxmS1BFZ1dma19QenVlNENlMERVbzIxc2JfeXNmS0M3eS02Y3ZEVlJnbENWQlUtT0NkbEVoSkdBQnRCSW5tNWZXMFJJUlRKek0?oc=5",
@@ -100,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 7,
+  "n": 6,
   "hora": "25/12 23:13"
  },
  {
@@ -113,7 +100,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 8,
+  "n": 7,
   "hora": "25/12 22:54"
  }
 ]
