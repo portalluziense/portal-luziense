@@ -1,28 +1,59 @@
 [
  {
-  "id": "2612_reveillonbh",
-  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/17/reveillon-2027-na-grande-bh-veja-programacao-gratuita-e-festas-pagas.ghtml",
-  "titulo": "BH terá 2 festas de rua gratuitas no Réveillon; Exaltasamba canta na Pampulha",
-  "titulo_orig": "Réveillon 2027 na Grande BH: veja programação gratuita e festas pagas",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/26/vinte-e-tres-pessoas-sao-levadas-ao-hospital-joao-xxiii-apos-vazamento-de-produto-em-laboratorio-da-grande-bh.ghtml",
+  "titulo": "Vazamento em laboratório de Vespasiano leva 23 pessoas ao Hospital João XXIII",
   "fonte": "g1",
-  "ed": "BELO HORIZONTE",
-  "foto": "fotos/2612_reveillonbh.jpg",
-  "assunto": [
-   0.42,
-   0.21,
-   0.8,
-   0.62
-  ],
-  "credito_foto": "TV Globo/Arquivo",
-  "legenda": "🎆 Ainda não sabe onde passar a virada? BH terá pelo menos 2 festas de rua com entrada gratuita na quinta-feira, 31 de dezembro. E a Lagoa da Pampulha volta a ter Réveillon público depois de 6 anos.\n\n📍 Pampulha: a festa começa às 18h, na Praça da Pampulha, perto da Igrejinha, com atividades para crianças. Às 19h tem cortejos culturais. Neto Bellotto canta Clube da Esquina às 21h e o Exaltasamba entra às 22h. O espetáculo de águas, luzes e fogos de baixo ruído está marcado para 23h50, em 5 balsas na lagoa. Depois da virada, toca a banda Bat-Caverna. Termina à 1h.\n\n📍 Praça da Liberdade: o Réveillon da Vila começa às 19h, com DJ Marlon, Tio Girafa, o bloco Então, Brilha! e Bauxita. Também estão previstos fogos silenciosos.\n\n🚌 Para quem sai de Santa Luzia: antes de ir, confira o horário do último ônibus de volta, porque a festa termina de madrugada.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Réveillon2027 #Pampulha #BH\n\nFonte da foto: TV Globo/Arquivo\nFonte da matéria: Agência Minas e g1",
   "bloco": "rmbh",
-  "portal": "luziense",
   "concorrente": false,
   "gnews": false,
-  "foco": "-1004.8px 0.0px",
+  "titulo_orig": "Vinte e três pessoas são levadas ao hospital após vazamento em laboratório da Grande BH",
+  "img": "https://s2-g1.glbimg.com/aT7-EOQRh370P4kcBNMAmHQ5z9A=/2000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/W/TTEfHoTvCEjy7QnkEyhQ/colagem-1798309356008.jpg",
+  "texto": "Vazamento de produto em laboratório da Grande BH leva 23 pessoas ao Hospital João XXIII — Foto: Reprodução/Redes sociais\nAdicione o g1 aos Favoritos do Google\nAdicionar\nUm vazamento de produto em um laboratório do Instituto Hermes Pardini, em Vespasiano, na Grande BH, levou 23 pessoas ao Hospital João XXIII entre esta sexta-feira (25) e sábado (26).\nSegundo a Fundação Hospitalar do Estado de Minas Gerais (Fhemig), sete pacientes permaneciam na unidade de saúde até o início da tarde, em estado estável, sem gravidade e aguardando alta.\nEm nota, o Hermes Pardini informou que o incidente ocorreu na noite de sexta-feira e envolveu uma \"substância volátil\" no núcleo técnico operacional da empresa.\nAinda conforme o laboratório, a área foi imediatamente isolada, e os funcionários com suspeita de exposição ao produto foram encaminhados para atendimento médico.\n\"A empresa lamenta o ocorrido, presta assistência aos colaboradores e acompanha a evolução dos casos. As causas do incidente estão sendo apuradas, assim como os protocolos e as medidas de segurança adotados\", afirmou o Hermes Pardini.",
+  "credito_foto": "Reprodução/Redes sociais",
+  "id": "2612_vazamento",
+  "foto": "fotos/2612_vazamento.jpg",
+  "portal": "luziense",
+  "ed": "VESPASIANO",
+  "assunto": [
+   0,
+   0.33,
+   0.43,
+   0.75
+  ],
+  "legenda": "🚨 Um vazamento em um laboratório de Vespasiano, cidade vizinha de Santa Luzia, levou 23 pessoas ao Hospital João XXIII, em Belo Horizonte.\n\nO caso aconteceu na noite de sexta-feira (25), no núcleo técnico operacional do Instituto Hermes Pardini. Os atendimentos no hospital foram registrados entre sexta e este sábado (26).\n\nSegundo a Fhemig, até o início da tarde de hoje 7 pacientes continuavam na unidade. Todos estavam estáveis, sem gravidade e à espera de alta.\n\nEm nota, o laboratório disse que o produto era uma \"substância volátil\", que isolou a área na hora e encaminhou para atendimento os funcionários com suspeita de exposição. A empresa lamentou o ocorrido, afirmou que dá assistência aos colaboradores e que as causas estão sendo apuradas.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Vespasiano #GrandeBH\n\nFonte da foto: Reprodução/Redes sociais\nFonte da matéria: g1",
+  "foco": "0.0px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-26/2612_reveillonbh.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/2612_reveillonbh.jpg"
+  "arte": "artes/2026-12-26/2612_vazamento.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/2612_vazamento.jpg",
+  "assunto_cortado": true
+ },
+ {
+  "link": "https://www.otempo.com.br/cidades/2026/12/26/calor-em-bh-saiba-quando-voltara-a-chover-na-capital-mineira",
+  "titulo": "Chuva só deve voltar a BH em 2 de janeiro; calor forte vai até o dia 5, diz previsão",
+  "fonte": "O Tempo",
+  "bloco": "rmbh",
+  "concorrente": false,
+  "gnews": false,
+  "titulo_orig": "Calor em BH: Saiba quando voltará a chover na capital mineira",
+  "img": "https://www.otempo.com.br/content/dam/otempo/editorias/cidades/2026/4/26/cidades-clima_bh-previsao_do_tempo-1777232161.jpg",
+  "texto": "Os belo-horizontinos que aguardam a chegada da chuva para aliviar o calorão terão de esperar até o próximo ano. Segundo a previsão da Climatempo, as precipitações devem retornar à capital mineira em 2 de janeiro de 2027. A queda mais significativa das temperaturas, porém, só deve ocorrer quatro dias depois.\nSegundo o meteorologista Ruibran dos Reis, apesar das primeiras pancadas, o calor deve persistir na capital mineira. \"Chuvas pra causar queda das temperaturas só no dia 6 de janeiro. Até dia 5 as temperaturas vão permanecer altas\", destaca.\nNeste domingo e na segunda-feira, os termômetros podem chegar a 36°C. O tempo seco é favorecido por uma massa de ar quente e seco que atua sobre Minas e dificulta a formação de nuvens de chuva.\nO tempo seco deve favorecer quem pretende comemorar a chegada do Ano-Novo ao ar livre. Na quinta-feira (31/12), as temperaturas devem variar entre 20°C e 32°C, sem chuva. O primeiro dia de 2027 também deve ser de tempo seco, com máxima de 33°C.\nA mudança nas condições meteorológicas está prevista para sábado (2/1), quando há 40% de probabilidade de pancadas à noite, com volume estimado em 3,3 milímetros. A partir de segunda-feira (4/1), as chuvas devem ganhar intensidade.\nNa quarta-feira (6/1), quando os belo-horizontinos finalmente deverão sentir alívio do calor, a máxima prevista pela Climatempo é de 25°C, 11 graus abaixo da estimada para este domingo.\nComentários\nDenunciar comentário",
+  "credito_foto": "Defesa Civil de Belo Horizonte/Divulgação",
+  "id": "2612_chuva",
+  "foto": "fotos/2612_chuva.jpg",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "assunto": [
+   0.33,
+   0.15,
+   0.7,
+   0.59
+  ],
+  "legenda": "☀️ Quem espera a chuva para aliviar o calorão vai ter que aguardar o ano virar.\n\nA previsão da Climatempo indica que as primeiras pancadas em Belo Horizonte devem voltar no sábado, 2 de janeiro, à noite, com 40% de chance e pouco volume. A chuva deve ganhar força a partir de segunda-feira (4).\n\nO alívio no calor demora um pouco mais. Segundo o meteorologista Ruibran dos Reis, as temperaturas seguem altas até o dia 5 e só caem no dia 6, quando a máxima prevista é de 25°C.\n\nAté lá, neste domingo (27) e na segunda (28), os termômetros podem chegar a 36°C na capital. No Réveillon, a previsão é de tempo seco, entre 20°C e 32°C. Beba água e evite o sol forte. Previsão do tempo pode mudar: vale acompanhar as atualizações.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #PrevisãoDoTempo\n\nFonte da foto: Defesa Civil de Belo Horizonte/Divulgação\nFonte da matéria: O Tempo",
+  "foco": "-696.0px 0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-26/2612_chuva.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/2612_chuva.jpg"
  }
 ]

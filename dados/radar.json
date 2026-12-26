@@ -27,19 +27,6 @@
  },
  {
   "bloco": "rmbh",
-  "fonte": "Instagram",
-  "titulo": "O Corpo de Bombeiros combateu um incêndio em uma área comercial às margens da BR-381, em Sabará, na Região Metropolitana de Belo Horizonte, na noite de sexta-feira (25). A ocorrência foi registrada nas proximidades do posto Ravena, na região do",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxSi1CYldXdjFkS1dlWEI1OFphT25pTE5Od3haRnlDYkV2UkgyYlFtMjBsXzhpVEVqZDFmcEh4ZWtCYzUxTGpzdXZXYVk3R3BEMEp4OUl3?oc=5",
-  "ts": 1798282806,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 2,
-  "hora": "26/12 08:00"
- },
- {
-  "bloco": "rmbh",
   "fonte": "Por Dentro de Tudo",
   "titulo": "Trailer pega fogo na Avenida Brasília e mobiliza bombeiros na noite de Natal em Santa Luzia",
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONi1abnJiVkg1VWZZQkhFRlMtaGEwaFN4bmFBWVhMdm1qbkZoUjJCOHZkcGlaaE9BTTZ3bTNjUHVVLUV6WjZkTUUyaEpRM0ZxdzNGbGpDS1hvNVY2S01JUzBXNmQwbF9CM1NnRWNBT19ySVA2bzBnS2pBZnZIWmVkdmdMdDNFSGg5LUN3TXB6ejlTWWFkNlI3d3QtbGlBWkpjLU80Qnlvcy1vNXpMN2Z1RG9YUFc0N1NrQlFYSGJ1QlY?oc=5",
@@ -48,7 +35,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 2,
   "hora": "26/12 06:00"
  },
  {
@@ -61,7 +48,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 3,
   "hora": "26/12 01:50"
  },
  {
@@ -74,11 +61,11 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 4,
   "hora": "26/12 00:12"
  },
  {
-  "bloco": "rmbh",
+  "bloco": "comercio",
   "fonte": "PIRANOT",
   "titulo": "Como votou a EMEIF. Santa Luzia III, em Acará (PA) – 2º turno 2026 por seção",
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jajE3dzFLSlZPcjhSUXc4TVVLd3R2TFRzSkJpS0tGMS1CSHhoUHMtOWxudTVWdWxmS1BFZ1dma19QenVlNENlMERVbzIxc2JfeXNmS0M3eS02Y3ZEVlJnbENWQlUtT0NkbEVoSkdBQnRCSW5tNWZXMFJJUlRKek0?oc=5",
@@ -87,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 6,
+  "n": 5,
   "hora": "25/12 23:13"
  },
  {
@@ -100,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 7,
+  "n": 6,
   "hora": "25/12 22:54"
  }
 ]
