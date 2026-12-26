@@ -1812,5 +1812,19 @@
   "fonte": "Diário do Transporte",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "07:32",
+  "id": "2612_bueiros",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Bueiro entupido em Santa Luzia? Veja o que fazer e como avisar a Defesa Civil",
+  "titulo_orig": "Santa Luzia reforça orientações para manter bueiros limpos e prevenir alagamentos",
+  "link": "https://jornalpanoramaminas.com.br/santa-luzia-reforca-orientacoes-para-manter-bueiros-limpos-e-prevenir-alagamentos/",
+  "fonte": "Prefeitura de Santa Luzia",
+  "arte": "artes/2026-12-26/2612_bueiros.jpg",
+  "media_id": "18113791033965370"
  }
 ]
