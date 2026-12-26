@@ -1756,5 +1756,33 @@
   "fonte": "Itatiaia e Estado de Minas",
   "arte": "artes/2026-12-25/2512_enteado.jpg",
   "media_id": "17971844127227751"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "06:18",
+  "id": "2612_cachoeiras",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "GRANDE BH",
+  "titulo": "Sem carro? Veja 6 cachoeiras e poços da Grande BH onde dá para chegar de ônibus",
+  "titulo_orig": "Cachoeiras na Grande BH: dicas para explorar a natureza usando transporte público",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/26/cachoeiras-na-grande-bh-dicas-para-explorar-a-natureza-usando-transporte-publico.ghtml",
+  "fonte": "g1 Minas",
+  "arte": "artes/2026-12-26/2612_cachoeiras.jpg",
+  "media_id": "18159094891533386"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "06:18",
+  "id": "2612_contagem",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "CONTAGEM",
+  "titulo": "Contagem tira 100% da multa e dos juros de dívidas de ISS e taxas até quarta (30)",
+  "titulo_orig": "Contribuinte de Contagem tem até 30/12 para zerar multas e juros de dívidas",
+  "link": "https://www.diariodecontagem.com.br/Materia/21256/7/contribuinte-de-contagem-tem-ate-3012-para-zerar-multas-e-juros-de-dividas/",
+  "fonte": "Diário de Contagem",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
