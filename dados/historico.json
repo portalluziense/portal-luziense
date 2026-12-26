@@ -1882,5 +1882,33 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "10:18",
+  "id": "2612_fogos",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "LAGOA SANTA",
+  "titulo": "Lagoa Santa cancela fogos do Réveillon; empresa não assinou contrato, diz Prefeitura",
+  "titulo_orig": "Sem fogos na virada: Lagoa Santa cancela a queima do Réveillon 2027 e frustra moradores",
+  "link": "https://pordentrodetudo.com.br/lagoa-santa-cancela-queima-de-fogos-reveillon-2027/",
+  "fonte": "Prefeitura de Lagoa Santa",
+  "arte": "artes/2026-12-26/2612_fogos.jpg",
+  "media_id": "18153112027575932"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "10:18",
+  "id": "2612_volante",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Motorista de 62 anos dorme ao volante e bate na mureta do Move na Cristiano Machado",
+  "titulo_orig": "Idoso dorme ao volante e bate carro na mureta da pista do Move na Cristiano Machado, em BH",
+  "link": "https://www.otempo.com.br/cidades/2026/12/25/idoso-dorme-ao-volante-e-bate-carro-na-mureta-da-pista-do-move-na-cristiano-machado-em-bh",
+  "fonte": "O Tempo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
