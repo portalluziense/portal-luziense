@@ -1,6 +1,19 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "bhaz.com.br",
+  "titulo": "Incêndio em borrachas provoca fumaceira às margens da BR-381, na Grande BH",
+  "link": "https://bhaz.com.br/noticias/minas-gerais/incendio-atinge-amontoado-de-borracha-as-margens-da-br-381-em-sabara/",
+  "ts": 1798288971,
+  "gnews": false,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "26/12 09:42"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Instagram",
   "titulo": "O Corpo de Bombeiros combateu um incêndio em uma área comercial às margens da BR-381, em Sabará, na Região Metropolitana de Belo Horizonte, na noite de sexta-feira (25). A ocorrência foi registrada nas proximidades do posto Ravena, na região do",
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxSi1CYldXdjFkS1dlWEI1OFphT25pTE5Od3haRnlDYkV2UkgyYlFtMjBsXzhpVEVqZDFmcEh4ZWtCYzUxTGpzdXZXYVk3R3BEMEp4OUl3?oc=5",
@@ -9,7 +22,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 0,
+  "n": 1,
   "hora": "26/12 08:00"
  },
  {
@@ -22,21 +35,8 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 1,
-  "hora": "26/12 06:00"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "G1",
-  "titulo": "Previsão do tempo hoje para Taquaraçu de Minas (MG): Dia de sol com aumento de nuvens a partir da tarde; não chove",
-  "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPN2NzZ2c2TUFYSURPNDZNLUZ2WXFWWXp5X2kzT21FajdoM3JNYk04WU1JSXliMm93c3N1SXYxREdTSDc4ZFNPaVN3S0JkSHVmeC1tTGk2a28wX3Y3cjI5N0RtajFkSklFclNwUWF5eWhXNWNKMHZWdmlRMkI0NjZLZGdXN2hqQ1BlX3p1TWVnU1VFSkZrb1JjVWFINjQ0Q1RabmpKOFBaUW9uUkVvalZUVEFvRWtLTkxDNzZfYzF4d1dFcG0tZ3NyNHZLRExXNXNhdHRUbk5WaEhya0RsY3VDUGI5cXJoZmVXQTM1MlF1cmd3V0JGYTR5UWZFYndVNzFJTDc2dnc2Q1FZdWJOTy1yalBpclJ0a20yYWfSAagCQVVfeXFMTTc4cHlxNVd4Wk8yVTN6NGJTc1BoSEJwSG5QZWtuUmd0OHBHem54azVNTGpYb1h2MU44cVpZYS14di1kU00wRHZPQWFqVlNGSDN5WW1RZzNFNWsyQ0t3cWZqdGsyaFpsdklzdTBYMUpNcUV6THdEUVNyc1RxMkJYREpTRWZkZm9rTGI2NzJYeEFoSkpGR013eFpjVVVSNEtWNEE1amgzck00U0UxcmM0LTl0d0otWlRIam14UldrYmtWLUh5ZFRfaVkzd0tsY213WFotWTgyUk9sZ1I4SHJMY1B0U2RmVjZ3ZjBzYmI3RGtKbVZ1RWY2NXMzMEFJYi1kVUNncjlvenJURVVCMFg0V1ZXRDNKUTNaODFpMkh5R2lhQVNtRjJ3ODE?oc=5",
-  "ts": 1798260731,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
   "n": 2,
-  "hora": "26/12 01:52"
+  "hora": "26/12 06:00"
  },
  {
   "bloco": "rmbh",
