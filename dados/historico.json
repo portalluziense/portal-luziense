@@ -1980,5 +1980,19 @@
   "fonte": "Vakinha",
   "arte": "artes/2026-12-26/2612_vaquinha.jpg",
   "media_id": "18105157883386280"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "14:35",
+  "id": "2612_copa",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Santa Luzia recebe semifinal da Copa Itatiaia neste domingo (27), na Arena Frimisa",
+  "titulo_orig": "Copa Itatiaia Gerdau: veja os confrontos das semifinais da Chave Minas",
+  "link": "https://www.itatiaia.com.br/esportes/copaitatiaia/copa-itatiaia-gerdau-veja-os-confrontos-das-semifinais-da-chave-minas/",
+  "fonte": "Itatiaia",
+  "arte": "artes/2026-12-26/2612_copa.jpg",
+  "media_id": "18086463347454471"
  }
 ]
