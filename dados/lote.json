@@ -1,41 +1,28 @@
 [
  {
-  "link": "https://www.em.com.br/gerais/2026/12/7559775-incendio-atinge-loja-de-motos-eletricas-no-padre-eustaquio-em-bh.html",
-  "titulo": "Loja de motos elétricas pega fogo em BH; parte de cima do prédio desabou no combate",
-  "fonte": "www.em.com.br",
+  "id": "2612_calorterca",
+  "link": "https://www.otempo.com.br/cidades/2026/12/26/alerta-de-onda-de-calor-e-prorrogado-em-bh-temperaturas-podem-superar-35-c",
+  "titulo": "Alerta de calor em BH sobe para \"risco muito alto\" e é prorrogado até terça (29)",
+  "titulo_orig": "Alerta de onda de calor é prorrogado em BH; temperaturas podem superar 35°C",
+  "fonte": "O Tempo",
   "bloco": "rmbh",
-  "concorrente": false,
-  "gnews": false,
-  "titulo_orig": "Incêndio atinge loja de motos elétricas no Padre Eustáquio, em BH",
-  "img": "https://midias.em.com.br/_midias/jpg/2026/12/26/1000x1000/1_incendio-em-loja-de-motos-eletricas-em-bh-68503299.jpeg",
-  "texto": "Incêndio atinge loja de motos elétricas no Padre Eustáquio, em BH\nBateria de lÃtio pode ter causado o fogo no comércio localizado na Avenida Dom Pedro II. Bombeiros tentam combater o incêndio de grandes proporções\ncompartilhe\nUma loja de motos elétricas localizada na esquina da Avenida Pedro II com a Rua Perdizes, no Bairro Padre Eustáquio, na Região Noroeste de Belo Horizonte, foi atingida por um incêndio na manhã deste sábado (26/12).\nFique por dentro das notÃcias que importam para você!\nLeia Mais\nO Corpo de Bombeiros Militar (CBMMG) deslocou algumas equipes para combater o fogo. Segundo informações preliminares, o incêndio causou rachaduras na estrutura da edificação.\nDurante a atuação dos militares no combate ao fogo, a parte superior do imóvel desabou. De acordo com o Corpo de Bombeiros, o fogo pode ter começado em uma bateria de lítio.\nRelatos compartilhados nas redes sociais falam sobre a fumaça escura que podia ser observada em áreas próximas, como nos bairros Prado, Carlos Prates e Calafate.\nSiga nosso canal no WhatsApp e receba notÃcias relevantes para o seu dia\nAo todo, seis guarnições do Corpo de Bombeiros atuam no combate das chamas.",
-  "credito_foto": "Fumaça causada pelo incêndio é vista à distância em diferentes bairros da Região Noroeste de BH crédito: Redes sociais/Reprodução",
-  "id": "2612_motos",
-  "foto": "fotos/2612_motos_crop.jpg",
   "portal": "luziense",
   "ed": "BELO HORIZONTE",
+  "concorrente": false,
+  "gnews": false,
+  "credito_foto": "Reprodução/O Tempo",
+  "foto": "fotos/2612_calorterca.jpg",
   "assunto": [
-   0.13,
-   0.2,
-   0.93,
-   0.45
+   0.43,
+   0.33,
+   0.65,
+   0.58
   ],
-  "foco": "0.0px -102.6px",
+  "legenda": "🚨 O calorão vai durar mais. A Defesa Civil de Belo Horizonte prorrogou o alerta de onda de calor até terça-feira (29), agora com aviso de \"risco muito alto\". Antes, o prazo terminava neste sábado (26).\n\nUma massa de ar quente continua parada sobre a região. A previsão é de tardes com 35°C ou mais, e a umidade do ar pode ficar perto de 20% neste sábado.\n\nO aviso da Defesa Civil vale para a capital, mas serve de atenção para quem mora em Santa Luzia e trabalha ou passa o dia em BH. Santa Luzia está no alerta de onda de calor do Inmet até segunda (28).\n\nO que fazer: beba água mesmo sem sede, evite sol e exercício entre 10h e 16h, prefira comida leve e cuide de crianças, idosos e animais. Nunca deixe ninguém dentro de carro estacionado. Tontura, fraqueza ou falta de ar: procure atendimento médico.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #OndaDeCalor\n\nFonte da foto: Reprodução/O Tempo\nFonte da matéria: Defesa Civil de BH, O Tempo, Estado de Minas e Itatiaia",
+  "foco": "-552.7px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-26/2612_motos.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/2612_motos.jpg",
-  "legenda": "🚨 Uma loja de motos elétricas pegou fogo na manhã deste sábado (26) no bairro Padre Eustáquio, na região Noroeste de BH. A parte de cima do imóvel desabou durante o combate às chamas, segundo o Corpo de Bombeiros.\n\nO comércio fica na Rua Perdizes, esquina com a Avenida Pedro II. A rua foi interditada e, por volta do meio-dia, seis guarnições trabalhavam no local. Quem passa pela região deve buscar outro caminho.\n\nA informação inicial, passada aos militares por quem pediu socorro, é de que o fogo começou em uma bateria de lítio. A causa ainda não foi confirmada.\n\nDuas casas vizinhas foram evacuadas, segundo a Itatiaia. Não havia registro de feridos até a última atualização. A fumaça escura foi vista de vários bairros.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #Bombeiros\n\nFonte da foto: Imagens cedidas a O Tempo\nFonte da matéria: Estado de Minas, Itatiaia, O Tempo e Metrópoles"
- },
- {
-  "id": "2612_vanescolar",
-  "so_site": true,
-  "bloco": "rmbh",
-  "portal": "luziense",
-  "ed": "SANTA LUZIA",
-  "titulo": "Van escolar para 2027: veja o que conferir no motorista e no veículo antes de assinar",
-  "titulo_orig": "Van escolar com faixa amarela pode estar irregular, e o que os pais precisam conferir antes de 2027 não está na lataria",
-  "link": "https://www.otempo.com.br/cidades/2026/12/26/van-escolar-com-faixa-amarela-pode-estar-irregular-e-o-que-os-pais-precisam-conferir",
-  "fonte": "O Tempo"
+  "arte": "artes/2026-12-26/2612_calorterca.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/2612_calorterca.jpg"
  }
 ]
