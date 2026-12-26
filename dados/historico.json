@@ -1784,5 +1784,19 @@
   "fonte": "Diário de Contagem",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "07:17",
+  "id": "2612_feriados",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "BH terá 13 feriados em 2027 e 3 deles esticam o fim de semana; veja as datas",
+  "titulo_orig": "BH terá 13 feriados em 2027; veja os que emendam com o fim de semana",
+  "link": "https://www.metropoles.com/minas-gerais/bh-tera-13-feriados-em-2027-veja-os-que-emendam-com-o-fim-de-semana",
+  "fonte": "Metrópoles",
+  "arte": "artes/2026-12-26/2612_feriados.jpg",
+  "media_id": "18109082258030422"
  }
 ]
