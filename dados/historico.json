@@ -1966,5 +1966,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-26/2612_calorterca.jpg",
   "media_id": "18262390507308946"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "14:19",
+  "id": "2612_vaquinha",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "DUQUESA",
+  "titulo": "Vaquinha tenta reerguer trailer de pastel que pegou fogo no Natal, no Duquesa",
+  "titulo_orig": "Ajude o Fábio do Pastel Cabuloso a reconstruir seu trailer após incêndio em Santa Luzia",
+  "link": "https://www.vakinha.com.br/vaquinha/ajude-o-fabio-do-pastel-cabuloso-a-reconstruir-seu-trailer-apos-incendio-em-santa-luzia",
+  "fonte": "Vakinha",
+  "arte": "artes/2026-12-26/2612_vaquinha.jpg",
+  "media_id": "18105157883386280"
  }
 ]
