@@ -26,5 +26,18 @@
   "balao_ok": true,
   "arte": "artes/2026-12-26/2612_pneus.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/2612_pneus.jpg"
+ },
+ {
+  "id": "2612_vitoria",
+  "titulo": "Briga entre vizinhos em festa de Natal deixa 3 feridos no Jardim Vitória, em BH",
+  "titulo_orig": "Briga entre vizinhos termina com três feridos durante confraternização de Natal",
+  "link": "https://www.otempo.com.br/cidades/2026/12/26/briga-entre-vizinhos-termina-com-tres-feridos-durante-confraternizacao-de-natal",
+  "fonte": "O Tempo",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "foto": "fotos/2612_vitoria.jpg",
+  "credito_foto": "Foto: HVL/Wikimedia Commons (CC BY 4.0), arquivo",
+  "so_site": true
  }
 ]
