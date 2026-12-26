@@ -26,5 +26,29 @@
   "balao_ok": true,
   "arte": "artes/2026-12-26/2612_vistoria.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/2612_vistoria.jpg"
+ },
+ {
+  "id": "2612_mei",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SERVIÇO",
+  "fonte": "Agência Brasil",
+  "concorrente": false,
+  "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
+  "titulo_orig": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+  "foto": "fotos/2612_mei.jpg",
+  "assunto": [
+   0.04,
+   0.12,
+   0.455,
+   0.62
+  ],
+  "titulo": "É MEI e deve ao INSS? Dívida será zerada a partir de 1º de janeiro; veja as regras",
+  "legenda": "💼 Tem MEI em Santa Luzia e está devendo o INSS? A dívida pode ser zerada sem você pagar nada.\n\nO perdão começa em 1º de janeiro de 2027, é automático e não precisa de pedido. Vale para a contribuição ao INSS vencida até 13 de outubro de 2026, com juros e multas. Cerca de 4 milhões de MEIs devem ser beneficiados no país, segundo a Procuradoria-Geral da Fazenda Nacional (PGFN).\n\n🔎 Como conferir: entre no portal Regularize, abra o extrato detalhado e procure o código de receita 1573. A recomendação é esperar até 10 de janeiro para ver se o saldo zerou. O que ainda não foi para a dívida ativa aparece no site da Receita Federal.\n\n⚠️ Atenção: quem continuar com o MEI ativo precisa pagar em dia o DAS de janeiro a junho de 2027. Se atrasar, perde o perdão e a cobrança volta. Quem discute a dívida na Justiça tem que desistir da ação.\n\n🚫 Cuidado com golpe: não existe taxa, boleto nem necessidade de contratar alguém para ter o benefício.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #MEI #Empreendedor\n\nFonte da foto: Rafa Neddermeyer/Agência Brasil\nFonte da matéria: Agência Brasil",
+  "foco": "-18.5px 0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-26/2612_mei.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/2612_mei.jpg"
  }
 ]

@@ -2092,5 +2092,19 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "19:16",
+  "id": "2612_vistoria",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Galpão de motos queimado em BH pode desabar; 2 imóveis vizinhos têm áreas isoladas",
+  "titulo_orig": "Defesa Civil aponta risco iminente de desabamento após incêndio em loja de motos em BH | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/defesa-civil-aponta-risco-iminente-de-desabamento-apos-incendio-em-loja-de-motos-em-bh/",
+  "fonte": "Itatiaia e O Tempo",
+  "arte": "artes/2026-12-26/2612_vistoria.jpg",
+  "media_id": "18014535356780618"
  }
 ]
