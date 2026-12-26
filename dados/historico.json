@@ -2120,5 +2120,19 @@
   "fonte": "Agência Brasil",
   "arte": "artes/2026-12-26/2612_mei.jpg",
   "media_id": "18109922270377440"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "20:17",
+  "id": "2612_tarifa",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SERVIÇO",
+  "titulo": "Conta de luz: 190 mil famílias de Minas têm até quinta (31) para não perder desconto",
+  "titulo_orig": "Mais de 19 mil famílias podem perder Tarifa Social de energia no Norte de Minas; prazo para regularização termina no dia 31",
+  "link": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/26/mais-de-19-mil-familias-podem-perder-tarifa-social-de-energia-no-norte-de-minas-prazo-para-regularizacao-termina-no-dia-31.ghtml",
+  "fonte": "Cemig e g1",
+  "arte": "artes/2026-12-26/2612_tarifa.jpg",
+  "media_id": "17917445550417447"
  }
 ]
