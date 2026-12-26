@@ -18,5 +18,10 @@
   "quem": "rodada-2612-08h",
   "desde": 1798283735.553307,
   "min": 180
+ },
+ "rodada-noticias": {
+  "quem": "rodada-2612-09h",
+  "desde": 1798287192.8043313,
+  "min": 55
  }
 }
