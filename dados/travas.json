@@ -1,14 +1,4 @@
 {
- "noticia-2612_chuva": {
-  "quem": "robo-23947-5860",
-  "desde": 1798312582.4036086,
-  "min": 180
- },
- "noticia-2612_vazamento": {
-  "quem": "robo-24669-2454",
-  "desde": 1798313524.4943166,
-  "min": 180
- },
  "noticia-2612_vendavent": {
   "quem": "robo-22438-2563",
   "desde": 1798316876.5952437,
@@ -27,6 +17,11 @@
  "noticia-2612_vistoria": {
   "quem": "robo-22272-6909",
   "desde": 1798323355.2628834,
+  "min": 180
+ },
+ "noticia-2612_mei": {
+  "quem": "robo-23460-5985",
+  "desde": 1798324327.7466528,
   "min": 180
  }
 }
