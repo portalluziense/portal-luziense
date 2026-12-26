@@ -1,9 +1,4 @@
 {
- "noticia-111421_eco": {
-  "quem": "rodada-2612-08h",
-  "desde": 1798283735.553307,
-  "min": 180
- },
  "noticia-2612_pneus": {
   "quem": "rodada-2612-09h",
   "desde": 1798287393.3956342,
@@ -18,5 +13,10 @@
   "quem": "robo-28252-6916",
   "desde": 1798294404.4955816,
   "min": 55
+ },
+ "noticia-2612_matricula": {
+  "quem": "robo-28691-5398",
+  "desde": 1798294708.2070365,
+  "min": 180
  }
 }
