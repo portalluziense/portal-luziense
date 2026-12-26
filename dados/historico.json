@@ -1924,5 +1924,19 @@
   "fonte": "Agência Minas",
   "arte": "artes/2026-12-26/2612_matricula.jpg",
   "media_id": "18122325812011052"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "12:17",
+  "id": "2612_motos",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Loja de motos elétricas pega fogo em BH; parte de cima do prédio desabou no combate",
+  "titulo_orig": "Incêndio atinge loja de motos elétricas no Padre Eustáquio, em BH",
+  "link": "https://www.em.com.br/gerais/2026/12/7559775-incendio-atinge-loja-de-motos-eletricas-no-padre-eustaquio-em-bh.html",
+  "fonte": "www.em.com.br",
+  "arte": "artes/2026-12-26/2612_motos.jpg",
+  "media_id": "17955964533057179"
  }
 ]
