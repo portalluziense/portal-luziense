@@ -1854,5 +1854,19 @@
   "fonte": "Itatiaia",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "09:16",
+  "id": "2612_pneus",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BETIM",
+  "titulo": "Incêndio atinge galpão de pneus em Betim na madrugada e mobiliza 20 bombeiros",
+  "titulo_orig": "VÍDEO: incêndio de grandes proporções atinge galpão de depósito de pneus na Grande BH",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/26/video-incendio-de-grandes-proporcoes-atinge-galpao-de-deposito-de-pneus-na-grande-bh.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-26/2612_pneus.jpg",
+  "media_id": "18092101289542585"
  }
 ]
