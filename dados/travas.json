@@ -1,9 +1,4 @@
 {
- "noticia-2612_calorterca": {
-  "quem": "r2612-13",
-  "desde": 1798301853.5101702,
-  "min": 180
- },
  "noticia-2612_vaquinha": {
   "quem": "robo-25284-2703",
   "desde": 1798305559.4393883,
@@ -27,6 +22,11 @@
  "noticia-2612_chuva": {
   "quem": "robo-23947-5860",
   "desde": 1798312582.4036086,
+  "min": 180
+ },
+ "noticia-2612_vazamento": {
+  "quem": "robo-24669-2454",
+  "desde": 1798313524.4943166,
   "min": 180
  }
 }
