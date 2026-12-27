@@ -1,28 +1,42 @@
 [
  {
-  "id": "2712_pipa",
+  "id": "2712_final",
   "bloco": "rmbh",
   "portal": "luziense",
   "ed": "SANTA LUZIA",
   "prio": 1,
-  "fonte": "Copasa",
+  "fonte": "Itatiaia",
   "concorrente": false,
-  "titulo": "Copasa monitora falta de água em Santa Luzia; Grande BH tem 57 caminhões-pipa",
-  "titulo_orig": "Copasa opera com oferta quase 5% maior de água tratada na RMBH e intensifica ações de abastecimento",
-  "link": "https://news.copasa.com.br/copasa-opera-com-oferta-quase-5-maior-de-agua-tratada-na-rmbh-e-intensifica-acoes-de-abastecimento/",
-  "credito_foto": "Copasa/Divulgação (arquivo)",
-  "foto": "fotos/2712_pipa.jpg",
+  "titulo": "Copa Itatiaia: Cruzeirinho vence nos pênaltis na Frimisa e vai à final da chave",
+  "titulo_orig": "Nos pênaltis, Cruzeirinho bate Novo Cristina e é finalista da Chave Minas da Copa Itatiaia Gerdau",
+  "link": "https://www.itatiaia.com.br/esportes/copaitatiaia/nos-penaltis-cruzeirinho-bate-novo-cristina-e-e-finalista-da-chave-minas-da-copa-itatiaia-gerdau/",
+  "credito_foto": "Reprodução/Itatiaia (arquivo)",
+  "foto": "fotos/2712_final_feed.jpg",
   "assunto": [
-   0.27,
-   0.33,
-   0.73,
-   0.6
+   0.205,
+   0.17,
+   0.71,
+   0.61
   ],
-  "legenda": "🚰 Santa Luzia está entre as cidades com registros de falta de água acompanhados pela Copasa nesta onda de calor. A companhia divulgou neste domingo (27) um balanço do abastecimento na Grande BH.\n\nSão 57 caminhões-pipa em operação na região, 9 deles em Ribeirão das Neves, e equipes na rua 24 horas por dia. A nota não diz quantos caminhões atendem Santa Luzia nem quais bairros estão com problema.\n\nA Copasa afirma que os reservatórios de água bruta estão em nível confortável e que oferece quase 5% mais água tratada do que no mesmo período do ano passado. A dificuldade, segundo ela, está na distribuição: com o consumo alto, a água demora mais a chegar aos bairros altos e às pontas da rede.\n\n📌 Está sem água? Registre o protocolo: 0800 0300 115, site ou aplicativo da Copasa. Os registros ajudam a definir para onde vão os caminhões-pipa.\n\n💬 Como está a água no seu bairro? Conte nos comentários.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Copasa #FaltaDeÁgua #GrandeBH\n\nFonte da foto: Copasa/Divulgação (arquivo; estação de tratamento do Rio das Velhas, em Nova Lima)\nFonte da matéria: Copasa",
-  "foco": "-472.3px 0.0px",
+  "legenda": "⚽ Decisão nos pênaltis em Santa Luzia! O Cruzeirinho venceu o Novo Cristina neste domingo (27), na Arena Frimisa, e garantiu vaga na final da Chave Minas da 65ª Copa Itatiaia.\n\nO jogo terminou 1 a 1 no tempo normal, com os 2 gols logo no começo: Balotelli abriu o placar aos 3 minutos e Isaac empatou aos 7. O Cruzeirinho ainda ficou com um jogador a menos no segundo tempo, depois da expulsão de Vinícius, mas segurou o empate.\n\nNos pênaltis, vitória do Cruzeirinho por 5 a 3. O time é o atual campeão do torneio e segue na briga pelo bicampeonato.\n\n📌 O adversário sai hoje, às 17h30, em Pedro Leopoldo, no jogo entre Fluminense, de Lagoa Santa, e Estrela Mirim, de Mateus Leme. A final da Chave Minas é no próximo domingo (3).\n\n💬 Você foi à Arena Frimisa? Conte como foi o jogo.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #CopaItatiaia #ArenaFrimisa #FutebolAmador\n\nFonte da foto: Reprodução/Itatiaia (arquivo; comemoração do Cruzeirinho nas quartas de final, em 23/12)\nFonte da matéria: Itatiaia",
+  "foco": "-386.4px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-27/2712_pipa.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-27/2712_pipa.jpg"
+  "arte": "artes/2026-12-27/2712_final.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-27/2712_final.jpg"
+ },
+ {
+  "id": "2712_fire",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "fonte": "Rede 98",
+  "concorrente": false,
+  "so_site": true,
+  "titulo": "Evento cristão gratuito reúne mais de 6,5 mil na Praça da Liberdade, em BH",
+  "titulo_orig": "Evento cristão reúne mais de 6,5 mil pessoas na Praça da Liberdade, em BH",
+  "link": "https://rede98.com.br/noticias/bh-regiao/evento-cristao-reune-mais-de-65-mil-pessoas-na-praca-da-liberdade-em-bh/",
+  "credito_foto": "Divulgação",
+  "foto": "fotos/2712_fire.jpg"
  }
 ]
