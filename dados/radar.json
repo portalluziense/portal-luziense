@@ -1,19 +1,6 @@
 [
  {
   "bloco": "rmbh",
-  "fonte": "Por Dentro de Minas",
-  "titulo": "Jovem é morto a tiros na orla da Lagoa do Morro Alto, em Vespasiano",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcGk2OWRfRWZYQm5iRWxyVWN5QTFHOHp0ZDJjVnVibm5YTXhpdHlsSXpBMGpwaExhOWIzMWwwRDJXM19xckdlUE4yRnRxQ3Q2MzE2bmFUeS1BTjJhd2VuLUxJcDlUdXc4SUl4TDhyTVYzZjB4ZUg5dmhlbFNIZDNMYW5jUzB4U3VmNkFYa1dxMUc2dnNZQ194dDFMRFpvellrWDVIa3A4VlVveHh2bExoVFo5MVVEcUF3dGc5dUhKV20?oc=5",
-  "ts": 1798376495,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 0,
-  "hora": "27/12 10:01"
- },
- {
-  "bloco": "rmbh",
   "fonte": "Linha Verdade",
   "titulo": "Homem esconde contrafilé de R$ 130 na roupa e acaba preso na Santa Luzia, em Criciúma",
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMU85MWtiQTA1ZlpwV0JLX3J2QzkwdzlyZTVHQlRDdURuUzdKdC15VDFsVFZuRHRjU2hzX2Mtb1dNckEyZE9LcGtZWGVsWFBYcHJOelJ3YTQzV21Zb0Q3VzBCanVjcG55VFZvZ1haRlo2Q09fQ0xVMm13SzM0RkVjWjBwRERyUlJPNW03MFFOOWlDeDZZdTg0ZkhfVFFoT0plVmR1QldOTWVMby1nZzNWUnFn?oc=5",
@@ -22,21 +9,8 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 1,
+  "n": 0,
   "hora": "27/12 08:10"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "PIRANOT",
-  "titulo": "Como votou a EM de Santa Luzia, em Trairão (PA) – 2º turno 2026 por seção",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qdnVub04zOGYzVTlSQ0U2VW00Zzlzbl85OTJRNlRBTFB1bjhBVVJ0T3Mycmx1V0hWSWhUd2xsMmlaejh3Sm9HcnBXQUYyTGV2MUxRNG5VcERyRmo5VTZxQktoZEhCN2YwWUtKWXlUejFCaFppQ19CeURaNGs?oc=5",
-  "ts": 1798356351,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 2,
-  "hora": "27/12 04:25"
  },
  {
   "bloco": "rmbh",
@@ -48,7 +22,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 1,
   "hora": "27/12 01:49"
  },
  {
@@ -61,7 +35,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 2,
   "hora": "26/12 17:44"
  },
  {
@@ -74,20 +48,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 3,
   "hora": "26/12 16:17"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Blog do Levi Dantas",
-  "titulo": "Santa Luzia terá sol e máxima de 36°C neste sábado",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOVFnYmhUMWNDYzZqVmg1WW5oYXpnUHBPWGZOSTdXckg1SmdLTGpUM1RxbGFpYTdfMHh3Rko1WkVwX1N5SENoRzdfcnFEUU5yNjN0N28wMlpEeU11WS1zd2pNdVhFY0Y4XzJ4X0YyMzJiZkp4TEp2ZjF6R0tMQ1A3ZEJZR0NFZw?oc=5",
-  "ts": 1798293717,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 6,
-  "hora": "26/12 11:01"
  }
 ]

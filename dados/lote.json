@@ -1,31 +1,27 @@
 [
  {
-  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/jovem-de-22-anos-e-morto-a-tiros-no-morro-alto-em-vespasiano/",
-  "titulo": "Rapaz de 22 anos é morto a tiros em frente à quadra da Lagoa do Morro Alto",
-  "fonte": "Corpo de Bombeiros e Rádio Itatiaia",
+  "id": "2712_mpox",
   "bloco": "rmbh",
-  "concorrente": false,
-  "gnews": false,
-  "titulo_orig": "Jovem é morto a tiros na orla da Lagoa do Morro Alto, em Vespasiano",
-  "img": "https://pordentrodeminas.com.br/wp-content/uploads/2026/12/Orla-da-Lagoa-do-Morro-Alto.jpg",
-  "texto": "Seu navegador não oferece leitura em voz alta.\nUm jovem de 22 anos foi assassinado a tiros na madrugada deste domingo (27), na orla da Lagoa do Morro Alto, em Vespasiano, na Região Metropolitana de Belo Horizonte.\nAcompanhe as principais notícias de Belo Horizonte e Minas Gerais.\nSegundo o Corpo de Bombeiros, os militares foram acionados por volta das 4h55 para prestar apoio à Polícia Militar (PMMG) na ocorrência, registrada na Avenida Existente. O crime aconteceu em frente a uma quadra de esportes.\nUma Unidade de Suporte Avançado (USA) do Serviço de Atendimento Móvel de Urgência (Samu) também compareceu ao local e constatou a morte do jovem.\nA perícia técnica da Polícia Civil de Minas Gerais (PCMG) realizou os trabalhos de praxe, concluídos por volta das 6h40. Em seguida, o corpo foi removido e encaminhado ao Instituto Médico Legal (IML) de Belo Horizonte.\nGRUPO COM NOTÍCIAS DO POR DENTRO DE MINAS NO WHATSAPP\nGostaria de receber notícias como essa e o melhor do Por Dentro de Minas no conforto por WhatsApp. Entre em grupos de últimas notícias, informações do trânsito da BR-381, BR-040, BR-262, Anel Rodoviário e esportes.\n\t\nAo entrar você está ciente e de acordo com os termos de uso e privacidade do WhatsApp.\n\t\nAcompanhe o Por Dentro de Minas no YouTube\nAssista aos melhores vídeos com as últimas notícias de Belo Horizonte e Minas Gerais. Informações em tempo real.",
-  "credito_foto": "Reprodução/Google Street View",
-  "id": "2712_morroalto",
-  "foto": "fotos/2712_morroalto.jpg",
   "portal": "luziense",
-  "ed": "VESPASIANO",
-  "prio": 2,
+  "ed": "BELO HORIZONTE",
+  "prio": 3,
+  "fonte": "Prefeitura de Belo Horizonte",
+  "titulo": "BH retoma vacinação contra a mpox nesta segunda (28); veja quem pode tomar a dose",
+  "titulo_orig": "PBH recebe doses da vacina contra mpox e inicia imunização para grupos prioritários na próxima segunda-feira (28)",
+  "link": "https://prefeitura.pbh.gov.br/noticias/pbh-recebe-doses-da-vacina-contra-mpox-e-inicia-imunizacao-para-grupos-prioritarios-na",
+  "credito_foto": "Mario Sousa/SES/Divulgação",
+  "foto": "fotos/2712_mpox.jpg",
   "assunto": [
    0.2,
-   0.229,
-   0.5,
-   0.626
+   0.17,
+   0.71,
+   0.62
   ],
-  "legenda": "🚨 A madrugada deste domingo (27) terminou em morte na orla da Lagoa do Morro Alto, em Vespasiano, cidade vizinha de Santa Luzia.\n\nUm rapaz de 22 anos foi atingido por tiros em frente à quadra de esportes da lagoa. O Corpo de Bombeiros foi chamado por volta das 4h55 para dar apoio à Polícia Militar.\n\nUma equipe avançada do Samu também foi ao local, mas o jovem já estava sem vida. A perícia da Polícia Civil terminou por volta das 6h40, e o corpo foi levado para o IML de Belo Horizonte.\n\nAté a última atualização das fontes, não havia informação sobre quem atirou nem sobre o motivo do crime. Quem souber de algo pode ligar para o Disque Denúncia, no 181. A ligação é gratuita e o sigilo é garantido.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Vespasiano #MorroAlto\n\nFonte da foto: Reprodução/Google Street View\nFonte da matéria: Corpo de Bombeiros e Rádio Itatiaia",
-  "foco": "-589.0px 0.0px",
+  "legenda": "💉 A vacina contra a mpox volta a ser aplicada em BH nesta segunda-feira (28), mas ainda não é para todo mundo. A Prefeitura de Belo Horizonte recebeu 83 frascos do Ministério da Saúde.\n\nNesta primeira etapa, a dose é só para pessoas com HIV/Aids e CD4 abaixo de 200. A partir de 4 de janeiro, começa a repescagem da segunda dose para quem está com o esquema incompleto.\n\nA partir de 7 de janeiro, entram todas as pessoas com HIV/Aids, quem usa PrEP e técnicos de laboratório que lidam com amostras de mpox.\n\n📍 As doses são só para quem mora em BH ou faz tratamento de saúde na capital. Quem é de Santa Luzia e se trata em BH, portanto, pode ser atendido, se estiver em um dos grupos. A aplicação é em 5 unidades e vai até acabar o estoque.\n\nTeve contato com alguém com suspeita de mpox? A orientação é procurar um centro de saúde.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #Vacina #Saúde\n\nFonte da foto: Mario Sousa/SES/Divulgação\nFonte da matéria: Prefeitura de Belo Horizonte\n",
+  "foco": "-382.0px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-27/2712_morroalto.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-27/2712_morroalto.jpg"
+  "arte": "artes/2026-12-27/2712_mpox.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-27/2712_mpox.jpg"
  }
 ]
