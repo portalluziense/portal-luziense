@@ -2456,5 +2456,33 @@
   "fonte": "Por Dentro de Tudo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "17:16",
+  "id": "201438_bara",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SABARÁ",
+  "titulo": "Volta do Natal tem longas filas na BR-381, em Sabará; carretas têm restrição até 22h",
+  "titulo_orig": "BR-381: motoristas que vão para BH enfrentam filas na região de Sabará\n",
+  "link": "https://www.otempo.com.br/cidades/2026/12/27/br-381-motoristas-que-vao-para-bh-enfrentam-filas-na-regiao-de-sabara",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-27/201438_bara.jpg",
+  "media_id": "18094646891282651"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "17:16",
+  "id": "201456_html",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "ITABIRITO",
+  "titulo": "Homem cai de 18 metros em cachoeira de Itabirito e é levado de helicóptero para BH",
+  "titulo_orig": "Homem fica ferido após queda de 18 metros em cachoeira de Itabirito; vídeo mostra resgate",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/27/homem-fica-ferido-apos-queda-de-18-metros-em-cachoeira-de-itabirito-video-mostra-resgate.ghtml",
+  "fonte": "g1 / O Tempo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
