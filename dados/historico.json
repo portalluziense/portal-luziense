@@ -2302,5 +2302,33 @@
   "fonte": "Corpo de Bombeiros e Rádio Itatiaia",
   "arte": "artes/2026-12-27/2712_morroalto.jpg",
   "media_id": "18156695656546352"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "11:19",
+  "id": "2712_mpox",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "BH retoma vacinação contra a mpox nesta segunda (28); veja quem pode tomar a dose",
+  "titulo_orig": "PBH recebe doses da vacina contra mpox e inicia imunização para grupos prioritários na próxima segunda-feira (28)",
+  "link": "https://prefeitura.pbh.gov.br/noticias/pbh-recebe-doses-da-vacina-contra-mpox-e-inicia-imunizacao-para-grupos-prioritarios-na",
+  "fonte": "Prefeitura de Belo Horizonte",
+  "arte": "artes/2026-12-27/2712_mpox.jpg",
+  "media_id": "18658582063046805"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "11:19",
+  "id": "2712_caes",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "VESPASIANO",
+  "titulo": "Cachorros escapam do calorão dormindo no chão de uma farmácia em Vespasiano",
+  "titulo_orig": "Cachorrinhos encontram refúgio do calor e dormem tranquilamente no chão de farmácia em Vespasiano",
+  "link": "https://cadernodenoticias.com.br/noticias/cachorrinhos-encontram-refugio-do-calor-e-dormem-tranquilamente-no-chao-de-farmacia-em-vespasiano/",
+  "fonte": "Caderno de Notícias",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
