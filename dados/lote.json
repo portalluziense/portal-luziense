@@ -1,98 +1,26 @@
 [
  {
-  "id": "2612_bebebetim",
-  "bloco": "rmbh",
-  "portal": "luziense",
-  "ed": "BETIM",
-  "fonte": "Estado de Minas",
-  "concorrente": false,
-  "link": "https://www.em.com.br/gerais/2026/12/7559916-policiais-militares-socorrem-bebe-de-17-dias-engasgado-em-betim.html",
-  "titulo_orig": "Policiais militares socorrem bebê de 17 dias engasgado em Betim",
-  "foto": "fotos/2612_bebebetim.jpg",
-  "assunto": [
-   0.21,
-   0.08,
-   0.97,
-   0.42
-  ],
-  "titulo": "PMs salvam bebê de 17 dias que engasgou e ficou sem respirar em Betim, na Grande BH",
-  "legenda": "💙 17 dias de vida e um susto enorme. O final foi feliz.\n\nPoliciais militares salvaram neste sábado (26) um bebê de 17 dias que engasgou e ficou desacordado, sem respirar, em Betim, na Grande BH.\n\nO pai correu até a base da PM no bairro Dom Bosco para pedir ajuda. Um sargento foi com ele a pé e encontrou a mãe no caminho, chegando de moto com o bebê no colo. As manobras de desengasgo começaram ali mesmo, no meio da rua.\n\nUma viatura que passava parou para ajudar e levou a criança. Segundo a PM, o bebê voltou a respirar ainda no trajeto. Ele foi atendido na UPA do bairro Alterosa, e o quadro foi estabilizado.\n\n🚨 Em caso de engasgo, ligue na hora para o Samu (192) ou para os Bombeiros (193). A ligação é gratuita.\n\nVocê sabe o que fazer se um bebê engasgar? Conta pra gente nos comentários.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Betim #GrandeBH\n\nFonte da foto: PMMG\nFonte da matéria: Estado de Minas",
-  "foco": "-256.5px 0.0px",
-  "linhas": 3,
-  "balao_ok": true,
-  "arte": "artes/2026-12-26/2612_bebebetim.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/2612_bebebetim.jpg"
- },
- {
-  "id": "bonanza_tm",
-  "bloco": "rmbh",
-  "portal": "luziense",
-  "ed": "BONANZA",
-  "titulo": "Tático Móvel apreende mais de 1.600 porções de drogas e prende suspeito no Bonanza",
-  "titulo_orig": "Tático Móvel apreende mais de 1.600 porções de drogas e prende suspeito no Bonanza",
-  "link": "",
-  "fonte": "PMMG",
-  "foto": "fotos/bonanza_tm.jpg",
-  "assunto": [
-   0.03,
-   0.1,
-   0.97,
-   0.6
-  ],
-  "legenda": "🚨 GRANDE APREENSÃO NO BONANZA! O Tático Móvel da Polícia Militar tirou de circulação mais de 1.600 porções de drogas e prendeu um suspeito neste sábado (26), em Santa Luzia.\n\nSegundo a PM, os militares patrulhavam o bairro quando receberam a informação de que um homem tinha acabado de deixar grande quantidade de drogas em um lote. Na chegada à ocupação, um suspeito correu com uma sacola nas mãos, mas foi alcançado e abordado.\n\nA sacola que ele dispensou foi encontrada. Nas buscas pela rua, a equipe achou outra, também cheia de drogas.\n\n📦 O que foi apreendido:\n▪️ 800 pinos de cocaína\n▪️ 429 buchas de maconha\n▪️ 346 pedras de crack\n▪️ 53 papelotes de ice\n▪️ 2 rádios comunicadores\n▪️ R$ 1.000 em dinheiro\n\n👮 MILITARES QUE PARTICIPARAM DA OPERAÇÃO\nEquipe Charlie, Tático Móvel do 35º BPM:\n⭐ Subtenente Pereira\n⭐ Sargento Thiago\n⭐ Sargento Farias\n⭐ Sargento Norberth\n⭐ Sargento Paulo Medeiros\n⭐ Cabo Lima\n⭐ Cabo Miller\n⭐ Cabo Davi\n⭐ Cabo Gandra\n⭐ Soldado Pedro\n\nA ocorrência foi encaminhada à Delegacia de Plantão de Santa Luzia.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Bonanza #PMMG #TáticoMóvel\n\nFonte da foto: Divulgação/PMMG\nFonte da matéria: Polícia Militar de Minas Gerais",
-  "pedido_israel": true,
-  "foco": "0.0px -0.9px",
-  "linhas": 3,
-  "balao_ok": true,
-  "arte": "artes/2026-12-26/bonanza_tm.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/bonanza_tm.jpg"
- },
- {
-  "id": "esporte_cidade",
+  "id": "2712_tremor",
   "bloco": "rmbh",
   "portal": "luziense",
   "ed": "SANTA LUZIA",
-  "titulo": "Projeto Esporte na Cidade lança nova edição em Santa Luzia, com uniforme de graça",
-  "titulo_orig": "Projeto Esporte na Cidade lança nova edição em Santa Luzia, com uniforme de graça",
-  "link": "",
-  "fonte": "De Peito Aberto",
-  "foto": "fotos/esporte_cidade.jpg",
+  "fonte": "VolcanoDiscovery",
+  "concorrente": false,
+  "link": "https://www.volcanodiscovery.com/pt/sismos/informacao-sismo/23888579/mag1quake-Dec-26-2026-Brazil-81-km-A-Leste-De-Lagoa-SantaMG.html",
+  "titulo_orig": "Sismo muito fraco de magnitude 1.6 - Santa Luzia",
+  "foto": "fotos/2712_tremor.jpg",
   "assunto": [
-   0,
-   0.23,
-   1,
-   0.6
+   0.255,
+   0.3,
+   0.73,
+   0.62
   ],
-  "legenda": "⚽ Tem projeto novo para a criançada de Santa Luzia! O Esporte na Cidade lançou a edição Ano XV no município, em um encontro com crianças, famílias e representantes locais.\n\nAs atividades são para crianças e adolescentes e acontecem duas vezes por semana, no contraturno escolar, como complemento à rotina de estudos.\n\n👕 Todos os alunos recebem de graça o material esportivo das aulas e um kit de uniforme completo: camisa, short, meião e calçado.\n\nA proposta é usar o esporte para trabalhar disciplina, respeito, cooperação e trabalho em equipe.\n\nO projeto é realizado pela De Peito Aberto, com patrocínio da Uau Ingleza, por meio da Lei Federal de Incentivo ao Esporte, e apoio da Prefeitura de Santa Luzia.\n\nConhece uma criança que ama esporte? Marque a família dela aqui! 👇\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #EsporteNaCidade\n\nFonte da foto: Divulgação/De Peito Aberto\nFonte da matéria: De Peito Aberto",
-  "pedido_israel": true,
-  "foco": "-0.0px -0.0px",
+  "titulo": "Tremor de terra de magnitude 1,6 é registrado em Santa Luzia; não há relato de danos",
+  "legenda": "🌎 A terra tremeu em Santa Luzia, mas o abalo foi fraco demais para ser sentido, segundo o monitoramento.\n\nUm tremor de magnitude 1,6 foi registrado neste sábado (26), às 17h09. O epicentro fica no norte do município, a cerca de 15 km do Centro e a 10 km de Lagoa Santa.\n\nOs dados são da rede brasileira de monitoramento e foram divulgados pelo site internacional VolcanoDiscovery. Cinco estações captaram o abalo. Até a publicação, o site não tinha nenhum relato de quem sentiu o tremor.\n\nA profundidade não foi calculada, e os dados não dizem o que causou o abalo. Tremores pequenos assim são comuns em Minas, o estado com mais registros no país, segundo o Centro de Sismologia da USP.\n\n🏠 Notou rachadura nova em casa? Ligue para a Defesa Civil: 199.\n\nE você, sentiu alguma coisa ontem à tarde? Conta pra gente em qual bairro.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #TremorDeTerra #GrandeBH\n\nFonte da foto: Iepha-MG (arquivo, Centro Histórico de Santa Luzia)\nFonte da matéria: VolcanoDiscovery, com dados da rede sismográfica brasileira",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-26/esporte_cidade.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/esporte_cidade.jpg"
- },
- {
-  "id": "caminhao_nsg",
-  "bloco": "rmbh",
-  "portal": "luziense",
-  "ed": "N. S. DAS GRAÇAS",
-  "titulo": "Caminhão da limpeza urbana cai em buraco no bairro Nossa Senhora das Graças",
-  "titulo_orig": "Caminhão da limpeza urbana cai em buraco no bairro Nossa Senhora das Graças",
-  "link": "",
-  "fonte": "Portal Luziense",
-  "foto": "fotos/caminhao_nsg.jpg",
-  "assunto": [
-   0.14,
-   0.175,
-   1,
-   0.55
-  ],
-  "pedido_israel": true,
-  "foco": "0.0px -226.3px",
-  "linhas": 3,
-  "balao_ok": true,
-  "arte": "artes/2026-12-26/caminhao_nsg.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/caminhao_nsg.jpg",
-  "legenda": "🚨 Caminhão da limpeza urbana cai em buraco em Santa Luzia! A roda de trás do veículo afundou no asfalto na noite deste sábado (26), na Rua Lafontaine Gonçalves, no bairro Nossa Senhora das Graças.\n\nAs imagens mostram o caminhão inclinado, ainda com a carga de lixo, e o asfalto todo rachado em volta.\n\n💧 Uma possibilidade é que uma adutora da Copasa tenha se rompido na região e cedido o solo. Essa informação ainda não foi confirmada.\n\nAté o fechamento desta matéria, não havia informação se o caminhão já tinha sido retirado do local.\n\n⚠️ Se for passar pela rua, vá com atenção.\n\nMais informações a qualquer momento no Portal Luziense.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #NossaSenhoraDasGraças\n\nFonte da foto: Enviada ao Portal Luziense\nFonte da matéria: Portal Luziense"
+  "arte": "artes/2026-12-27/2712_tremor.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-27/2712_tremor.jpg",
+  "foco": "-459.8px 0.0px"
  }
 ]
