@@ -2260,5 +2260,19 @@
   "fonte": "SouBH",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "08:18",
+  "id": "2712_inss",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SERVIÇO",
+  "titulo": "INSS: quem pedir auxílio-doença a partir de sexta (1º) vai precisar de biometria",
+  "titulo_orig": "INSS vai cobrar biometria no auxílio-doença e no salário-maternidade em 2027, mas um documento antigo ainda serve",
+  "link": "https://www.otempo.com.br/content/gruposada/sempreeditora/otempo/editorias/economia/2026/12/26/inss-vai-cobrar-biometria-no-auxilio-doenca-e-no-salario-maternidade-em-2027-mas-um.html",
+  "fonte": "O Tempo e Agência Brasil",
+  "arte": "artes/2026-12-27/2712_inss.jpg",
+  "media_id": "17931350529441918"
  }
 ]
