@@ -2274,5 +2274,19 @@
   "fonte": "O Tempo e Agência Brasil",
   "arte": "artes/2026-12-27/2712_inss.jpg",
   "media_id": "17931350529441918"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "09:16",
+  "id": "2712_senac",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "GRANDE BH",
+  "titulo": "Senac abre mais de 150 vagas em cursos gratuitos na Grande BH; aulas começam dia 11",
+  "titulo_orig": "Senac abre mais de 150 vagas gratuitas em janeiro na Grande BH",
+  "link": "https://diariodocomercio.com.br/vagas/cursos-gratuitos-bh-senac/",
+  "fonte": "Senac em Minas e Diário do Comércio",
+  "arte": "artes/2026-12-27/2712_senac.jpg",
+  "media_id": "18156611584541160"
  }
 ]
