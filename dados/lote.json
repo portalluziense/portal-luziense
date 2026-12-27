@@ -1,27 +1,27 @@
 [
  {
-  "id": "2712_inss",
+  "id": "2712_senac",
   "bloco": "rmbh",
   "portal": "luziense",
-  "ed": "SERVIÇO",
-  "fonte": "O Tempo e Agência Brasil",
+  "ed": "GRANDE BH",
+  "fonte": "Senac em Minas e Diário do Comércio",
   "concorrente": false,
-  "link": "https://www.otempo.com.br/content/gruposada/sempreeditora/otempo/editorias/economia/2026/12/26/inss-vai-cobrar-biometria-no-auxilio-doenca-e-no-salario-maternidade-em-2027-mas-um.html",
-  "titulo_orig": "INSS vai cobrar biometria no auxílio-doença e no salário-maternidade em 2027, mas um documento antigo ainda serve",
-  "foto": "fotos/2712_inss.jpg",
-  "credito_foto": "Marcello Casal Jr./Arquivo Agência Brasil",
+  "link": "https://diariodocomercio.com.br/vagas/cursos-gratuitos-bh-senac/",
+  "titulo_orig": "Senac abre mais de 150 vagas gratuitas em janeiro na Grande BH",
+  "foto": "fotos/2712_senac.jpg",
+  "credito_foto": "Genilton Elias/Senac",
   "assunto": [
-   0.33,
-   0.04,
-   0.72,
-   0.62
+   0.26,
+   0.15,
+   0.66,
+   0.55
   ],
-  "titulo": "INSS: quem pedir auxílio-doença a partir de sexta (1º) vai precisar de biometria",
-  "legenda": "👆 Vai pedir auxílio-doença, salário-maternidade ou pensão por morte? A partir de sexta-feira, 1º de janeiro, o INSS passa a exigir biometria também nesses 3 benefícios.\n\nHoje, quem faz esses pedidos está liberado da regra. A dispensa acaba na quinta (31). Para aposentadoria e outros benefícios, a biometria já é cobrada desde novembro de 2025.\n\n✅ Pode ficar tranquilo quem já tem as digitais registradas até 31 de dezembro na CNH, no título de eleitor ou no passaporte. Esse cadastro vale até o fim de 2027.\n\n📄 Não tem nenhum deles? O caminho é tirar a nova Carteira de Identidade Nacional. A primeira via em papel é de graça e o agendamento começa em gov.br/identidade.\n\nQuem já recebe benefício não terá o pagamento cortado na virada do ano. Pessoas com mais de 80 anos estão entre as dispensadas.\n\n⚠️ Cuidado com golpe: o INSS não coleta biometria por telefone, mensagem nem visita. Dúvidas, ligue 135.\n\n📲 Mande para quem está de licença ou esperando bebê.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #INSS #Biometria\n\nFonte da foto: Marcello Casal Jr./Arquivo Agência Brasil\nFonte da matéria: O Tempo, InvestNews e Agência Brasil",
-  "foco": "-644.6px 0.0px",
+  "titulo": "Senac abre mais de 150 vagas em cursos gratuitos na Grande BH; aulas começam dia 11",
+  "legenda": "🎓 Quer aprender uma profissão sem gastar nada? O Senac abriu mais de 150 vagas gratuitas em cursos de férias em Belo Horizonte, Contagem e Betim. As primeiras turmas começam em 11 de janeiro, de manhã, à tarde ou à noite.\n\n📍 BH (Barro Preto): massagista, florista, oratória, consultoria de imagem, extensão de cílios, salgados, pães, molhos, cozinha vegetariana e liderança.\n\n📍 Contagem (Jardim Eldorado): curso básico de computador, de manhã ou à tarde.\n\n📍 Betim (região central): assistente de RH, de logística e administrativo, além de Libras.\n\n✅ Quem pode: no Programa Senac de Gratuidade, a renda da família precisa ser de até 2 salários mínimos por pessoa. Há também o Senac+, para quem é indicado por empresas e sindicatos parceiros.\n\n👉 Nenhuma das turmas anunciadas é em Santa Luzia, então vale conferir o endereço e o horário antes de escolher. As informações estão em mg.senac.br/psg.\n\n📲 Marque quem está procurando emprego ou quer mudar de área.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #CursoGratuito #Senac #GrandeBH\n\nFonte da foto: Genilton Elias/Senac\nFonte da matéria: Senac em Minas e Diário do Comércio",
+  "foco": "-646.6px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-27/2712_inss.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-27/2712_inss.jpg"
+  "arte": "artes/2026-12-27/2712_senac.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-27/2712_senac.jpg"
  }
 ]
