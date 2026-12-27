@@ -2134,5 +2134,19 @@
   "fonte": "Cemig e g1",
   "arte": "artes/2026-12-26/2612_tarifa.jpg",
   "media_id": "17917445550417447"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "21:16",
+  "id": "2612_natalidolo",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "MATOZINHOS",
+  "titulo": "Torcida faz vaquinha para Natal, ídolo do Cruzeiro, quitar dívida de R$ 162 mil",
+  "titulo_orig": "Ídolo do Cruzeiro, Natal enfrenta dívida de mais de R$ 160 mil e recebe mobilização de torcedores",
+  "link": "https://www.otempo.com.br/sports/cruzeiro/2026/12/26/idolo-do-cruzeiro-natal-enfrenta-divida-de-mais-de-r-160-mil-e-recebe-mobilizacao-de-torcedores",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-26/2612_natalidolo.jpg",
+  "media_id": "17919217692591860"
  }
 ]
