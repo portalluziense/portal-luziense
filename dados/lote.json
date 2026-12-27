@@ -1,27 +1,31 @@
 [
  {
-  "id": "2712_senac",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/jovem-de-22-anos-e-morto-a-tiros-no-morro-alto-em-vespasiano/",
+  "titulo": "Rapaz de 22 anos é morto a tiros em frente à quadra da Lagoa do Morro Alto",
+  "fonte": "Corpo de Bombeiros e Rádio Itatiaia",
   "bloco": "rmbh",
-  "portal": "luziense",
-  "ed": "GRANDE BH",
-  "fonte": "Senac em Minas e Diário do Comércio",
   "concorrente": false,
-  "link": "https://diariodocomercio.com.br/vagas/cursos-gratuitos-bh-senac/",
-  "titulo_orig": "Senac abre mais de 150 vagas gratuitas em janeiro na Grande BH",
-  "foto": "fotos/2712_senac.jpg",
-  "credito_foto": "Genilton Elias/Senac",
+  "gnews": false,
+  "titulo_orig": "Jovem é morto a tiros na orla da Lagoa do Morro Alto, em Vespasiano",
+  "img": "https://pordentrodeminas.com.br/wp-content/uploads/2026/12/Orla-da-Lagoa-do-Morro-Alto.jpg",
+  "texto": "Seu navegador não oferece leitura em voz alta.\nUm jovem de 22 anos foi assassinado a tiros na madrugada deste domingo (27), na orla da Lagoa do Morro Alto, em Vespasiano, na Região Metropolitana de Belo Horizonte.\nAcompanhe as principais notícias de Belo Horizonte e Minas Gerais.\nSegundo o Corpo de Bombeiros, os militares foram acionados por volta das 4h55 para prestar apoio à Polícia Militar (PMMG) na ocorrência, registrada na Avenida Existente. O crime aconteceu em frente a uma quadra de esportes.\nUma Unidade de Suporte Avançado (USA) do Serviço de Atendimento Móvel de Urgência (Samu) também compareceu ao local e constatou a morte do jovem.\nA perícia técnica da Polícia Civil de Minas Gerais (PCMG) realizou os trabalhos de praxe, concluídos por volta das 6h40. Em seguida, o corpo foi removido e encaminhado ao Instituto Médico Legal (IML) de Belo Horizonte.\nGRUPO COM NOTÍCIAS DO POR DENTRO DE MINAS NO WHATSAPP\nGostaria de receber notícias como essa e o melhor do Por Dentro de Minas no conforto por WhatsApp. Entre em grupos de últimas notícias, informações do trânsito da BR-381, BR-040, BR-262, Anel Rodoviário e esportes.\n\t\nAo entrar você está ciente e de acordo com os termos de uso e privacidade do WhatsApp.\n\t\nAcompanhe o Por Dentro de Minas no YouTube\nAssista aos melhores vídeos com as últimas notícias de Belo Horizonte e Minas Gerais. Informações em tempo real.",
+  "credito_foto": "Reprodução/Google Street View",
+  "id": "2712_morroalto",
+  "foto": "fotos/2712_morroalto.jpg",
+  "portal": "luziense",
+  "ed": "VESPASIANO",
+  "prio": 2,
   "assunto": [
-   0.26,
-   0.15,
-   0.66,
-   0.55
+   0.2,
+   0.229,
+   0.5,
+   0.626
   ],
-  "titulo": "Senac abre mais de 150 vagas em cursos gratuitos na Grande BH; aulas começam dia 11",
-  "legenda": "🎓 Quer aprender uma profissão sem gastar nada? O Senac abriu mais de 150 vagas gratuitas em cursos de férias em Belo Horizonte, Contagem e Betim. As primeiras turmas começam em 11 de janeiro, de manhã, à tarde ou à noite.\n\n📍 BH (Barro Preto): massagista, florista, oratória, consultoria de imagem, extensão de cílios, salgados, pães, molhos, cozinha vegetariana e liderança.\n\n📍 Contagem (Jardim Eldorado): curso básico de computador, de manhã ou à tarde.\n\n📍 Betim (região central): assistente de RH, de logística e administrativo, além de Libras.\n\n✅ Quem pode: no Programa Senac de Gratuidade, a renda da família precisa ser de até 2 salários mínimos por pessoa. Há também o Senac+, para quem é indicado por empresas e sindicatos parceiros.\n\n👉 Nenhuma das turmas anunciadas é em Santa Luzia, então vale conferir o endereço e o horário antes de escolher. As informações estão em mg.senac.br/psg.\n\n📲 Marque quem está procurando emprego ou quer mudar de área.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #CursoGratuito #Senac #GrandeBH\n\nFonte da foto: Genilton Elias/Senac\nFonte da matéria: Senac em Minas e Diário do Comércio",
-  "foco": "-646.6px 0.0px",
+  "legenda": "🚨 A madrugada deste domingo (27) terminou em morte na orla da Lagoa do Morro Alto, em Vespasiano, cidade vizinha de Santa Luzia.\n\nUm rapaz de 22 anos foi atingido por tiros em frente à quadra de esportes da lagoa. O Corpo de Bombeiros foi chamado por volta das 4h55 para dar apoio à Polícia Militar.\n\nUma equipe avançada do Samu também foi ao local, mas o jovem já estava sem vida. A perícia da Polícia Civil terminou por volta das 6h40, e o corpo foi levado para o IML de Belo Horizonte.\n\nAté a última atualização das fontes, não havia informação sobre quem atirou nem sobre o motivo do crime. Quem souber de algo pode ligar para o Disque Denúncia, no 181. A ligação é gratuita e o sigilo é garantido.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Vespasiano #MorroAlto\n\nFonte da foto: Reprodução/Google Street View\nFonte da matéria: Corpo de Bombeiros e Rádio Itatiaia",
+  "foco": "-589.0px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-27/2712_senac.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-27/2712_senac.jpg"
+  "arte": "artes/2026-12-27/2712_morroalto.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-27/2712_morroalto.jpg"
  }
 ]
