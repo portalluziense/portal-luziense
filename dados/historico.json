@@ -2358,5 +2358,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "13:16",
+  "id": "2712_pipa",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Copasa monitora falta de água em Santa Luzia; Grande BH tem 57 caminhões-pipa",
+  "titulo_orig": "Copasa opera com oferta quase 5% maior de água tratada na RMBH e intensifica ações de abastecimento",
+  "link": "https://news.copasa.com.br/copasa-opera-com-oferta-quase-5-maior-de-agua-tratada-na-rmbh-e-intensifica-acoes-de-abastecimento/",
+  "fonte": "Copasa",
+  "arte": "artes/2026-12-27/2712_pipa.jpg",
+  "media_id": "18460793875122917"
  }
 ]
