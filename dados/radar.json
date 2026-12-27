@@ -1,6 +1,19 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "O Tempo",
+  "titulo": "BR-381: motoristas que vão para BH enfrentam filas na região de Sabará",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMEM1dV9EOUJRNHdteXFBam9CeHlfRG9oczUyemVCaEtCWXFBNHAyYkplY2JrSkdqa3JIb3A4c0pFNFJZMzJ5RUR3SmpMaEhCenRhY0Fja29rcHB4bWFKVjJPTXBXbm1yQTlXNTNWT1Z5ZUltSURaVko5eWRCSEh6QThTanV5XzIwby1hbTBZOG5QZV9MUzdxY3dlWlpRRHZDLThzNnZhU2w5eE1RTXJ4V2tGR2U?oc=5",
+  "ts": 1798399636,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "27/12 16:27"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "O Imparcial",
   "titulo": "Mulher de 28 anos é morta a facadas no Natal em Santa Luzia; ex-companheiro é suspeito e está foragido",
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTm5xbDR2Q1g0SllwSzIxanVyaDNPVXJQWW84U2YtM2ZNdDktT09ITFFlVGVJcVdZb0FNRVFMZDlZR0twVUZrNXVheGVUbDZVanNaY0xuNVlGTjF6T3F2UkNRcVJrNWRMVjA3ZlpHR3hVTE16c0Yxb0lQUW9BeG1SOE1CY18tX1MtM2gtMg?oc=5",
@@ -9,7 +22,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 0,
+  "n": 1,
   "hora": "27/12 11:15"
  },
  {
@@ -22,11 +35,11 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 1,
+  "n": 2,
   "hora": "27/12 06:56"
  },
  {
-  "bloco": "comercio",
+  "bloco": "rmbh",
   "fonte": "PIRANOT",
   "titulo": "Como votou a EM de Santa Luzia, em Trairão (PA) – 2º turno 2026 por seção",
   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qdnVub04zOGYzVTlSQ0U2VW00Zzlzbl85OTJRNlRBTFB1bjhBVVJ0T3Mycmx1V0hWSWhUd2xsMmlaejh3Sm9HcnBXQUYyTGV2MUxRNG5VcERyRmo5VTZxQktoZEhCN2YwWUtKWXlUejFCaFppQ19CeURaNGs?oc=5",
@@ -35,7 +48,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 2,
+  "n": 3,
   "hora": "27/12 04:25"
  },
  {
@@ -48,7 +61,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 4,
   "hora": "27/12 01:49"
  },
  {
@@ -61,20 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
-  "hora": "26/12 17:44"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Por Dentro de Tudo",
-  "titulo": "Trailer pega fogo na Avenida Brasília e mobiliza bombeiros na noite de Natal em Santa Luzia",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONi1abnJiVkg1VWZZQkhFRlMtaGEwaFN4bmFBWVhMdm1qbkZoUjJCOHZkcGlaaE9BTTZ3bTNjUHVVLUV6WjZkTUUyaEpRM0ZxdzNGbGpDS1hvNVY2S01JUzBXNmQwbF9CM1NnRWNBT19ySVA2bzBnS2pBZnZIWmVkdmdMdDNFSGg5LUN3TXB6ejlTWWFkNlI3d3QtbGlBWkpjLU80Qnlvcy1vNXpMN2Z1RG9YUFc0N1NrQlFYSGJ1QlY?oc=5",
-  "ts": 1798312620,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
   "n": 5,
-  "hora": "26/12 16:17"
+  "hora": "26/12 17:44"
  }
 ]
