@@ -1,14 +1,4 @@
 {
- "noticia-2612_vistoria": {
-  "quem": "robo-22272-6909",
-  "desde": 1798323355.2628834,
-  "min": 180
- },
- "noticia-2612_mei": {
-  "quem": "robo-23460-5985",
-  "desde": 1798324327.7466528,
-  "min": 180
- },
  "noticia-2612_tarifa": {
   "quem": "robo-32217-2420",
   "desde": 1798327018.7133293,
@@ -27,6 +17,11 @@
  "noticia-2612_bebebetim": {
   "quem": "robo-21105-3141",
   "desde": 1798334110.4552653,
+  "min": 180
+ },
+ "noticia-bonanza_tm": {
+  "quem": "robo-23575-5733",
+  "desde": 1798335881.8542013,
   "min": 180
  }
 }
