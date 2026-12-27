@@ -1,37 +1,7 @@
 {
- "noticia-2612_tarifa": {
-  "quem": "robo-32217-2420",
-  "desde": 1798327018.7133293,
-  "min": 180
- },
- "noticia-2612_natalidolo": {
-  "quem": "robo-23424-5682",
-  "desde": 1798330566.5697136,
-  "min": 180
- },
- "noticia-2612_confins": {
-  "quem": "robo-23627-3074",
-  "desde": 1798331460.0887027,
-  "min": 180
- },
- "noticia-2612_bebebetim": {
-  "quem": "robo-21105-3141",
-  "desde": 1798334110.4552653,
-  "min": 180
- },
- "noticia-bonanza_tm": {
-  "quem": "robo-23575-5733",
-  "desde": 1798335881.8542013,
-  "min": 180
- },
- "noticia-esporte_cidade": {
-  "quem": "robo-28428-5287",
-  "desde": 1798336531.970762,
-  "min": 180
- },
- "noticia-caminhao_nsg": {
-  "quem": "robo-29004-9995",
-  "desde": 1798336951.1492972,
-  "min": 180
+ "rodada-noticias": {
+  "quem": "robo-3597-5247",
+  "desde": 1798362808.2341952,
+  "min": 55
  }
 }
