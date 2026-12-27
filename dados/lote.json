@@ -22,5 +22,29 @@
   "balao_ok": true,
   "arte": "artes/2026-12-26/2612_bebebetim.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/2612_bebebetim.jpg"
+ },
+ {
+  "id": "bonanza_tm",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BONANZA",
+  "titulo": "Tático Móvel apreende mais de 1.600 porções de drogas e prende suspeito no Bonanza",
+  "titulo_orig": "Tático Móvel apreende mais de 1.600 porções de drogas e prende suspeito no Bonanza",
+  "link": "",
+  "fonte": "PMMG",
+  "foto": "fotos/bonanza_tm.jpg",
+  "assunto": [
+   0.03,
+   0.1,
+   0.97,
+   0.6
+  ],
+  "legenda": "🚨 GRANDE APREENSÃO NO BONANZA! O Tático Móvel da Polícia Militar tirou de circulação mais de 1.600 porções de drogas e prendeu um suspeito neste sábado (26), em Santa Luzia.\n\nSegundo a PM, os militares patrulhavam o bairro quando receberam a informação de que um homem tinha acabado de deixar grande quantidade de drogas em um lote. Na chegada à ocupação, um suspeito correu com uma sacola nas mãos, mas foi alcançado e abordado.\n\nA sacola que ele dispensou foi encontrada. Nas buscas pela rua, a equipe achou outra, também cheia de drogas.\n\n📦 O que foi apreendido:\n▪️ 800 pinos de cocaína\n▪️ 429 buchas de maconha\n▪️ 346 pedras de crack\n▪️ 53 papelotes de ice\n▪️ 2 rádios comunicadores\n▪️ R$ 1.000 em dinheiro\n\n👮 MILITARES QUE PARTICIPARAM DA OPERAÇÃO\nEquipe Charlie, Tático Móvel do 35º BPM:\n⭐ Subtenente Pereira\n⭐ Sargento Thiago\n⭐ Sargento Farias\n⭐ Sargento Norberth\n⭐ Sargento Paulo Medeiros\n⭐ Cabo Lima\n⭐ Cabo Miller\n⭐ Cabo Davi\n⭐ Cabo Gandra\n⭐ Soldado Pedro\n\nA ocorrência foi encaminhada à Delegacia de Plantão de Santa Luzia.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Bonanza #PMMG #TáticoMóvel\n\nFonte da foto: Divulgação/PMMG\nFonte da matéria: Polícia Militar de Minas Gerais",
+  "pedido_israel": true,
+  "foco": "0.0px -0.9px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-26/bonanza_tm.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/bonanza_tm.jpg"
  }
 ]
