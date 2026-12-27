@@ -1,40 +1,36 @@
 [
  {
-  "link": "https://pordentrodetudo.com.br/sao-jose-da-lapa-ja-se-chamou-carrancas-santo-na-pedreira/",
-  "titulo": "São José da Lapa já se chamou Carrancas; nome veio das \"caras feias\" da pedreira",
-  "fonte": "IBGE",
+  "id": "2712_flula",
   "bloco": "rmbh",
-  "concorrente": false,
-  "gnews": false,
-  "titulo_orig": "São José da Lapa já se chamou Carrancas — e o santo apareceu na pedreira",
-  "img": "https://pordentrodetudo.com.br/wp-content/uploads/2026/12/igreja-matriz-sao-jose-da-lapa-scaled.jpg",
-  "texto": "",
-  "credito_foto": "Foto: HVL/Wikimedia Commons",
-  "id": "2712_lapa",
-  "foto": "fotos/2712_lapa.jpg",
   "portal": "luziense",
-  "ed": "S. JOSÉ DA LAPA",
+  "ed": "LAGOA SANTA",
+  "titulo": "Fluminense de Lagoa Santa goleia o Estrela Mirim e vai à final da Chave Minas",
+  "titulo_orig": "Fluminense de Lagoa Santa faz 4 a 0 no Estrela Mirim e fica perto da final da Copa Itatiaia",
+  "link": "https://pordentrodetudo.com.br/fluminense-lagoa-santa-4-a-0-estrela-mirim-copa-itatiaia/",
+  "fonte": "Por Dentro de Tudo",
+  "foto": "fotos/2712_flula.jpg",
   "assunto": [
-   0.256,
-   0.222,
-   0.67,
-   0.598
+   0.06,
+   0.11,
+   0.96,
+   0.55
   ],
-  "legenda": "⛰️ Você sabia que São José da Lapa já teve nome de cara feia?\n\nAntes do nome atual, o povoado se chamava Carrancas. Segundo o IBGE, as primeiras famílias olharam para a pedreira, de pedras escuras e formatos variados, e acharam parecida com as carrancas, aquelas figuras que iam na proa dos barcos para espantar os monstros do mar.\n\nO povoado surgiu no fim do século XIX, em volta de uma capelinha que ficava onde hoje é o jardim da Praça Dumas Chalita, no Centro.\n\nO nome novo também veio da pedreira. A água que escorria pelo paredão formou uma figura parecida com a imagem de São José. O maestro Dumas Chalita oficializou o nome em 22 de julho de 1953.\n\nSão José da Lapa pertenceu a Vespasiano até 1992, quando virou município, depois de um referendo.\n\nE no seu bairro, em Santa Luzia, você conhece a origem do nome? Conte nos comentários.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #SãoJoséDaLapa #História #GrandeBH\n\nFonte da foto: HVL/Wikimedia Commons\nFonte da matéria: IBGE",
-  "foco": "-460.1px 0.0px",
+  "credito_foto": "Foto: Emiliano Santos/Instagram",
+  "foco": "-16.6px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-27/2712_lapa.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-27/2712_lapa.jpg"
+  "arte": "artes/2026-12-27/2712_flula.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-27/2712_flula.jpg"
  },
  {
-  "id": "2712_hippie",
+  "id": "2712_palmital",
   "bloco": "rmbh",
   "portal": "luziense",
-  "ed": "BELO HORIZONTE",
-  "titulo": "Com calorão, visitantes da Feira Hippie, em BH, recorrem a chapéu, leque e picolé",
-  "titulo_orig": "Onda de calor: visitantes apostam em água, leques e picolés na Feira Hippie",
-  "link": "https://www.em.com.br/gerais/2026/12/7560093-onda-de-calor-visitantes-apostam-em-agua-leques-e-picoles-na-feira-hippie.html",
-  "fonte": "Estado de Minas"
+  "ed": "PALMITAL",
+  "titulo": "Homem de 37 anos é morto a tiros na Rua Adair Paiva, no Palmital; autor fugiu",
+  "titulo_orig": "Homem de 37 anos é morto a tiros em plena luz do dia em Santa Luzia, na Grande BH",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/homem-de-37-anos-e-morto-a-tiros-em-plena-luz-do-dia-em-santa-luzia-na-grande-bh/",
+  "fonte": "Rádio Itatiaia",
+  "legenda": "🚨 Homem de 37 anos é morto a tiros no bairro Palmital, em Santa Luzia.\n\nO crime foi na tarde deste domingo (27), na Rua Adair Paiva. Segundo a Polícia Militar, o autor fugiu e ainda não foi identificado.\n\nAs testemunhas deram versões diferentes sobre a fuga: algumas falaram em uma moto, outras em um carro. A PM também apura se outra pessoa estava com a vítima na hora dos tiros.\n\nA motivação ainda não é conhecida. A perícia foi chamada, e o caso será investigado pela Polícia Civil.\n\nTem alguma informação? Ligue para o Disque Denúncia, no 181. A ligação é gratuita e não é preciso se identificar.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Palmital #GrandeBH\n\nFonte da foto: PREENCHER COM O CRÉDITO DA FOTO USADA\nFonte da matéria: Polícia Militar, Rádio Itatiaia e O Tempo"
  }
 ]
