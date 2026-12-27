@@ -1,46 +1,28 @@
 [
  {
-  "id": "2712_dodo",
+  "id": "2712_pipa",
   "bloco": "rmbh",
   "portal": "luziense",
-  "ed": "PAMPULHA",
-  "prio": 3,
-  "fonte": "O Tempo",
-  "titulo": "Dodô vai fazer 90 anos e reúne 85 pessoas da família para fotos na Pampulha, em BH",
-  "titulo_orig": "Família de 85 pessoas celebra, na Pampulha, 90 anos de senhora com 23 bisnetos: 'Amor é tudo'",
-  "link": "https://www.otempo.com.br/cidades/2026/12/26/familia-de-85-pessoas-celebra-na-pampulha-90-anos-de-senhora-com-23-bisnetos-amor-e-tudo",
-  "credito_foto": "Alex de Jesus/O Tempo",
-  "foto": "fotos/2712_dodo.jpg",
+  "ed": "SANTA LUZIA",
+  "prio": 1,
+  "fonte": "Copasa",
+  "concorrente": false,
+  "titulo": "Copasa monitora falta de água em Santa Luzia; Grande BH tem 57 caminhões-pipa",
+  "titulo_orig": "Copasa opera com oferta quase 5% maior de água tratada na RMBH e intensifica ações de abastecimento",
+  "link": "https://news.copasa.com.br/copasa-opera-com-oferta-quase-5-maior-de-agua-tratada-na-rmbh-e-intensifica-acoes-de-abastecimento/",
+  "credito_foto": "Copasa/Divulgação (arquivo)",
+  "foto": "fotos/2712_pipa.jpg",
   "assunto": [
-   0.19,
-   0.14,
-   0.66,
-   0.62
+   0.27,
+   0.33,
+   0.73,
+   0.6
   ],
-  "legenda": "💙 85 pessoas da mesma família, todas de camisa igual, na beira da Lagoa da Pampulha. O motivo da festa tem nome e apelido: Donoura da Costa Teixeira, a Dodô, que vai completar 90 anos em 4 de maio.\n\nO encontro foi neste sábado (26), em BH. Vieram os 8 filhos, 22 netos, 23 bisnetos, genros e noras. Teve parente de várias cidades de Minas e de São Paulo. As fotos vão enfeitar a festa de aniversário, no ano que vem.\n\nDodô nasceu em Maravilhas, no Centro-Oeste de Minas, e hoje mora no bairro Santa Mônica, na região de Venda Nova. Nem o calor de mais de 30°C tirou o bom humor dela. \"São 90 anos muito bem aproveitados\", disse ao jornal O Tempo.\n\nE a família não para de crescer: vem aí um tataraneto. 👶\n\nE na sua família, quem é a pessoa que junta todo mundo? Conta pra gente nos comentários.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #VendaNova #Pampulha #Família\n\nFonte da foto: Alex de Jesus/O Tempo\nFonte da matéria: O Tempo",
-  "foco": "-321.0px 0.0px",
+  "legenda": "🚰 Santa Luzia está entre as cidades com registros de falta de água acompanhados pela Copasa nesta onda de calor. A companhia divulgou neste domingo (27) um balanço do abastecimento na Grande BH.\n\nSão 57 caminhões-pipa em operação na região, 9 deles em Ribeirão das Neves, e equipes na rua 24 horas por dia. A nota não diz quantos caminhões atendem Santa Luzia nem quais bairros estão com problema.\n\nA Copasa afirma que os reservatórios de água bruta estão em nível confortável e que oferece quase 5% mais água tratada do que no mesmo período do ano passado. A dificuldade, segundo ela, está na distribuição: com o consumo alto, a água demora mais a chegar aos bairros altos e às pontas da rede.\n\n📌 Está sem água? Registre o protocolo: 0800 0300 115, site ou aplicativo da Copasa. Os registros ajudam a definir para onde vão os caminhões-pipa.\n\n💬 Como está a água no seu bairro? Conte nos comentários.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Copasa #FaltaDeÁgua #GrandeBH\n\nFonte da foto: Copasa/Divulgação (arquivo; estação de tratamento do Rio das Velhas, em Nova Lima)\nFonte da matéria: Copasa",
+  "foco": "-472.3px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-27/2712_dodo.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-27/2712_dodo.jpg"
- },
- {
-  "id": "2712_esmeraldas",
-  "bloco": "rmbh",
-  "portal": "luziense",
-  "ed": "ESMERALDAS",
-  "prio": 3,
-  "so_site": true,
-  "fonte": "Rádio Itatiaia",
-  "titulo": "Homem de 26 anos é encontrado morto em cisterna em Esmeraldas; suspeito é preso",
-  "titulo_orig": "Homem é morto a pauladas e jogado em cisterna de 10 metros de profundidade em Esmeraldas-MG; suspeito é preso",
-  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/homem-e-morto-a-pauladas-e-jogado-em-cisterna-de-10-metros-de-profundidade-em-esmeraldas-mg-suspeito-e-preso/",
-  "foto": "fotos/2712_esmeraldas.jpg",
-  "assunto": [
-   0.2,
-   0.05,
-   0.95,
-   0.9
-  ]
+  "arte": "artes/2026-12-27/2712_pipa.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-27/2712_pipa.jpg"
  }
 ]
