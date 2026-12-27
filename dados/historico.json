@@ -2414,5 +2414,47 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-27/2712_taxistas.jpg",
   "media_id": "18675767470041602"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "16:16",
+  "id": "2712_teresopolis",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BETIM",
+  "titulo": "PM prende 3 com pistola e mais de 400 porções de drogas no Teresópolis, em Betim",
+  "titulo_orig": "PM apreende quantidade expressiva de drogas no Jardim Teresópolis, em Betim",
+  "link": "https://www.otempobetim.com.br/cidades/2026/12/27/pm-apreende-quantidade-expressiva-de-drogas-no-jardim-teresopolis-em-betim",
+  "fonte": "O Tempo Betim",
+  "arte": "artes/2026-12-27/2712_teresopolis.jpg",
+  "media_id": "18143310136649103"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "16:16",
+  "id": "2712_santaefigenia",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Batida entre carro e ônibus derruba poste de semáforo no Santa Efigênia, em BH",
+  "titulo_orig": "Acidente entre ônibus e carro derruba poste de semáforo no bairro Santa Efigênia, em BH",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/27/acidente-entre-onibus-carro-bairro-santa-efigenia-bh.ghtml",
+  "fonte": "g1 Minas",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "16:16",
+  "id": "2712_joanadarc",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "PEDRO LEOPOLDO",
+  "titulo": "Casa pega fogo no bairro Joana Darc, em Pedro Leopoldo; moradores saem a tempo",
+  "titulo_orig": "Casa pega fogo em Pedro Leopoldo, bombeiros controlam as chamas e ninguém se fere",
+  "link": "https://pordentrodetudo.com.br/casa-pega-fogo-em-pedro-leopoldo-bombeiros-controlam-as-chamas-e-ninguem-se-fere/",
+  "fonte": "Por Dentro de Tudo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
