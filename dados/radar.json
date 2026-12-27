@@ -1,19 +1,6 @@
 [
  {
   "bloco": "rmbh",
-  "fonte": "O Tempo",
-  "titulo": "Homem de 37 anos é morto a tiros em Santa Luzia",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQmt0c3BOelhqRUg4eDBBZEV2RlV5cTVaX3kta2U5ZkdPVEF3WldPenpIYmVRYXNKemhmNzEwV2ozQURWSjN1U0d5bktRVzRObXRSSkdSaTlwSDdKX2N6b3VzeDhkS3o4U1Y2R1RZZTduaGNsQVhtRDQ1SWt2RHFkaEVlaUt5Z2ZzNjZaWVNhVWR0TXhianlv?oc=5",
-  "ts": 1798408687,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": true,
-  "n": 0,
-  "hora": "27/12 18:58"
- },
- {
-  "bloco": "rmbh",
   "fonte": "O Imparcial",
   "titulo": "Mulher de 28 anos é morta a facadas no Natal em Santa Luzia; ex-companheiro é suspeito e está foragido",
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTm5xbDR2Q1g0SllwSzIxanVyaDNPVXJQWW84U2YtM2ZNdDktT09ITFFlVGVJcVdZb0FNRVFMZDlZR0twVUZrNXVheGVUbDZVanNaY0xuNVlGTjF6T3F2UkNRcVJrNWRMVjA3ZlpHR3hVTE16c0Yxb0lQUW9BeG1SOE1CY18tX1MtM2gtMg?oc=5",
@@ -22,7 +9,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 1,
+  "n": 0,
   "hora": "27/12 11:15"
  },
  {
@@ -35,7 +22,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 2,
+  "n": 1,
   "hora": "27/12 06:56"
  },
  {
@@ -48,7 +35,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 2,
   "hora": "27/12 04:25"
  },
  {
@@ -61,7 +48,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 3,
   "hora": "27/12 01:49"
  }
 ]
