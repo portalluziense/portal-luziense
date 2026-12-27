@@ -45,5 +45,29 @@
   "balao_ok": true,
   "arte": "artes/2026-12-27/2712_palmital.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-27/2712_palmital.jpg"
+ },
+ {
+  "id": "palmital_2712",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "PALMITAL",
+  "titulo": "Polícia busca suspeitos de matar homem a tiros no Palmital; ele morreu no local",
+  "titulo_orig": "Polícia busca suspeitos de matar homem a tiros no Palmital; ele morreu no local",
+  "link": "",
+  "fonte": "Portal Luziense",
+  "foto": "fotos/palmital_2712.jpg",
+  "assunto": [
+   0.1,
+   0.1,
+   0.9,
+   0.6
+  ],
+  "legenda": "🚨 Um homem de 37 anos foi morto a tiros na tarde deste domingo (27), na Rua Adair Paiva, no Palmital, em Santa Luzia. O crime foi por volta das 16h19.\n\nEle foi baleado e morreu no local. O nome da vítima não foi divulgado.\n\nAté o momento, não há informações sobre a autoria. A polícia segue investigando e está em busca dos suspeitos do homicídio.\n\nNovas informações a qualquer momento no Portal Luziense.\n\n📞 Quem tiver informações que ajudem a polícia pode ligar para o Disque Denúncia, no 181. A ligação é anônima.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Palmital\n\nFonte da foto: Enviada ao Portal Luziense (imagem embaçada)\nFonte da matéria: Portal Luziense",
+  "pedido_israel": true,
+  "foco": "0.0px 0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-27/palmital_2712.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-27/palmital_2712.jpg"
  }
 ]
