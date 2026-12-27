@@ -46,5 +46,29 @@
   "balao_ok": true,
   "arte": "artes/2026-12-26/bonanza_tm.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/bonanza_tm.jpg"
+ },
+ {
+  "id": "esporte_cidade",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Projeto Esporte na Cidade lança nova edição em Santa Luzia, com uniforme de graça",
+  "titulo_orig": "Projeto Esporte na Cidade lança nova edição em Santa Luzia, com uniforme de graça",
+  "link": "",
+  "fonte": "De Peito Aberto",
+  "foto": "fotos/esporte_cidade.jpg",
+  "assunto": [
+   0,
+   0.23,
+   1,
+   0.6
+  ],
+  "legenda": "⚽ Tem projeto novo para a criançada de Santa Luzia! O Esporte na Cidade lançou a edição Ano XV no município, em um encontro com crianças, famílias e representantes locais.\n\nAs atividades são para crianças e adolescentes e acontecem duas vezes por semana, no contraturno escolar, como complemento à rotina de estudos.\n\n👕 Todos os alunos recebem de graça o material esportivo das aulas e um kit de uniforme completo: camisa, short, meião e calçado.\n\nA proposta é usar o esporte para trabalhar disciplina, respeito, cooperação e trabalho em equipe.\n\nO projeto é realizado pela De Peito Aberto, com patrocínio da Uau Ingleza, por meio da Lei Federal de Incentivo ao Esporte, e apoio da Prefeitura de Santa Luzia.\n\nConhece uma criança que ama esporte? Marque a família dela aqui! 👇\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #EsporteNaCidade\n\nFonte da foto: Divulgação/De Peito Aberto\nFonte da matéria: De Peito Aberto",
+  "pedido_israel": true,
+  "foco": "-0.0px -0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-26/esporte_cidade.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/esporte_cidade.jpg"
  }
 ]
