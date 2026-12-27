@@ -2218,5 +2218,19 @@
   "fonte": "Portal Luziense",
   "arte": "artes/2026-12-26/caminhao_nsg.jpg",
   "media_id": "17940112767147138"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "06:19",
+  "id": "2712_tremor",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Tremor de terra de magnitude 1,6 é registrado em Santa Luzia; não há relato de danos",
+  "titulo_orig": "Sismo muito fraco de magnitude 1.6 - Santa Luzia",
+  "link": "https://www.volcanodiscovery.com/pt/sismos/informacao-sismo/23888579/mag1quake-Dec-26-2026-Brazil-81-km-A-Leste-De-Lagoa-SantaMG.html",
+  "fonte": "VolcanoDiscovery",
+  "arte": "artes/2026-12-27/2712_tremor.jpg",
+  "media_id": "18130638010898606"
  }
 ]
