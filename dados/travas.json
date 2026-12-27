@@ -1,9 +1,4 @@
 {
- "noticia-2612_ruanossa": {
-  "quem": "robo-9407-1203",
-  "desde": 1798319901.8655655,
-  "min": 180
- },
  "noticia-2612_vistoria": {
   "quem": "robo-22272-6909",
   "desde": 1798323355.2628834,
@@ -27,6 +22,11 @@
  "noticia-2612_natalidolo": {
   "quem": "robo-23424-5682",
   "desde": 1798330566.5697136,
+  "min": 180
+ },
+ "noticia-2612_confins": {
+  "quem": "robo-23627-3074",
+  "desde": 1798331460.0887027,
   "min": 180
  }
 }
