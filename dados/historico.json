@@ -2330,5 +2330,33 @@
   "fonte": "Caderno de Notícias",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "12:18",
+  "id": "2712_dodo",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "PAMPULHA",
+  "titulo": "Dodô vai fazer 90 anos e reúne 85 pessoas da família para fotos na Pampulha, em BH",
+  "titulo_orig": "Família de 85 pessoas celebra, na Pampulha, 90 anos de senhora com 23 bisnetos: 'Amor é tudo'",
+  "link": "https://www.otempo.com.br/cidades/2026/12/26/familia-de-85-pessoas-celebra-na-pampulha-90-anos-de-senhora-com-23-bisnetos-amor-e-tudo",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-27/2712_dodo.jpg",
+  "media_id": "18151475404598832"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "12:18",
+  "id": "2712_esmeraldas",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "ESMERALDAS",
+  "titulo": "Homem de 26 anos é encontrado morto em cisterna em Esmeraldas; suspeito é preso",
+  "titulo_orig": "Homem é morto a pauladas e jogado em cisterna de 10 metros de profundidade em Esmeraldas-MG; suspeito é preso",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/homem-e-morto-a-pauladas-e-jogado-em-cisterna-de-10-metros-de-profundidade-em-esmeraldas-mg-suspeito-e-preso/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
