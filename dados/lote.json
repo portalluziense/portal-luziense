@@ -1,46 +1,46 @@
 [
  {
-  "id": "2712_mpox",
+  "id": "2712_dodo",
   "bloco": "rmbh",
   "portal": "luziense",
-  "ed": "BELO HORIZONTE",
+  "ed": "PAMPULHA",
   "prio": 3,
-  "fonte": "Prefeitura de Belo Horizonte",
-  "titulo": "BH retoma vacinação contra a mpox nesta segunda (28); veja quem pode tomar a dose",
-  "titulo_orig": "PBH recebe doses da vacina contra mpox e inicia imunização para grupos prioritários na próxima segunda-feira (28)",
-  "link": "https://prefeitura.pbh.gov.br/noticias/pbh-recebe-doses-da-vacina-contra-mpox-e-inicia-imunizacao-para-grupos-prioritarios-na",
-  "credito_foto": "Mario Sousa/SES/Divulgação",
-  "foto": "fotos/2712_mpox.jpg",
+  "fonte": "O Tempo",
+  "titulo": "Dodô vai fazer 90 anos e reúne 85 pessoas da família para fotos na Pampulha, em BH",
+  "titulo_orig": "Família de 85 pessoas celebra, na Pampulha, 90 anos de senhora com 23 bisnetos: 'Amor é tudo'",
+  "link": "https://www.otempo.com.br/cidades/2026/12/26/familia-de-85-pessoas-celebra-na-pampulha-90-anos-de-senhora-com-23-bisnetos-amor-e-tudo",
+  "credito_foto": "Alex de Jesus/O Tempo",
+  "foto": "fotos/2712_dodo.jpg",
   "assunto": [
-   0.2,
-   0.17,
-   0.71,
+   0.19,
+   0.14,
+   0.66,
    0.62
   ],
-  "legenda": "💉 A vacina contra a mpox volta a ser aplicada em BH nesta segunda-feira (28), mas ainda não é para todo mundo. A Prefeitura de Belo Horizonte recebeu 83 frascos do Ministério da Saúde.\n\nNesta primeira etapa, a dose é só para pessoas com HIV/Aids e CD4 abaixo de 200. A partir de 4 de janeiro, começa a repescagem da segunda dose para quem está com o esquema incompleto.\n\nA partir de 7 de janeiro, entram todas as pessoas com HIV/Aids, quem usa PrEP e técnicos de laboratório que lidam com amostras de mpox.\n\n📍 As doses são só para quem mora em BH ou faz tratamento de saúde na capital. Quem é de Santa Luzia e se trata em BH, portanto, pode ser atendido, se estiver em um dos grupos. A aplicação é em 5 unidades e vai até acabar o estoque.\n\nTeve contato com alguém com suspeita de mpox? A orientação é procurar um centro de saúde.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #Vacina #Saúde\n\nFonte da foto: Mario Sousa/SES/Divulgação\nFonte da matéria: Prefeitura de Belo Horizonte\n",
-  "foco": "-382.0px 0.0px",
+  "legenda": "💙 85 pessoas da mesma família, todas de camisa igual, na beira da Lagoa da Pampulha. O motivo da festa tem nome e apelido: Donoura da Costa Teixeira, a Dodô, que vai completar 90 anos em 4 de maio.\n\nO encontro foi neste sábado (26), em BH. Vieram os 8 filhos, 22 netos, 23 bisnetos, genros e noras. Teve parente de várias cidades de Minas e de São Paulo. As fotos vão enfeitar a festa de aniversário, no ano que vem.\n\nDodô nasceu em Maravilhas, no Centro-Oeste de Minas, e hoje mora no bairro Santa Mônica, na região de Venda Nova. Nem o calor de mais de 30°C tirou o bom humor dela. \"São 90 anos muito bem aproveitados\", disse ao jornal O Tempo.\n\nE a família não para de crescer: vem aí um tataraneto. 👶\n\nE na sua família, quem é a pessoa que junta todo mundo? Conta pra gente nos comentários.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #VendaNova #Pampulha #Família\n\nFonte da foto: Alex de Jesus/O Tempo\nFonte da matéria: O Tempo",
+  "foco": "-321.0px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-27/2712_mpox.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-27/2712_mpox.jpg"
+  "arte": "artes/2026-12-27/2712_dodo.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-27/2712_dodo.jpg"
  },
  {
-  "id": "2712_caes",
+  "id": "2712_esmeraldas",
   "bloco": "rmbh",
   "portal": "luziense",
-  "ed": "VESPASIANO",
-  "prio": 2,
+  "ed": "ESMERALDAS",
+  "prio": 3,
   "so_site": true,
-  "fonte": "Caderno de Notícias",
-  "titulo": "Cachorros escapam do calorão dormindo no chão de uma farmácia em Vespasiano",
-  "titulo_orig": "Cachorrinhos encontram refúgio do calor e dormem tranquilamente no chão de farmácia em Vespasiano",
-  "link": "https://cadernodenoticias.com.br/noticias/cachorrinhos-encontram-refugio-do-calor-e-dormem-tranquilamente-no-chao-de-farmacia-em-vespasiano/",
-  "foto": "fotos/2712_caes.jpg",
+  "fonte": "Rádio Itatiaia",
+  "titulo": "Homem de 26 anos é encontrado morto em cisterna em Esmeraldas; suspeito é preso",
+  "titulo_orig": "Homem é morto a pauladas e jogado em cisterna de 10 metros de profundidade em Esmeraldas-MG; suspeito é preso",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/homem-e-morto-a-pauladas-e-jogado-em-cisterna-de-10-metros-de-profundidade-em-esmeraldas-mg-suspeito-e-preso/",
+  "foto": "fotos/2712_esmeraldas.jpg",
   "assunto": [
-   0.09,
-   0.09,
-   0.8,
-   0.91
+   0.2,
+   0.05,
+   0.95,
+   0.9
   ]
  }
 ]
