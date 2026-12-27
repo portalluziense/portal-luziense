@@ -1,19 +1,6 @@
 [
  {
   "bloco": "rmbh",
-  "fonte": "PIRANOT",
-  "titulo": "Como votou a EM de Santa Luzia, em Trairão (PA) – 2º turno 2026 por seção",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qdnVub04zOGYzVTlSQ0U2VW00Zzlzbl85OTJRNlRBTFB1bjhBVVJ0T3Mycmx1V0hWSWhUd2xsMmlaejh3Sm9HcnBXQUYyTGV2MUxRNG5VcERyRmo5VTZxQktoZEhCN2YwWUtKWXlUejFCaFppQ19CeURaNGs?oc=5",
-  "ts": 1798356351,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 0,
-  "hora": "27/12 04:25"
- },
- {
-  "bloco": "rmbh",
   "fonte": "G1",
   "titulo": "Previsão do tempo hoje para Taquaraçu de Minas (MG): Dia ensolarado, com nevoeiro ao amanhecer; as nuvens aumentam à noite",
   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNWTB3OTRBQTdFNmYyZHZqQzN3VGhZcHVpcnY2SDRwWlRHTGp6a09fVE9URmpOdGJzTk1VNjdaZldFUVVzdFVpZmpuaTk5ZjUwcVpDMFMtLWNxZVpMSXpuY091YWxiVjZPMjR4b2UxamNweVoyU0ZVVmMwRUpVcnZSRlJKRzF3Rk5IVGVkd0tRSUJDVW9mRS1WQk5XeC00WlZ5cVQzV0k5a1dpbUNaZ3Y3OFlid0hEVHg1RU1qaG95ZjNaeDBGSjRFZHYtSEpKa25BZlRBdEJZMVFKM0c3a0laVXFaSzAwYlFDUlV6ZEF1TlZlYktuNFVYaU82TnM5ZUNxV1R1Qm5QUmU1YjZOM1kxZmZxX1ZWSjBMS0xhVEVfWERReGvSAbICQVVfeXFMTl81QVZHWDJST2NaOFl1TU9MTnFvMjVlbkQxTERuZUZzQ2FLR3BiNmVWa0JoS0tod3FFaVllZm5EdTAybHZpOU1aS185N1V6SjBSQWxhTjFJeTZfZ0x5dDY3bnNNT3Z0T1d0R3R0WU1hZHR2WTFnWXR2eXZfMXhEdW1KOVJ6RV9ERnVHQVNtbE1uOV9vcEs3ZlZsRjJCOUZyd2pvYlJjZkp2RFNqOHduWVduUC1sZGRLQldQYjJCWU9HOUppR0p0ZVR3NHBaRGQwdklteEFjRlZTUGxuNHZocGlOWWhGcWtQV08zSnV4Q3VVV0JUMS1sbER5SC1nX0tockp1ZVlwaEJmRTNnRE1lVDV3ak54Q3dyTjFLSXRNbXUyTG5oWTZWdW1XN09aNjItS3pB?oc=5",
@@ -22,21 +9,8 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 1,
+  "n": 0,
   "hora": "27/12 01:52"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Conexão 424",
-  "titulo": "Tremor de terra de magnitude 1,6 é registrado em Santa Luzia",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV2lDZDFFVDRnZURBdS1odDhVNndHWXppaUhoR0REWnZQVWxIZjdPOHQ3UW9WREd6cGhwQTZHeUN0R21BSUNZeElnSVc0TzdoamFNMXBKcVBYcHJQT0J3WS1aemtIcExVOWFlUzE3MU5zcnI0VGZlWTdnMDh4cndabC1ZdnFBd1dPUWh5X1dpYUU5M2xrVHNuVzA2dXRvcUQwdm5PTQ?oc=5",
-  "ts": 1798341132,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 2,
-  "hora": "27/12 00:12"
  },
  {
   "bloco": "rmbh",
@@ -48,21 +22,8 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 1,
   "hora": "26/12 17:44"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Volcano Discovery",
-  "titulo": "Sismo muito fraco de magnitude 1.6 - Santa Luzia, 9.5 km a leste de Lagoa Santa, Lagoa Santa, Minas Gerais, Brasil em 26 dez 2026 às 17:09 (GMT -3)",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOanJLbmtxYUtzWElfOUNMWUdzNHdBemxLR0ZWMjlfc2pzdk9hejQtNk83aERQVFQxblVPcFduSXB5aHpPcE5hQ29IaExFUlJUdzRlelVIcHF5MTBzaVZ2Zk52SjNwdC0yMUNidjB5WnZpODBkeHo1U2JwZmlDQXd5Q3kzbFJUcjBvTS00N0FCS21VdnlRQzFCQ0E5RWpjTGtNb3JYdDZEMEVvNkQ2NFJ0ODRWUFlBTWExSmoxY3h5aDFjYWxkRnpUNUNZNTFrdw?oc=5",
-  "ts": 1798315740,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 4,
-  "hora": "26/12 17:09"
  },
  {
   "bloco": "rmbh",
@@ -74,7 +35,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 2,
   "hora": "26/12 16:17"
  },
  {
@@ -87,7 +48,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 6,
+  "n": 3,
   "hora": "26/12 11:01"
  }
 ]

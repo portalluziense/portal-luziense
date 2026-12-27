@@ -1,26 +1,27 @@
 [
  {
-  "id": "2712_tremor",
+  "id": "2712_prazoluz",
   "bloco": "rmbh",
   "portal": "luziense",
-  "ed": "SANTA LUZIA",
-  "fonte": "VolcanoDiscovery",
+  "ed": "CORREÇÃO",
+  "fonte": "Aneel e Agência iNFRA",
   "concorrente": false,
-  "link": "https://www.volcanodiscovery.com/pt/sismos/informacao-sismo/23888579/mag1quake-Dec-26-2026-Brazil-81-km-A-Leste-De-Lagoa-SantaMG.html",
-  "titulo_orig": "Sismo muito fraco de magnitude 1.6 - Santa Luzia",
-  "foto": "fotos/2712_tremor.jpg",
+  "link": "https://agenciainfra.com/blog/aneel-estende-ate-abril-prazo-de-regularizacao-na-tarifa-social/",
+  "titulo_orig": "ANEEL estende até abril prazo de regularização na tarifa social",
+  "foto": "fotos/2712_prazoluz.jpg",
+  "credito_foto": "Marcello Casal Jr./Agência Brasil",
   "assunto": [
-   0.255,
-   0.3,
-   0.73,
-   0.62
+   0.33,
+   0.05,
+   0.8,
+   0.55
   ],
-  "titulo": "Tremor de terra de magnitude 1,6 é registrado em Santa Luzia; não há relato de danos",
-  "legenda": "🌎 A terra tremeu em Santa Luzia, mas o abalo foi fraco demais para ser sentido, segundo o monitoramento.\n\nUm tremor de magnitude 1,6 foi registrado neste sábado (26), às 17h09. O epicentro fica no norte do município, a cerca de 15 km do Centro e a 10 km de Lagoa Santa.\n\nOs dados são da rede brasileira de monitoramento e foram divulgados pelo site internacional VolcanoDiscovery. Cinco estações captaram o abalo. Até a publicação, o site não tinha nenhum relato de quem sentiu o tremor.\n\nA profundidade não foi calculada, e os dados não dizem o que causou o abalo. Tremores pequenos assim são comuns em Minas, o estado com mais registros no país, segundo o Centro de Sismologia da USP.\n\n🏠 Notou rachadura nova em casa? Ligue para a Defesa Civil: 199.\n\nE você, sentiu alguma coisa ontem à tarde? Conta pra gente em qual bairro.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #TremorDeTerra #GrandeBH\n\nFonte da foto: Iepha-MG (arquivo, Centro Histórico de Santa Luzia)\nFonte da matéria: VolcanoDiscovery, com dados da rede sismográfica brasileira",
+  "titulo": "Desconto na luz: prazo para acertar o cadastro vai até 30 de abril, e não quinta (31)",
+  "legenda": "⚠️ CORREÇÃO: quem recebe desconto na conta de luz pela Tarifa Social tem mais tempo para acertar o cadastro. O prazo vai até 30 de abril de 2027.\n\nNeste sábado (26), o Portal Luziense informou que a data final era 31 de dezembro. Estava errado: a Agência Nacional de Energia Elétrica (Aneel) já tinha prorrogado o prazo em 1º de dezembro. Pedimos desculpas aos leitores.\n\n💡 O que conferir na sua conta:\n• O nome na fatura deve ser o de alguém da família inscrita no CadÚnico ou de quem recebe o BPC.\n• O endereço precisa ser o mesmo do cadastro social.\n\nPara trocar o nome na conta, procure a Cemig. Para atualizar o CadÚnico, procure o CRAS. Em Minas, a Cemig contou 190,7 mil famílias com pendências no começo do mês.\n\nA Tarifa Social zera a tarifa de energia dos primeiros 80 kWh do mês.\n\n📲 Mande para quem viu a data antiga.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #TarifaSocial #ContaDeLuz\n\nFonte da foto: Marcello Casal Jr./Agência Brasil\nFonte da matéria: Aneel, Agência iNFRA e Cemig",
+  "foco": "-734.6px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-27/2712_tremor.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-27/2712_tremor.jpg",
-  "foco": "-459.8px 0.0px"
+  "arte": "artes/2026-12-27/2712_prazoluz.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-27/2712_prazoluz.jpg"
  }
 ]
