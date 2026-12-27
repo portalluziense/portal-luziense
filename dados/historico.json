@@ -2162,5 +2162,19 @@
   "fonte": "IBGE",
   "arte": "artes/2026-12-26/2612_confins.jpg",
   "media_id": "18221988619360079"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "22:15",
+  "id": "2612_bebebetim",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BETIM",
+  "titulo": "PMs salvam bebê de 17 dias que engasgou e ficou sem respirar em Betim, na Grande BH",
+  "titulo_orig": "Policiais militares socorrem bebê de 17 dias engasgado em Betim",
+  "link": "https://www.em.com.br/gerais/2026/12/7559916-policiais-militares-socorrem-bebe-de-17-dias-engasgado-em-betim.html",
+  "fonte": "Estado de Minas",
+  "arte": "artes/2026-12-26/2612_bebebetim.jpg",
+  "media_id": "18142060135628850"
  }
 ]
