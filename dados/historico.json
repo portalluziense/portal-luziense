@@ -2484,5 +2484,33 @@
   "fonte": "g1 / O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "18:17",
+  "id": "2712_lapa",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "S. JOSÉ DA LAPA",
+  "titulo": "São José da Lapa já se chamou Carrancas; nome veio das \"caras feias\" da pedreira",
+  "titulo_orig": "São José da Lapa já se chamou Carrancas — e o santo apareceu na pedreira",
+  "link": "https://pordentrodetudo.com.br/sao-jose-da-lapa-ja-se-chamou-carrancas-santo-na-pedreira/",
+  "fonte": "IBGE",
+  "arte": "artes/2026-12-27/2712_lapa.jpg",
+  "media_id": "18103352168440127"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "18:17",
+  "id": "2712_hippie",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Com calorão, visitantes da Feira Hippie, em BH, recorrem a chapéu, leque e picolé",
+  "titulo_orig": "Onda de calor: visitantes apostam em água, leques e picolés na Feira Hippie",
+  "link": "https://www.em.com.br/gerais/2026/12/7560093-onda-de-calor-visitantes-apostam-em-agua-leques-e-picoles-na-feira-hippie.html",
+  "fonte": "Estado de Minas",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
