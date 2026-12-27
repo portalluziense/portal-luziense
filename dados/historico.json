@@ -2232,5 +2232,33 @@
   "fonte": "VolcanoDiscovery",
   "arte": "artes/2026-12-27/2712_tremor.jpg",
   "media_id": "18130638010898606"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "07:18",
+  "id": "2712_prazoluz",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "CORREÇÃO",
+  "titulo": "Desconto na luz: prazo para acertar o cadastro vai até 30 de abril, e não quinta (31)",
+  "titulo_orig": "ANEEL estende até abril prazo de regularização na tarifa social",
+  "link": "https://agenciainfra.com/blog/aneel-estende-ate-abril-prazo-de-regularizacao-na-tarifa-social/",
+  "fonte": "Aneel e Agência iNFRA",
+  "arte": "artes/2026-12-27/2712_prazoluz.jpg",
+  "media_id": "18108774911653560"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "07:20",
+  "id": "2712_domingobh",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Feira Hippie vai até as 15h hoje; veja o que fazer em BH no último domingo do ano",
+  "titulo_orig": "O que fazer em BH no último domingo de 2026? Confira a programação",
+  "link": "https://soubh.uai.com.br/noticias/cultura/o-que-fazer-em-bh-no-ultimo-domingo-de-2026-confira-a-programacao/",
+  "fonte": "SouBH",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
