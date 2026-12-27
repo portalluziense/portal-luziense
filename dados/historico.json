@@ -2526,5 +2526,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-27/2712_palmital.jpg",
   "media_id": "18186886594429863"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "19:37",
+  "id": "2712_flula",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "LAGOA SANTA",
+  "titulo": "Fluminense de Lagoa Santa goleia por 4 a 0 e vai à final da Chave Minas",
+  "titulo_orig": "Fluminense goleia Estrela Mirim e vai à final da Chave Minas da Copa Itatiaia Gerdau",
+  "link": "https://www.itatiaia.com.br/esportes/copaitatiaia/fluminense-goleia-estrela-mirim-e-vai-a-final-da-chave-minas-da-copa-itatiaia-gerdau/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-27/2712_flula.jpg",
+  "media_id": "18142140043642740"
  }
 ]
