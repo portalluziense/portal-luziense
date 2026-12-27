@@ -2372,5 +2372,33 @@
   "fonte": "Copasa",
   "arte": "artes/2026-12-27/2712_pipa.jpg",
   "media_id": "18460793875122917"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "14:15",
+  "id": "2712_final",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Copa Itatiaia: Cruzeirinho vence nos pênaltis na Frimisa e vai à final da chave",
+  "titulo_orig": "Nos pênaltis, Cruzeirinho bate Novo Cristina e é finalista da Chave Minas da Copa Itatiaia Gerdau",
+  "link": "https://www.itatiaia.com.br/esportes/copaitatiaia/nos-penaltis-cruzeirinho-bate-novo-cristina-e-e-finalista-da-chave-minas-da-copa-itatiaia-gerdau/",
+  "fonte": "Itatiaia",
+  "arte": "artes/2026-12-27/2712_final.jpg",
+  "media_id": "17892309111625052"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "14:15",
+  "id": "2712_fire",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Evento cristão gratuito reúne mais de 6,5 mil na Praça da Liberdade, em BH",
+  "titulo_orig": "Evento cristão reúne mais de 6,5 mil pessoas na Praça da Liberdade, em BH",
+  "link": "https://rede98.com.br/noticias/bh-regiao/evento-cristao-reune-mais-de-65-mil-pessoas-na-praca-da-liberdade-em-bh/",
+  "fonte": "Rede 98",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
