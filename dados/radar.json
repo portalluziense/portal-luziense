@@ -27,6 +27,19 @@
  },
  {
   "bloco": "rmbh",
+  "fonte": "Volcano Discovery",
+  "titulo": "Sismo muito fraco de magnitude 1.6 - Santa Luzia, 9.5 km a leste de Lagoa Santa, Lagoa Santa, Minas Gerais, Brasil em 26 dez 2026 às 17:09 (GMT -3)",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOanJLbmtxYUtzWElfOUNMWUdzNHdBemxLR0ZWMjlfc2pzdk9hejQtNk83aERQVFQxblVPcFduSXB5aHpPcE5hQ29IaExFUlJUdzRlelVIcHF5MTBzaVZ2Zk52SjNwdC0yMUNidjB5WnZpODBkeHo1U2JwZmlDQXd5Q3kzbFJUcjBvTS00N0FCS21VdnlRQzFCQ0E5RWpjTGtNb3JYdDZEMEVvNkQ2NFJ0ODRWUFlBTWExSmoxY3h5aDFjYWxkRnpUNUNZNTFrdw?oc=5",
+  "ts": 1798315740,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 2,
+  "hora": "26/12 17:09"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Por Dentro de Tudo",
   "titulo": "Trailer pega fogo na Avenida Brasília e mobiliza bombeiros na noite de Natal em Santa Luzia",
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONi1abnJiVkg1VWZZQkhFRlMtaGEwaFN4bmFBWVhMdm1qbkZoUjJCOHZkcGlaaE9BTTZ3bTNjUHVVLUV6WjZkTUUyaEpRM0ZxdzNGbGpDS1hvNVY2S01JUzBXNmQwbF9CM1NnRWNBT19ySVA2bzBnS2pBZnZIWmVkdmdMdDNFSGg5LUN3TXB6ejlTWWFkNlI3d3QtbGlBWkpjLU80Qnlvcy1vNXpMN2Z1RG9YUFc0N1NrQlFYSGJ1QlY?oc=5",
@@ -35,7 +48,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 2,
+  "n": 3,
   "hora": "26/12 16:17"
  },
  {
@@ -48,7 +61,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 3,
+  "n": 4,
   "hora": "26/12 15:34"
  },
  {
@@ -61,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 5,
   "hora": "26/12 11:01"
  },
  {
@@ -74,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 6,
   "hora": "26/12 01:50"
  },
  {
@@ -87,11 +100,11 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 6,
+  "n": 7,
   "hora": "26/12 00:12"
  },
  {
-  "bloco": "comercio",
+  "bloco": "rmbh",
   "fonte": "PIRANOT",
   "titulo": "Como votou a EMEIF. Santa Luzia III, em Acará (PA) – 2º turno 2026 por seção",
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jajE3dzFLSlZPcjhSUXc4TVVLd3R2TFRzSkJpS0tGMS1CSHhoUHMtOWxudTVWdWxmS1BFZ1dma19QenVlNENlMERVbzIxc2JfeXNmS0M3eS02Y3ZEVlJnbENWQlUtT0NkbEVoSkdBQnRCSW5tNWZXMFJJUlRKek0?oc=5",
@@ -100,7 +113,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 7,
+  "n": 8,
   "hora": "25/12 23:13"
  },
  {
@@ -113,7 +126,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 8,
+  "n": 9,
   "hora": "25/12 22:54"
  }
 ]
