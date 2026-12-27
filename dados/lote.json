@@ -1,27 +1,27 @@
 [
  {
-  "id": "2712_prazoluz",
+  "id": "2712_inss",
   "bloco": "rmbh",
   "portal": "luziense",
-  "ed": "CORREÇÃO",
-  "fonte": "Aneel e Agência iNFRA",
+  "ed": "SERVIÇO",
+  "fonte": "O Tempo e Agência Brasil",
   "concorrente": false,
-  "link": "https://agenciainfra.com/blog/aneel-estende-ate-abril-prazo-de-regularizacao-na-tarifa-social/",
-  "titulo_orig": "ANEEL estende até abril prazo de regularização na tarifa social",
-  "foto": "fotos/2712_prazoluz.jpg",
-  "credito_foto": "Marcello Casal Jr./Agência Brasil",
+  "link": "https://www.otempo.com.br/content/gruposada/sempreeditora/otempo/editorias/economia/2026/12/26/inss-vai-cobrar-biometria-no-auxilio-doenca-e-no-salario-maternidade-em-2027-mas-um.html",
+  "titulo_orig": "INSS vai cobrar biometria no auxílio-doença e no salário-maternidade em 2027, mas um documento antigo ainda serve",
+  "foto": "fotos/2712_inss.jpg",
+  "credito_foto": "Marcello Casal Jr./Arquivo Agência Brasil",
   "assunto": [
    0.33,
-   0.05,
-   0.8,
-   0.55
+   0.04,
+   0.72,
+   0.62
   ],
-  "titulo": "Desconto na luz: prazo para acertar o cadastro vai até 30 de abril, e não quinta (31)",
-  "legenda": "⚠️ CORREÇÃO: quem recebe desconto na conta de luz pela Tarifa Social tem mais tempo para acertar o cadastro. O prazo vai até 30 de abril de 2027.\n\nNeste sábado (26), o Portal Luziense informou que a data final era 31 de dezembro. Estava errado: a Agência Nacional de Energia Elétrica (Aneel) já tinha prorrogado o prazo em 1º de dezembro. Pedimos desculpas aos leitores.\n\n💡 O que conferir na sua conta:\n• O nome na fatura deve ser o de alguém da família inscrita no CadÚnico ou de quem recebe o BPC.\n• O endereço precisa ser o mesmo do cadastro social.\n\nPara trocar o nome na conta, procure a Cemig. Para atualizar o CadÚnico, procure o CRAS. Em Minas, a Cemig contou 190,7 mil famílias com pendências no começo do mês.\n\nA Tarifa Social zera a tarifa de energia dos primeiros 80 kWh do mês.\n\n📲 Mande para quem viu a data antiga.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #TarifaSocial #ContaDeLuz\n\nFonte da foto: Marcello Casal Jr./Agência Brasil\nFonte da matéria: Aneel, Agência iNFRA e Cemig",
-  "foco": "-734.6px 0.0px",
+  "titulo": "INSS: quem pedir auxílio-doença a partir de sexta (1º) vai precisar de biometria",
+  "legenda": "👆 Vai pedir auxílio-doença, salário-maternidade ou pensão por morte? A partir de sexta-feira, 1º de janeiro, o INSS passa a exigir biometria também nesses 3 benefícios.\n\nHoje, quem faz esses pedidos está liberado da regra. A dispensa acaba na quinta (31). Para aposentadoria e outros benefícios, a biometria já é cobrada desde novembro de 2025.\n\n✅ Pode ficar tranquilo quem já tem as digitais registradas até 31 de dezembro na CNH, no título de eleitor ou no passaporte. Esse cadastro vale até o fim de 2027.\n\n📄 Não tem nenhum deles? O caminho é tirar a nova Carteira de Identidade Nacional. A primeira via em papel é de graça e o agendamento começa em gov.br/identidade.\n\nQuem já recebe benefício não terá o pagamento cortado na virada do ano. Pessoas com mais de 80 anos estão entre as dispensadas.\n\n⚠️ Cuidado com golpe: o INSS não coleta biometria por telefone, mensagem nem visita. Dúvidas, ligue 135.\n\n📲 Mande para quem está de licença ou esperando bebê.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #INSS #Biometria\n\nFonte da foto: Marcello Casal Jr./Arquivo Agência Brasil\nFonte da matéria: O Tempo, InvestNews e Agência Brasil",
+  "foco": "-644.6px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-27/2712_prazoluz.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-27/2712_prazoluz.jpg"
+  "arte": "artes/2026-12-27/2712_inss.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-27/2712_inss.jpg"
  }
 ]

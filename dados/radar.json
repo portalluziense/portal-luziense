@@ -1,5 +1,18 @@
 [
  {
+  "bloco": "comercio",
+  "fonte": "PIRANOT",
+  "titulo": "Como votou a EM de Santa Luzia, em Trairão (PA) – 2º turno 2026 por seção",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qdnVub04zOGYzVTlSQ0U2VW00Zzlzbl85OTJRNlRBTFB1bjhBVVJ0T3Mycmx1V0hWSWhUd2xsMmlaejh3Sm9HcnBXQUYyTGV2MUxRNG5VcERyRmo5VTZxQktoZEhCN2YwWUtKWXlUejFCaFppQ19CeURaNGs?oc=5",
+  "ts": 1798356351,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "27/12 04:25"
+ },
+ {
   "bloco": "rmbh",
   "fonte": "G1",
   "titulo": "Previsão do tempo hoje para Taquaraçu de Minas (MG): Dia ensolarado, com nevoeiro ao amanhecer; as nuvens aumentam à noite",
@@ -9,7 +22,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 0,
+  "n": 1,
   "hora": "27/12 01:52"
  },
  {
@@ -22,7 +35,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 1,
+  "n": 2,
   "hora": "26/12 17:44"
  },
  {
@@ -35,7 +48,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 2,
+  "n": 3,
   "hora": "26/12 16:17"
  },
  {
@@ -48,7 +61,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 4,
   "hora": "26/12 11:01"
  }
 ]

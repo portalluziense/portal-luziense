@@ -66,5 +66,34 @@
   "ed": "NOVA CONQUISTA",
   "legenda": "⚠️ Uma erosão abriu uma cratera na Rua Geraldo Teixeira, no bairro Nova Conquista, em Santa Luzia, bem em frente ao posto de saúde.\n\nUm vídeo enviado por um morador mostra a terra cedendo, entulho espalhado e um poste de madeira perto do buraco. Ele teme um acidente e pede solução rápida para o trecho.\n\nO espaço está aberto para a Prefeitura de Santa Luzia informar o que será feito.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #NovaConquista\n\nFonte da foto: Reprodução\nFonte da matéria: Por Dentro de Tudo",
   "motivo_aguardando": "Item 13 do REGRAS: cobra a Prefeitura. Arte ainda não gerada (buscar a foto no link). Aguardando aprovação do dono."
+ },
+ {
+  "id": "2712_semagua",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "fonte": "g1 / Jornal Nacional",
+  "concorrente": false,
+  "prio": 1,
+  "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/26/em-minas-gerais-calor-forte-agrava-os-efeitos-da-falta-dagua.ghtml",
+  "titulo_orig": "Em Minas Gerais, calor forte agrava os efeitos da falta d'água",
+  "foto": "fotos/2712_semagua.jpg",
+  "credito_foto": "Jornal Nacional/Reprodução",
+  "assunto": [
+   0.25,
+   0.3,
+   0.6,
+   0.68
+  ],
+  "titulo": "Morador de Santa Luzia relata 8 dias sem água e Natal sem festa ao Jornal Nacional",
+  "legenda": "🚰 Natal sem festa e com a pia cheia de vasilhas. Foi assim na casa do motorista Elizeu Adriano Rosa, em Santa Luzia, segundo reportagem exibida pelo Jornal Nacional neste sábado (26).\n\nEle contou que passou 8 dias sem água. Quando voltou a pingar, de madrugada, conseguiu encher meia dúzia de baldes, que dividiu com 3 inquilinos.\n\nNo mesmo bairro, a aposentada Rita Mineira dos Santos, de 95 anos, que mora com 2 filhos, um deles cadeirante, também relatou a falta de água. A reportagem não informou o nome do bairro.\n\nA Copasa disse que mantém a produção de água tratada na capacidade máxima, com equipes reforçadas, e que intensificou as manobras para levar água às áreas mais críticas.\n\n💬 Falta água na sua rua? Conte o bairro nos comentários ou denuncie em portalluziense.com.br.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #FaltaDeAgua #Copasa\n\nFonte da foto: Jornal Nacional/Reprodução\nFonte da matéria: g1 e Jornal Nacional",
+  "foco": "-718.4px -297.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-27/2712_semagua.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-27/2712_semagua.jpg",
+  "zoom": 122,
+  "aguardando_aprovacao_dono": true,
+  "motivo_aguardando": "Item 13 do REGRAS: morador cobra a Copasa (reportagem do Jornal Nacional de 26/12). Arte e legenda prontas, com a resposta da Copasa. Aguardando aprovacao do dono."
  }
 ]
