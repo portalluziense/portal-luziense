@@ -2400,5 +2400,19 @@
   "fonte": "Rede 98",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "15:16",
+  "id": "2712_taxistas",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Taxistas reclamam de movimento fraco na rodoviária de BH na volta do feriadão",
+  "titulo_orig": "Taxistas se queixam de movimento fraco na rodoviária de BH neste domingo (27)",
+  "link": "https://www.otempo.com.br/cidades/2026/12/27/taxistas-se-queixam-de-movimento-fraco-na-rodoviaria-de-bh-neste-domingo-27",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-27/2712_taxistas.jpg",
+  "media_id": "18675767470041602"
  }
 ]
