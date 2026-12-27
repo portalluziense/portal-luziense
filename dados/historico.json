@@ -2512,5 +2512,19 @@
   "fonte": "Estado de Minas",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "19:21",
+  "id": "2712_palmital",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "PALMITAL",
+  "titulo": "Homem de 37 anos é morto a tiros na Rua Adair Paiva, no Palmital; autor fugiu",
+  "titulo_orig": "Homem de 37 anos é morto a tiros em plena luz do dia em Santa Luzia, na Grande BH",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/homem-de-37-anos-e-morto-a-tiros-em-plena-luz-do-dia-em-santa-luzia-na-grande-bh/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-27/2712_palmital.jpg",
+  "media_id": "18186886594429863"
  }
 ]
