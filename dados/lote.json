@@ -70,5 +70,29 @@
   "balao_ok": true,
   "arte": "artes/2026-12-26/esporte_cidade.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/esporte_cidade.jpg"
+ },
+ {
+  "id": "caminhao_nsg",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "N. S. DAS GRAÇAS",
+  "titulo": "Caminhão da limpeza urbana cai em buraco no bairro Nossa Senhora das Graças",
+  "titulo_orig": "Caminhão da limpeza urbana cai em buraco no bairro Nossa Senhora das Graças",
+  "link": "",
+  "fonte": "Portal Luziense",
+  "foto": "fotos/caminhao_nsg.jpg",
+  "assunto": [
+   0.14,
+   0.175,
+   1,
+   0.55
+  ],
+  "pedido_israel": true,
+  "foco": "0.0px -226.3px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-26/caminhao_nsg.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-26/caminhao_nsg.jpg",
+  "legenda": "🚨 Caminhão da limpeza urbana cai em buraco em Santa Luzia! A roda de trás do veículo afundou no asfalto na noite deste sábado (26), na Rua Lafontaine Gonçalves, no bairro Nossa Senhora das Graças.\n\nAs imagens mostram o caminhão inclinado, ainda com a carga de lixo, e o asfalto todo rachado em volta.\n\n💧 Uma possibilidade é que uma adutora da Copasa tenha se rompido na região e cedido o solo. Essa informação ainda não foi confirmada.\n\nAté o fechamento desta matéria, não havia informação se o caminhão já tinha sido retirado do local.\n\n⚠️ Se for passar pela rua, vá com atenção.\n\nMais informações a qualquer momento no Portal Luziense.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #NossaSenhoraDasGraças\n\nFonte da foto: Enviada ao Portal Luziense\nFonte da matéria: Portal Luziense"
  }
 ]
