@@ -13,6 +13,19 @@
   "hora": "27/12 11:15"
  },
  {
+  "bloco": "comercio",
+  "fonte": "O Amarense – Jornal",
+  "titulo": "Amares: Ferreiros encerra festas de Santa Luzia com Encontro de Concertinas",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcTN2cVNVcVpNRkZ4RnQ1MTZoczFDZ3k4Wnh4WXFOeWlrRkRubXI5cmFqUDJaR3VacVZxVXV1cWtOV0pndDJhb25rNXFyUEM1WEZpRThRbDQ4LXhhbDBjemo2ekZPZUwtVmQwTFFZU1hJRk5CbEVTTUkyc25aaXJkRU9xb294ZVpBeTZscUdtLWN6eDFOV29kNUgxVms?oc=5",
+  "ts": 1798365360,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 1,
+  "hora": "27/12 06:56"
+ },
+ {
   "bloco": "rmbh",
   "fonte": "PIRANOT",
   "titulo": "Como votou a EM de Santa Luzia, em Trairão (PA) – 2º turno 2026 por seção",
@@ -22,7 +35,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 1,
+  "n": 2,
   "hora": "27/12 04:25"
  },
  {
@@ -35,7 +48,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 2,
+  "n": 3,
   "hora": "27/12 01:49"
  },
  {
@@ -48,7 +61,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 4,
   "hora": "26/12 17:44"
  },
  {
@@ -61,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 5,
   "hora": "26/12 16:17"
  }
 ]
