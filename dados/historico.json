@@ -2148,5 +2148,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-26/2612_natalidolo.jpg",
   "media_id": "17919217692591860"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "21:31",
+  "id": "2612_confins",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "CONFINS",
+  "titulo": "Por que Confins tem esse nome? Lugar ficava no limite das fazendas, segundo o IBGE",
+  "titulo_orig": "Por que Confins se chama Confins? Era o fim do mundo das fazendas",
+  "link": "https://pordentrodetudo.com.br/por-que-confins-se-chama-confins-fim-das-fazendas/",
+  "fonte": "IBGE",
+  "arte": "artes/2026-12-26/2612_confins.jpg",
+  "media_id": "18221988619360079"
  }
 ]
