@@ -2834,5 +2834,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-28/2812_prfnatal.jpg",
   "media_id": "18108663926649842"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "13:46",
+  "id": "2812_cnh",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "MINAS GERAIS",
+  "titulo": "Detran-MG suspendeu 13.454 carteiras em 2026; uma única infração pode bastar",
+  "titulo_orig": "Detran-MG aplica mais de 13 mil suspensões de CNH em 2026",
+  "link": "https://www.vrum.com.br/aceleradas/2026/12/7560314-exclusivo-detran-mg-aplica-mais-de-13-mil-suspensoes-de-cnh-em-2026-um-em-cada-quatro-punidos-mora-em-bh.html",
+  "fonte": "Vrum",
+  "arte": "artes/2026-12-28/2812_cnh.jpg",
+  "media_id": "18348269215272471"
  }
 ]
