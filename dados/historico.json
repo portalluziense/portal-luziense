@@ -2736,5 +2736,19 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "11:18",
+  "id": "2812_afoga",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "MINAS GERAIS",
+  "titulo": "Minas tem 23 mortes por afogamento em 4 dias; sábado (26) teve 12, dizem bombeiros",
+  "titulo_orig": "Minas Gerais registra 23 mortes por afogamento durante o feriado de Natal | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/minas-gerais-registra-23-mortes-por-afogamento-durante-o-feriado-de-natal/",
+  "fonte": "Itatiaia e Corpo de Bombeiros",
+  "arte": "artes/2026-12-28/2812_afoga.jpg",
+  "media_id": "18668231611048178"
  }
 ]
