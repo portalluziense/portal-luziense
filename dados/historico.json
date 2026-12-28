@@ -2652,5 +2652,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "08:15",
+  "id": "2812_calor",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Santa Luzia segue em alerta vermelho até terça (29); hoje o calor pode chegar a 36°C",
+  "titulo_orig": "Onda de calor em 90% de Minas Gerais; Grande BH pode chegar a 37°C",
+  "link": "https://www.em.com.br/gerais/2026/12/7560204-onda-de-calor-em-90-de-minas-gerais-grande-bh-pode-chegar-a-37-c.html",
+  "fonte": "Estado de Minas",
+  "arte": "artes/2026-12-28/2812_calor.jpg",
+  "media_id": "18101569109144568"
  }
 ]
