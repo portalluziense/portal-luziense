@@ -2596,5 +2596,33 @@
   "fonte": "Por Dentro de Tudo",
   "arte": "artes/2026-12-27/2712_iss.jpg",
   "media_id": "18490249525117516"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "06:18",
+  "id": "2812_previsao",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Santa Luzia tem sol e máxima de 34°C hoje; previsão indica chuva só no dia 4",
+  "titulo_orig": "Previsão do tempo hoje para Santa Luzia (MG): Dia de sol com aumento de nuvens a partir da tarde; não chove",
+  "link": "https://g1.globo.com/mg/minas-gerais/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-santa-luzia-mg-dia-de-sol-com-aumento-de-nuvens-a-partir-da-tarde-nao-chove.ghtml",
+  "fonte": "g1",
+  "arte": "artes/2026-12-28/2812_previsao.jpg",
+  "media_id": "18127916132107997"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "06:18",
+  "id": "2812_juatuba",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "JUATUBA",
+  "titulo": "PM prende suspeito de matar mulher a facadas e queimar o corpo em Juatuba",
+  "titulo_orig": "Rotam prende suspeito de matar mulher a facadas e queimar corpo em Juatuba, na Grande BH",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/rotam-prende-suspeito-de-matar-mulher-a-facadas-e-queimar-corpo-em-juatuba-na-grande-bh/",
+  "fonte": "Itatiaia",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
