@@ -1,9 +1,4 @@
 {
- "noticia-2812_onibuslagoa": {
-  "quem": "robo-10091-7071",
-  "desde": 1798485436.2599194,
-  "min": 180
- },
  "noticia-2812_peneira": {
   "quem": "robo-10346-4693",
   "desde": 1798486355.3979554,
@@ -28,5 +23,10 @@
   "quem": "robo-10152-9789",
   "desde": 1798496023.2303872,
   "min": 55
+ },
+ "noticia-2812_gaivota": {
+  "quem": "robo-10727-2205",
+  "desde": 1798496506.0698774,
+  "min": 180
  }
 }
