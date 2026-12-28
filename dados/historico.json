@@ -2918,5 +2918,19 @@
   "fonte": "Prefeitura de Lagoa Santa",
   "arte": "artes/2026-12-28/2812_onibuslagoa.jpg",
   "media_id": "18122671091609812"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "16:32",
+  "id": "2812_peneira",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Peneira grátis de futebol feminino em BH abre inscrições para nascidas de 2010 a 2015",
+  "titulo_orig": "Inscrições abertas para peneira gratuita de futebol feminino promovida pela PBH em janeiro",
+  "link": "https://prefeitura.pbh.gov.br/noticias/inscricoes-abertas-para-peneira-gratuita-de-futebol-feminino-promovida-pela-pbh-em-janeiro",
+  "fonte": "Prefeitura de Belo Horizonte",
+  "arte": "artes/2026-12-28/2812_peneira.jpg",
+  "media_id": "18105908393452067"
  }
 ]
