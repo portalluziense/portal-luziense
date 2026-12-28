@@ -1,6 +1,32 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "Plox",
+  "titulo": "Sete sobreviventes de acidente na BR-381 são levados a hospitais em Belo Horizonte e Caeté",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUkNrV01fTXBDa1o2cXhTRWtpVmY5eHI5bXBQUUtZYkNIVGNUalZkQzBVUDNRd2xrRkYwbHFXOWtYTW9KZW1acjRVRkRPcHNlRENaYUR0WUtERkdET0QzNnpqWnJBSGllbDgwX0g1N2daUDZDU1IwX2E2dXBaaEswSUFmZ3FPejliaDBpN0hLNW4?oc=5",
+  "ts": 1798468680,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "28/12 11:38"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "bhaz.com.br",
+  "titulo": "Homem morre após carro capotar em acidente na BR-381, em Caeté",
+  "link": "https://bhaz.com.br/noticias/minas-gerais/homem-morre-apos-carro-capotar-em-acidente-na-br-381-em-caete/",
+  "ts": 1798468558,
+  "gnews": false,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 1,
+  "hora": "28/12 11:35"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "R7",
   "titulo": "Uma pessoa morre e outras sete ficam feridas em acidente na BR-381, em Sabará (MG)",
   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM3VrQ0lkaTRDeFN3bm03MHVTMXc5T28tTXpyTndEWXl2MXRGbXd6VU9NbVRNQjhOaEwzZmhySV9EVUhTTkZnSDJHTFJCQmNwYXE2Y2puUG9Sd3lzV1d6NDlZam9wZi1yNFpMOGxCZC1ZT2pNYU1LVUdFcF9JRG1fRWVvVzhtT0VCYzBYTDgyLUlJV0J3ekdxOFI3YzVlaFFiY0tCbFgzYjlSLWxCOFAxRlNCcVY1TXRqSU9iZ3pJZV9ad0xE?oc=5",
@@ -9,8 +35,21 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 0,
+  "n": 2,
   "hora": "28/12 10:48"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Por Dentro de Tudo",
+  "titulo": "Carro capota em acidente que deixou um morto e sete feridos na BR-381, em Sabará; veja fotos do resgate",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT0RreEZleW9xMUF5V3NxNUxjXzFTNFVIMXpZbzdHUC1zaXJmNnpDR2pZM1JDQnNQNUhmRHozRWd1blp2M1d3eXFTd1J2RmtaeTFpRmVCOFJJcEhPZUFCbFhwZG1PUUJBX09xZlU2dGtNRlFhUlRoejR2NndPdElCZ0t6Tjdya19qNTlDVERNaDY?oc=5",
+  "ts": 1798464300,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 3,
+  "hora": "28/12 10:25"
  },
  {
   "bloco": "rmbh",
@@ -22,7 +61,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 1,
+  "n": 4,
   "hora": "28/12 10:24"
  },
  {
@@ -35,7 +74,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 2,
+  "n": 5,
   "hora": "28/12 09:48"
  },
  {
@@ -48,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 6,
   "hora": "28/12 08:55"
  },
  {
@@ -61,7 +100,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 7,
   "hora": "28/12 07:00"
  },
  {
@@ -74,20 +113,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 8,
   "hora": "27/12 18:55"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "O Imparcial",
-  "titulo": "Mulher de 28 anos é morta a facadas no Natal em Santa Luzia; ex-companheiro é suspeito e está foragido",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTm5xbDR2Q1g0SllwSzIxanVyaDNPVXJQWW84U2YtM2ZNdDktT09ITFFlVGVJcVdZb0FNRVFMZDlZR0twVUZrNXVheGVUbDZVanNaY0xuNVlGTjF6T3F2UkNRcVJrNWRMVjA3ZlpHR3hVTE16c0Yxb0lQUW9BeG1SOE1CY18tX1MtM2gtMg?oc=5",
-  "ts": 1798380900,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 6,
-  "hora": "27/12 11:15"
  }
 ]
