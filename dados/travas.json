@@ -1,9 +1,4 @@
 {
- "noticia-2812_previsao": {
-  "quem": "robo-24419-4023",
-  "desde": 1798449448.1429265,
-  "min": 180
- },
  "noticia-2812_saogabriel": {
   "quem": "robo-6889-7157",
   "desde": 1798452980.8274148,
@@ -22,6 +17,11 @@
  "noticia-2812_oleo": {
   "quem": "robo-24595-9514",
   "desde": 1798460143.7572856,
+  "min": 180
+ },
+ "noticia-bigodinho_agua": {
+  "quem": "robo-5021-3242",
+  "desde": 1798460493.1119792,
   "min": 180
  }
 }
