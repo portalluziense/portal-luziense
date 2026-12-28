@@ -1,9 +1,4 @@
 {
- "noticia-2812_prfnatal": {
-  "quem": "robo-28602-5771",
-  "desde": 1798475436.1297152,
-  "min": 180
- },
  "noticia-2812_cnh": {
   "quem": "robo-28783-7098",
   "desde": 1798476366.608702,
@@ -27,6 +22,11 @@
  "noticia-2812_onibuslagoa": {
   "quem": "robo-10091-7071",
   "desde": 1798485436.2599194,
+  "min": 180
+ },
+ "noticia-2812_peneira": {
+  "quem": "robo-10346-4693",
+  "desde": 1798486355.3979554,
   "min": 180
  }
 }
