@@ -1,9 +1,4 @@
 {
- "noticia-bigodinho_agua": {
-  "quem": "robo-5021-3242",
-  "desde": 1798460493.1119792,
-  "min": 180
- },
  "noticia-2812_br381": {
   "quem": "robo-30573-6160",
   "desde": 1798463739.343846,
@@ -18,5 +13,10 @@
   "quem": "robo-6032-1093",
   "desde": 1798470959.5927699,
   "min": 180
+ },
+ "rodada-noticias": {
+  "quem": "robo-28003-9328",
+  "desde": 1798474403.9564126,
+  "min": 55
  }
 }
