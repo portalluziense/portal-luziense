@@ -1,9 +1,4 @@
 {
- "noticia-2812_cestaprazo": {
-  "quem": "robo-7646-4401",
-  "desde": 1798481922.3119857,
-  "min": 180
- },
  "noticia-2812_onibuslagoa": {
   "quem": "robo-10091-7071",
   "desde": 1798485436.2599194,
@@ -28,5 +23,10 @@
   "quem": "robo-9777-5161",
   "desde": 1798492600.1768284,
   "min": 180
+ },
+ "rodada-noticias": {
+  "quem": "robo-10152-9789",
+  "desde": 1798496023.2303872,
+  "min": 55
  }
 }
