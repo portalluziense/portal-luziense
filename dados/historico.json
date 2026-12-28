@@ -2666,5 +2666,19 @@
   "fonte": "Estado de Minas",
   "arte": "artes/2026-12-28/2812_calor.jpg",
   "media_id": "18101569109144568"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "08:30",
+  "id": "2812_arrudas",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Bombeiros resgatam homem que caiu no Ribeirão Arrudas, no Santa Efigênia, em BH",
+  "titulo_orig": "Bombeiros resgatam homem que caiu no Ribeirão Arrudas, em BH",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/bombeiros-resgatam-homem-que-caiu-no-ribeirao-arrudas-em-bh/",
+  "fonte": "Itatiaia",
+  "arte": "artes/2026-12-28/2812_arrudas.jpg",
+  "media_id": "18112713707459230"
  }
 ]
