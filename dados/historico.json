@@ -2750,5 +2750,33 @@
   "fonte": "Itatiaia e Corpo de Bombeiros",
   "arte": "artes/2026-12-28/2812_afoga.jpg",
   "media_id": "18668231611048178"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "11:18",
+  "id": "2812_cipo45",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SERRA DO CIPÓ",
+  "titulo": "Termômetro de rua marca 45°C na Serra do Cipó; número não é o oficial, entenda",
+  "titulo_orig": "Termômetro da Serra do Cipó marca 45°C, e calor derrete até 'picolé dentro de freezer' | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/termometro-da-serra-do-cipo-marca-45c-e-calor-derrete-ate-picole-dentro-de-freezer/",
+  "fonte": "Itatiaia",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "11:18",
+  "id": "2812_zoo",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Zoológico de BH abre no dia 31 e no feriado de 1º de janeiro; veja os horários",
+  "titulo_orig": "Zoológico de BH abre na véspera e no feriado de Ano-Novo; veja os horários | Tecle Mídia",
+  "link": "https://teclemidia.com/2026/12/28/zoologico-de-bh-abre-na-vespera-e-no-feriado-de-ano-novo-veja-os-horarios/",
+  "fonte": "Tecle Mídia e Prefeitura de Belo Horizonte",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
