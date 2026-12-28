@@ -2820,5 +2820,19 @@
   "fonte": "Portal Luziense",
   "arte": "artes/2026-12-28/balanco_pref.jpg",
   "media_id": "18017013207003978"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "13:30",
+  "id": "2812_prfnatal",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "MINAS GERAIS",
+  "titulo": "Minas lidera acidentes nas BRs no Natal: foram 115 em 4 dias, com 12 mortes, diz PRF",
+  "titulo_orig": "PRF registra 780 acidentes e 66 mortes em rodovias federais no feriado de Natal | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/brasil-geral/prf-registra-780-acidentes-e-66-mortes-em-rodovias-federais-no-feriado-de-natal/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-28/2812_prfnatal.jpg",
+  "media_id": "18108663926649842"
  }
 ]
