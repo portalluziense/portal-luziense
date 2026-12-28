@@ -1,49 +1,41 @@
 [
  {
-  "link": "https://g1.globo.com/mg/minas-gerais/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-santa-luzia-mg-dia-de-sol-com-aumento-de-nuvens-a-partir-da-tarde-nao-chove.ghtml",
-  "titulo": "Santa Luzia tem sol e máxima de 34°C hoje; previsão indica chuva só no dia 4",
-  "fonte": "g1",
   "bloco": "rmbh",
   "concorrente": false,
   "gnews": false,
-  "titulo_orig": "Previsão do tempo hoje para Santa Luzia (MG): Dia de sol com aumento de nuvens a partir da tarde; não chove",
-  "credito_foto": "Frederico Haikal/Hoje em Dia/Arquivo",
-  "id": "2812_previsao",
-  "foto": "fotos/2812_previsao.jpg",
   "portal": "luziense",
-  "ed": "SANTA LUZIA",
+  "id": "2812_saogabriel",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/onibus-atropela-e-mata-pessoa-na-estacao-sao-gabriel-em-bh/",
+  "titulo": "Pessoa morre atropelada por ônibus na Estação São Gabriel, em BH, nesta segunda (28)",
+  "titulo_orig": "Ônibus atropela e mata pessoa na Estação São Gabriel, em BH",
+  "fonte": "Rádio Itatiaia e BHTrans",
+  "credito_foto": "O Tempo (arquivo)",
+  "foto": "fotos/2812_saogabriel.jpg",
+  "ed": "BELO HORIZONTE",
   "assunto": [
-   0.25,
-   0.3,
-   0.5,
-   0.62
+   0.42,
+   0.38,
+   0.985,
+   0.627
   ],
-  "legenda": "☀️ Prepare a garrafinha de água: a segunda-feira (28) é de sol forte e máxima de 34°C em Santa Luzia.\n\nA previsão da Climatempo, divulgada pelo g1, indica mínima de 21°C, algumas nuvens a partir da tarde e nenhuma chance de chuva hoje. O índice ultravioleta chega a 12, nível considerado extremo, e a umidade do ar pode cair para 36%.\n\nO calor continua nos próximos dias. Até domingo (3), as máximas ficam entre 33°C e 34°C, sem chuva, inclusive na virada do ano. A mudança aparece na segunda-feira que vem (4), com pancadas pela manhã e à noite e máxima de 29°C. Como a data ainda está longe, a previsão pode mudar.\n\nPara enfrentar o dia: beba água mesmo sem sede, use protetor solar e evite o sol forte entre 10h e 16h. Atenção redobrada com crianças, idosos e animais.\n\nComo está o calor aí no seu bairro? Conte nos comentários.\n\nA foto da arte é de arquivo.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #PrevisãoDoTempo #Calor #GrandeBH\n\nFonte da foto: Frederico Haikal/Hoje em Dia/Arquivo\nFonte da matéria: g1 e Climatempo",
+  "legenda": "🚨 Uma pessoa morreu atropelada por um ônibus dentro da Estação São Gabriel, em BH, na manhã desta segunda-feira (28).\n\nA morte foi confirmada no local por equipes do Samu. A BHTrans também confirmou o atropelamento.\n\nAté a última atualização, não havia informação sobre a identidade da vítima, a linha do ônibus nem como o acidente aconteceu. A Prefeitura de Belo Horizonte foi procurada pela Rádio Itatiaia, e a resposta era aguardada.\n\nA estação fica na Região Nordeste da capital e é uma das mais movimentadas da cidade. Se você passa por lá, redobre a atenção na travessia e na área de circulação dos ônibus.\n\nA foto da arte é de arquivo, de 11 de dezembro, e não mostra o acidente.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #EstaçãoSãoGabriel #BeloHorizonte #Trânsito\n\nFonte da foto: O Tempo (arquivo)\nFonte da matéria: Rádio Itatiaia e BHTrans",
+  "foco": "-720.0px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-28/2812_previsao.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-28/2812_previsao.jpg",
-  "foco": "-218.1px 0.0px"
+  "arte": "artes/2026-12-28/2812_saogabriel.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-28/2812_saogabriel.jpg"
  },
  {
-  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/rotam-prende-suspeito-de-matar-mulher-a-facadas-e-queimar-corpo-em-juatuba-na-grande-bh/",
-  "titulo": "PM prende suspeito de matar mulher a facadas e queimar o corpo em Juatuba",
-  "fonte": "Itatiaia",
   "bloco": "rmbh",
   "concorrente": false,
   "gnews": false,
-  "titulo_orig": "Rotam prende suspeito de matar mulher a facadas e queimar corpo em Juatuba, na Grande BH",
-  "credito_foto": "Gladyston Rodrigues/EM/D.A Press (arquivo)",
-  "id": "2812_juatuba",
-  "foto": "fotos/2812_juatuba.jpg",
   "portal": "luziense",
-  "ed": "JUATUBA",
-  "assunto": [
-   0.1,
-   0.05,
-   0.98,
-   0.95
-  ],
+  "id": "2812_camposeliseos",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/homem-e-morto-a-tiros-no-bairro-campos-eliseos-em-betim/",
+  "titulo": "Homem de 33 anos é morto a tiros no Campos Elíseos, em Betim; mulher é ferida",
+  "titulo_orig": "Homem é morto a tiros no bairro Campos Elíseos, em Betim",
+  "fonte": "Rádio Itatiaia",
+  "ed": "BETIM",
   "so_site": true
  }
 ]
