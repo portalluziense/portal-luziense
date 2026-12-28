@@ -2904,5 +2904,19 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "16:17",
+  "id": "2812_onibuslagoa",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "LAGOA SANTA",
+  "titulo": "Lagoa Santa muda horários e trajetos de ônibus a partir de 1º de janeiro; veja linhas",
+  "titulo_orig": "Transporte Coletivo, novos horários e itinerários a partir do dia 1º de janeiro",
+  "link": "https://www.lagoasanta.mg.gov.br/sdu-noticias/13090-mudanca-de-horario-de-onibus-a-partir-do-dia-1o-de-janeiro-de-2027",
+  "fonte": "Prefeitura de Lagoa Santa",
+  "arte": "artes/2026-12-28/2812_onibuslagoa.jpg",
+  "media_id": "18122671091609812"
  }
 ]
