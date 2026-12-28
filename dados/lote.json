@@ -1,52 +1,26 @@
 [
  {
-  "id": "2812_calor",
-  "portal": "luziense",
-  "ed": "SANTA LUZIA",
-  "bloco": "rmbh",
-  "titulo": "Santa Luzia segue em alerta vermelho até terça (29); hoje o calor pode chegar a 36°C",
-  "titulo_orig": "Onda de calor em 90% de Minas Gerais; Grande BH pode chegar a 37°C",
-  "link": "https://www.em.com.br/gerais/2026/12/7560204-onda-de-calor-em-90-de-minas-gerais-grande-bh-pode-chegar-a-37-c.html",
-  "fonte": "Estado de Minas",
-  "foto": "fotos/2812_calor.jpg",
-  "img": "https://www.otempo.com.br/content/dam/otempo/editorias/cidades/2026/12/25/cidades-calor-recorde_de_calor-calor_em_bh-1798229431.jpeg",
-  "assunto": [
-   0.35,
-   0.35,
-   0.62,
-   0.62
-  ],
-  "credito_foto": "Daniel Cerqueira / O Tempo",
-  "foco": "-442.1px 0.0px",
-  "linhas": 3,
-  "balao_ok": true,
-  "arte": "artes/2026-12-28/2812_calor.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-28/2812_calor.jpg",
-  "legenda": "🥵 O calorão ainda não dá trégua: o alerta vermelho de onda de calor em Santa Luzia vale até as 23h59 desta terça-feira (29).\n\nO aviso é do Inmet (Instituto Nacional de Meteorologia), no nível de \"grande perigo\", o mais alto da escala. Ele alcança 787 das 853 cidades de Minas, com temperaturas pelo menos 5°C acima da média.\n\nPara hoje, segunda-feira (28), o Inmet prevê até 36°C em Santa Luzia. O ar também fica muito seco: a umidade pode cair a 20% durante a tarde.\n\nBeba bastante água, evite sol e exercício nas horas mais quentes e dê atenção a idosos, crianças e animais. Em caso de necessidade, ligue 199 (Defesa Civil) ou 193 (Bombeiros).\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #OndaDeCalor #Calor\n\nFonte da foto: Daniel Cerqueira / O Tempo (arquivo, em BH)\nFonte da matéria: Inmet e Estado de Minas"
- },
- {
-  "id": "2812_arrudas",
+  "id": "2812_oleo",
   "portal": "luziense",
   "ed": "BELO HORIZONTE",
   "bloco": "rmbh",
-  "titulo": "Bombeiros resgatam homem que caiu no Ribeirão Arrudas, no Santa Efigênia, em BH",
-  "titulo_orig": "Bombeiros resgatam homem que caiu no Ribeirão Arrudas, em BH",
-  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/bombeiros-resgatam-homem-que-caiu-no-ribeirao-arrudas-em-bh/",
-  "fonte": "Itatiaia",
-  "foto": "fotos/2812_arrudas.jpg",
-  "img": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/12/IMAGENS-PORTAL-ITATIAIA-1-82.jpg",
+  "titulo": "Mancha de óleo de 50 metros derruba motociclista na Av. Antônio Carlos, em BH",
+  "titulo_orig": "Mancha de óleo de 50 metros derruba motociclista na Antônio Carlos, em BH",
+  "link": "https://pordentrodetudo.com.br/mancha-de-oleo-de-50-metros-derruba-motociclista-na-antonio-carlos-em-bh/",
+  "fonte": "Por Dentro de Tudo",
+  "foto": "fotos/2812_oleo.jpg",
   "assunto": [
-   0.34,
-   0.46,
-   0.7,
-   0.65
+   0.26,
+   0.42,
+   0.84,
+   0.625
   ],
-  "credito_foto": "CBMMG",
-  "foco": "0.0px -106.2px",
+  "credito_foto": "Alexandre Guzanshe/EM/D.A Press",
+  "legenda": "🏍️ Uma mancha de óleo de cerca de 50 metros derrubou um motociclista na manhã desta segunda-feira (28), na Avenida Presidente Antônio Carlos, em Belo Horizonte.\n\nFoi perto da Estação Pampulha, no sentido Belo Horizonte. Segundo o Corpo de Bombeiros, a queda aconteceu antes de a equipe chegar ao local.\n\nDe acordo com o Samu, o motociclista foi por conta própria a um serviço de saúde. O estado dele não foi informado.\n\nOs bombeiros jogaram serragem na pista para absorver o óleo e reduzir o risco de novas quedas. A origem do vazamento não foi divulgada.\n\nViu óleo na pista? Reduza a velocidade, evite frear de repente e ligue 193.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #Trânsito\n\nFonte da foto: Alexandre Guzanshe/EM/D.A Press (arquivo, outro trecho da avenida)\nFonte da matéria: Corpo de Bombeiros e Por Dentro de Tudo",
+  "foco": "0.0px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-28/2812_arrudas.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-28/2812_arrudas.jpg",
-  "legenda": "🚒 Um homem de cerca de 50 anos caiu na calha do Ribeirão Arrudas, em Belo Horizonte, e foi resgatado pelo Corpo de Bombeiros na manhã desta segunda-feira (28).\n\nA queda foi perto do encontro das avenidas dos Andradas e Mém de Sá, no bairro Santa Efigênia.\n\nSegundo os bombeiros, ele sofreu um ferimento grave na cabeça. A identidade e o que causou a queda não foram informados até a publicação da notícia.\n\nViu alguém cair em córrego ou ribeirão? Não tente descer: ligue 193 e indique o ponto exato.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #Bombeiros\n\nFonte da foto: Corpo de Bombeiros (CBMMG)\nFonte da matéria: Corpo de Bombeiros e Itatiaia"
+  "arte": "artes/2026-12-28/2812_oleo.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-28/2812_oleo.jpg"
  }
 ]
