@@ -3002,5 +3002,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-28/2812_dezdias.jpg",
   "media_id": "17997003207086928"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "20:31",
+  "id": "2812_arvores",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Região Norte é a mais arborizada de BH; veja a lista e como isso influi no calor",
+  "titulo_orig": "Bairros mais quentes de BH: diferença na arborização pode influenciar calor",
+  "link": "https://www.em.com.br/gerais/2026/12/7560609-bairros-mais-quentes-de-bh-diferenca-na-arborizacao-pode-influenciar-calor.html",
+  "fonte": "Estado de Minas",
+  "arte": "artes/2026-12-28/2812_arvores.jpg",
+  "media_id": "18104383295393985"
  }
 ]
