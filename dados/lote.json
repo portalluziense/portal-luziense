@@ -52,5 +52,29 @@
   "balao_ok": true,
   "arte": "artes/2026-12-28/2812_onibuslagoa.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-28/2812_onibuslagoa.jpg"
+ },
+ {
+  "id": "catira_2812",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Morre o influenciador Filipe Catira, após dias internado no Hospital João XXIII",
+  "titulo_orig": "Morre o influenciador Filipe Catira, após dias internado no Hospital João XXIII",
+  "link": "",
+  "fonte": "Portal Luziense",
+  "foto": "fotos/catira_nota3.jpg",
+  "assunto": [
+   0.09,
+   0.13,
+   0.92,
+   0.6
+  ],
+  "legenda": "🖤 Morreu no início da tarde desta segunda-feira (28) o influenciador digital luziense Filipe Catira.\n\nEle estava internado no Hospital João XXIII, em Belo Horizonte, e recebia tratamento intensivo na UTI. Filipe sofreu uma parada cardiorrespiratória e não resistiu aos ferimentos.\n\nCom mais de 1 milhão de seguidores no Instagram, ele ficou conhecido por levar humor ao público e pelos prêmios que distribuía em suas ações.\n\nO Portal Luziense deixa os seus sentimentos aos familiares, amigos e seguidores.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #FilipeCatira\n\nFonte da foto: Reprodução/Redes sociais\nFonte da matéria: Portal Luziense",
+  "pedido_israel": true,
+  "foco": "0.0px 0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-28/catira_2812.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-28/catira_2812.jpg"
  }
 ]
