@@ -1,14 +1,4 @@
 {
- "noticia-2812_peneira": {
-  "quem": "robo-10346-4693",
-  "desde": 1798486355.3979554,
-  "min": 180
- },
- "noticia-catira_2812": {
-  "quem": "robo-18153-9873",
-  "desde": 1798486464.272411,
-  "min": 180
- },
  "noticia-2812_tarifazero": {
   "quem": "robo-10841-9122",
   "desde": 1798489096.836793,
@@ -23,5 +13,10 @@
   "quem": "robo-10727-2205",
   "desde": 1798496506.0698774,
   "min": 180
+ },
+ "rodada-noticias": {
+  "quem": "robo-23600-2188",
+  "desde": 1798499602.5603743,
+  "min": 55
  }
 }
