@@ -31,5 +31,16 @@
   "balao_ok": true,
   "arte": "artes/2026-12-28/2812_br381.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-28/2812_br381.jpg"
+ },
+ {
+  "id": "2812_compra",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "GRANDE BH",
+  "so_site": true,
+  "titulo": "Compra básica do mês custa R$ 1.014 para família de 3 pessoas na Grande BH, diz pesquisa",
+  "titulo_orig": "Pesquisa calcula que compra básica da classe média chega a R$ 1.014 em supermercados de BH e região",
+  "link": "https://www.otempo.com.br/economia/2026/12/28/pesquisa-calcula-que-compra-basica-da-classe-media-chega-a-r-1-014-em-supermercados-de-bh-e-regiao",
+  "fonte": "O Tempo"
  }
 ]
