@@ -1,6 +1,19 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "PCI Concursos",
+  "titulo": "Prefeitura de Sabará - MG abre 140 vagas para níveis alfabetizado, fundamental e técnico",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSFZKYW1LTDRiODVMQ2F1Z0k4ZzNsLXZMY2xub1dtOHUxeWtQU3pZcENNdlUwQkpHekFzbWJMRnhCaFZtN1R0eG5KT09KSDhLSXVCMVA5NXVFNDdwenJjcVh2UWZTVXNzLTUwczJCQ19rSU0zMmU5V0VjSGZWUWxfVjhWOURjUkJkVnhDMlVXb3l6bExHTGM2YkxNU2NObHZ0UVk2bnM2ZnQxa09jRGcyNjUwWld6d2R6cEZTdHhpVE5KSTBR?oc=5",
+  "ts": 1798489496,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "28/12 17:24"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Jornal Panorama Minas",
   "titulo": "Jaboticatubas recebe nove veículos zero quilômetro para reforçar os serviços de saúde",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWmhDd1FvaF92blRxbHJJZUJkWGxaQUdXRDlqTERKVzBPT05QbUJBdzhEMFRtbUVhWnAtZUp2VG9OVE5FcWRCTF9jaGQ1czNOOFBIOGNtbVVqWDFpTGdiUnlxQ29PTzF5TWJ2amFEQ2JIV3kwQU8zZkdiTFBjTm1pcHVld2pNZFF2M0taNUhWWk5OV3lQUE5ELVgyMWF3dlZfc3FmMDBLdDNvbC0xLVBOUy1Ncm9sMXdOSG9OazVB?oc=5",
@@ -9,7 +22,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 0,
+  "n": 1,
   "hora": "28/12 16:04"
  },
  {
@@ -22,8 +35,21 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 1,
+  "n": 2,
   "hora": "28/12 15:53"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "folhadesabara.com.br",
+  "titulo": "Samba de Natal emociona Sabará e arrecada 1,8 tonelada de alimentos",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb0IxT09jUEJLWDdJbVh1TGNGbFJBSmY0YTNKaDhndl9NVk9kaXdsM3F1UXNDUElfdmtVWXlHSkZ3YTBCSlFzVmhCMmZXbTNnSlVWa1ZPNDFUQjFRU2pGUjNxU1B4d3hWUnAwRm82c1hkZTJ2a3pLYUxVZEpVNzM4VXdrOEN5SGxUQm54aDJ1ZjlPYWtLanZYaGJoMFBlTXo2QUF0Njk0dHhWV3Rnempz?oc=5",
+  "ts": 1798483174,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 3,
+  "hora": "28/12 15:39"
  },
  {
   "bloco": "rmbh",
@@ -35,7 +61,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 2,
+  "n": 4,
   "hora": "28/12 15:34"
  },
  {
@@ -48,7 +74,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 3,
+  "n": 5,
   "hora": "28/12 15:21"
  },
  {
@@ -61,8 +87,21 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 4,
+  "n": 6,
   "hora": "28/12 14:07"
+ },
+ {
+  "bloco": "comercio",
+  "fonte": "Por Dentro de Tudo",
+  "titulo": "VÍDEO: Motorista de app dá ré e atropela passageiras em Sabará",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNVVSWjhXczlGb0tXV3NGYjBLZ1pob0NDNDlFeEdoMlJCMmZCSjU1QkJzY1c0WlpDMkFKQWM1V3lMV2pQTVNKMTZPNmVBNmoxNlMtR3lfQXZrVVRTdnVVTngzdHZIeVVYckZyQjhEbWtIeWgwTlNfczVKSW50TGk3STlpQjd2QzFaUDlFaGhQYmxlT09vNGlBbg?oc=5",
+  "ts": 1798472940,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": true,
+  "n": 7,
+  "hora": "28/12 12:49"
  },
  {
   "bloco": "rmbh",
@@ -74,7 +113,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 5,
+  "n": 8,
   "hora": "28/12 12:45"
  },
  {
@@ -87,7 +126,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 6,
+  "n": 9,
   "hora": "28/12 12:40"
  },
  {
@@ -100,7 +139,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 7,
+  "n": 10,
   "hora": "28/12 12:37"
  },
  {
@@ -113,7 +152,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 8,
+  "n": 11,
   "hora": "28/12 11:38"
  },
  {
@@ -126,7 +165,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 9,
+  "n": 12,
   "hora": "28/12 11:35"
  },
  {
@@ -139,7 +178,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 10,
+  "n": 13,
   "hora": "28/12 10:48"
  },
  {
@@ -152,7 +191,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 11,
+  "n": 14,
   "hora": "28/12 10:25"
  },
  {
@@ -165,7 +204,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 12,
+  "n": 15,
   "hora": "28/12 10:24"
  },
  {
@@ -178,7 +217,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 13,
+  "n": 16,
   "hora": "28/12 08:55"
  },
  {
@@ -191,7 +230,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 14,
+  "n": 17,
   "hora": "28/12 08:04"
  },
  {
@@ -204,7 +243,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 15,
+  "n": 18,
   "hora": "28/12 08:02"
  },
  {
@@ -217,20 +256,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 16,
+  "n": 19,
   "hora": "28/12 07:00"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Portal TN Sul",
-  "titulo": "Furto de contrafilé termina em prisão na Santa Luzia, em Criciúma",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ0pRNE9DMkE3NF83cGt0WmR5SHVRNUlGWkRwVF9lM1lvNl9BSnZ2aGVMN29zSWZON2UxNm9aR0s2R0t6VUN6TzlabWJ5N0hhcDI1MEdsME5GZmVESWtaWUdRcTdybUJCZUdfUGgzMTR0STJEZmtPcWdtQ0ZIbEZ6Mk9hM2dQZTFhRGVBRjlFcGkxT0QwTTB4OVZB?oc=5",
-  "ts": 1798408513,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 17,
-  "hora": "27/12 18:55"
  }
 ]
