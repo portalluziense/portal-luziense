@@ -131,32 +131,6 @@
  },
  {
   "bloco": "rmbh",
-  "fonte": "Plox",
-  "titulo": "Sete sobreviventes de acidente na BR-381 são levados a hospitais em Belo Horizonte e Caeté",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUkNrV01fTXBDa1o2cXhTRWtpVmY5eHI5bXBQUUtZYkNIVGNUalZkQzBVUDNRd2xrRkYwbHFXOWtYTW9KZW1acjRVRkRPcHNlRENaYUR0WUtERkdET0QzNnpqWnJBSGllbDgwX0g1N2daUDZDU1IwX2E2dXBaaEswSUFmZ3FPejliaDBpN0hLNW4?oc=5",
-  "ts": 1798468680,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 10,
-  "hora": "28/12 11:38"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "bhaz.com.br",
-  "titulo": "Homem morre após carro capotar em acidente na BR-381, em Caeté",
-  "link": "https://bhaz.com.br/noticias/minas-gerais/homem-morre-apos-carro-capotar-em-acidente-na-br-381-em-caete/",
-  "ts": 1798468558,
-  "gnews": false,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 11,
-  "hora": "28/12 11:35"
- },
- {
-  "bloco": "rmbh",
   "fonte": "Rádio Cidade",
   "titulo": "Colisão entre carro e motocicleta deixa mulher ferida no bairro Santa Luzia, em Brusque",
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSDB1am1TR0FtU3lwTjZneWNfMHk2MmxreGpCZ1g3bHp1eWczN1FBUERDT0JuaHFkZktTYnNxUTVIWjdVLW4xZDBDbF9NRHFzV0duaktKUHV5eGV4eWJRNGRRRjlFTDFiWXhFXzBVOFpqYV9sdm5uMElVVWwyZkpHNEswOGt4czZwU25oNXZoLUlfTktUNko4LTlJVjZqRE01dHpfYjl5MzA5UjZxN3otMw?oc=5",
@@ -165,7 +139,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 12,
+  "n": 10,
   "hora": "28/12 10:24"
  },
  {
@@ -178,7 +152,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 13,
+  "n": 11,
   "hora": "28/12 08:55"
  },
  {
@@ -191,21 +165,8 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 14,
+  "n": 12,
   "hora": "28/12 08:04"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Linha Verdade",
-  "titulo": "Motociclista sem habilitação fica ferido em colisão na Santa Luzia, em Criciúma",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMWZKQ1VuUzE2UnN3djFlaG5QOTRWRENEOXVwMnE2VEQ3eDR2S3pJZ1JSbUUwZ2JpOUFibURJOElLWHQ1akltenVqbUhZeTVkYkFKVDlNTVIteFJHRHFIdm10cWRxWmQySHlMa2stQ0FoYjFXTVNkaWRmVFVLZUF3ZzRvR3M1dFFUWjEzU3Fzc21sM3JJdFQ2YWx0cVc0c2Q4dHdJVTZGQ0U4WjJiYmc?oc=5",
-  "ts": 1798455720,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 15,
-  "hora": "28/12 08:02"
  },
  {
   "bloco": "comercio",
@@ -217,7 +178,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 16,
+  "n": 13,
   "hora": "28/12 07:00"
  }
 ]
