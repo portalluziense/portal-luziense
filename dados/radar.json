@@ -13,30 +13,17 @@
   "hora": "27/12 11:15"
  },
  {
-  "bloco": "comercio",
-  "fonte": "O Amarense – Jornal",
-  "titulo": "Amares: Ferreiros encerra festas de Santa Luzia com Encontro de Concertinas",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcTN2cVNVcVpNRkZ4RnQ1MTZoczFDZ3k4Wnh4WXFOeWlrRkRubXI5cmFqUDJaR3VacVZxVXV1cWtOV0pndDJhb25rNXFyUEM1WEZpRThRbDQ4LXhhbDBjemo2ekZPZUwtVmQwTFFZU1hJRk5CbEVTTUkyc25aaXJkRU9xb294ZVpBeTZscUdtLWN6eDFOV29kNUgxVms?oc=5",
-  "ts": 1798365360,
+  "bloco": "rmbh",
+  "fonte": "PIRANOT",
+  "titulo": "Casa em Santa Luzia soma oito dias sem água no feriado de Natal",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeUg5VDlPWEE4UnRZT29GTG5uVGZPZXgtRjJuUV9SNW50bjVOd2Y2OXFSUWRDSEJHOHpKVWtBQjJvT0J0amVuVmF4OUV5a0EwbUxseThSMGQ4LTY5Tmoyby1uZFRGVFpianNJbm9UelZDMzVWYm9RY0FuZnFUcl8ySnpvVHN4d19hR1RNM19STjJTWWd4VUh3?oc=5",
+  "ts": 1798372813,
   "gnews": true,
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
   "n": 1,
-  "hora": "27/12 06:56"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "PIRANOT",
-  "titulo": "Como votou a EM de Santa Luzia, em Trairão (PA) – 2º turno 2026 por seção",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qdnVub04zOGYzVTlSQ0U2VW00Zzlzbl85OTJRNlRBTFB1bjhBVVJ0T3Mycmx1V0hWSWhUd2xsMmlaejh3Sm9HcnBXQUYyTGV2MUxRNG5VcERyRmo5VTZxQktoZEhCN2YwWUtKWXlUejFCaFppQ19CeURaNGs?oc=5",
-  "ts": 1798356351,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 2,
-  "hora": "27/12 04:25"
+  "hora": "27/12 09:00"
  },
  {
   "bloco": "rmbh",
@@ -48,7 +35,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 2,
   "hora": "27/12 01:49"
  }
 ]
