@@ -26,5 +26,16 @@
   "balao_ok": true,
   "arte": "artes/2026-12-28/2812_paraaqui.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-28/2812_paraaqui.jpg"
+ },
+ {
+  "id": "2812_zoofilhotes",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Zoológico de BH tem 20 filhotes nascidos em 2026, com espécies ameaçadas de extinção",
+  "titulo_orig": "Zoo de BH celebra o nascimento de 20 animais em 2026, incluindo espécies ameaçadas de extinção",
+  "link": "https://prefeitura.pbh.gov.br/noticias/zoo-de-bh-celebra-o-nascimento-de-20-animais-em-2026-incluindo-especies-ameacadas-de",
+  "fonte": "Prefeitura de Belo Horizonte",
+  "so_site": true
  }
 ]

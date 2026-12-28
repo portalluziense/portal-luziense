@@ -2848,5 +2848,33 @@
   "fonte": "Vrum",
   "arte": "artes/2026-12-28/2812_cnh.jpg",
   "media_id": "18348269215272471"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "14:16",
+  "id": "2812_paraaqui",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "BH terá banheiro e lugar para esquentar marmita embaixo de viaduto para motoristas",
+  "titulo_orig": "'Para Aqui': BH cria ponto de apoio para entregadores, motoristas de aplicativo e taxistas",
+  "link": "https://www.otempo.com.br/cidades/2026/12/28/para-aqui-bh-cria-ponto-de-apoio-para-entregadores-motoristas-de-aplicativo-e-taxistas",
+  "fonte": "O Tempo e Itatiaia",
+  "arte": "artes/2026-12-28/2812_paraaqui.jpg",
+  "media_id": "18207305473389558"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "14:16",
+  "id": "2812_zoofilhotes",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Zoológico de BH tem 20 filhotes nascidos em 2026, com espécies ameaçadas de extinção",
+  "titulo_orig": "Zoo de BH celebra o nascimento de 20 animais em 2026, incluindo espécies ameaçadas de extinção",
+  "link": "https://prefeitura.pbh.gov.br/noticias/zoo-de-bh-celebra-o-nascimento-de-20-animais-em-2026-incluindo-especies-ameacadas-de",
+  "fonte": "Prefeitura de Belo Horizonte",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
