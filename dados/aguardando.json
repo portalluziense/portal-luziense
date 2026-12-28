@@ -95,5 +95,36 @@
   "zoom": 122,
   "aguardando_aprovacao_dono": true,
   "motivo_aguardando": "Item 13 do REGRAS: morador cobra a Copasa (reportagem do Jornal Nacional de 26/12). Arte e legenda prontas, com a resposta da Copasa. Aguardando aprovacao do dono."
+ },
+ {
+  "link": "https://www.itatiaia.com.br/esportes/copaitatiaia/saiba-onde-serao-as-finais-das-chaves-bh-e-minas-da-65a-copa-itatiaia-gerdau/",
+  "titulo": "Arena Frimisa recebe a final da Chave Minas da Copa Itatiaia no domingo (3)",
+  "fonte": "Rádio Itatiaia",
+  "bloco": "rmbh",
+  "concorrente": false,
+  "gnews": false,
+  "titulo_orig": "Saiba onde serão as finais das chaves BH e Minas da 65ª Copa Itatiaia Gerdau | Rádio Itatiaia",
+  "img": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/11/FotoJet-2026-11-24T192334.603.jpg?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
+  "texto": "Saiba onde serão as finais das chaves BH e Minas da 65ª Copa Itatiaia Gerdau\nDuelos serão realizados no próximo domingo (3), com transmissão da Itatiaia no rádio e com imagens no YouTube; Mineirinho e Napoli decidem Chave BH, enquanto a final da Chave Minas será entre Fluminense e Cruzeirinho\nEstão definidos os locais e horários dos jogos das finais das chaves BH e Minas da 65ª Copa Itatiaia Gerdau. As partidas entre Mineirinho x Napoli e Fluminense x Cruzeirinho serão realizadas no próximo domingo (3).\nA Arena Santa Cruz receberá a final da Chave BH, a partir das 15h (de Brasília). Mineirinho, do Alto Vera Cruz, e Napoli, do bairro Tupi, decidem o título.\nO Mineirinho busca o terceiro título Chave BH: o time foi campeão nas temporadas 1992/1993 e 2002/2003. Já o Napoli chega à final inédita.\nA decisão da Chave Minas será na Arena Frimisa, em Santa Luzia. Fluminense, de Lagoa Santa, e Cruzeirinho, de Itatiaiuçu, entram em campo no próximo domingo às 17h30 (de Brasília).\nO Cruzeirinho é o atual campeão geral da Copa Itatiaia Gerdau e busca o bicampeonato da Chave Minas. O Fluminense disputa a final inédita e já alcançou um feito histórico para Lagoa Santa: nunca um time da cidade havia ido tão longe no maior torneio de futebol amador do Brasil.\nA Itatiaia transmitirá os dois jogos do domingo no rádio, site e aplicativo, e com imagens no YouTube.\nCampanha dos finalistas\nDos quatro times que seguem na briga pelo título geral da 65ª Copa Itatiaia Gerdau, o Fluminense, de Lagoa Santa, é o único com 100% de aproveitamento: cinco vitórias em cinco jogos. A equipe tem o melhor ataque da competição: 19 gols.\nA segunda melhor campanha é do Mineirinho: quatro vitórias e um empate em cinco jogos. O time do Alto Vera Cruz tem a melhor defesa da competição (ao lado do Napoli): apenas dois gols sofridos.\nO Napoli tem três vitórias e dois empates. A equipe do bairro Tupi tem a melhor defesa: dois gols sofridos, assim como o Mineirinho.\nO Cruzeirinho, de Itatiaiuçu, teve duas vitórias e três empates na competição. A equipe tem ótimo aproveitamento na decisão por pênaltis: eliminou o Novo Ideal, de Brumadinho, nas quartas de final, e o Novo Cristina, de Betim, nas semifinais, com brilho do goleiro Gui.\nArtilharia\nO atacante Tocantins, do Fluminense de Lagoa Santa, é o artilheiro isolado da Copa Itatiaia Gerdau, com sete gols. Ele balançou as redes em todos os cinco jogos do time na competição.\nProgramação finais das chaves 65ª Copa Itatiaia Gerdau\nDomingo, 3 de janeiro de 2027\nChave BH\n- 15h – Arena Santa Cruz – Mineirinho x Napoli\nChave Minas\n- 17h30 – Arena Frimisa/Santa Luzia – Fluminense (Lagoa Santa) X Cruzeirinho (Itatiaiuçu)\nPortal de esportes da Itatiaia",
+  "credito_foto": "Foto: Itatiaia/Reprodução",
+  "id": "2812_frimisafinal",
+  "foto": "fotos/2812_frimisafinal.jpg",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "prio": 1,
+  "assunto": [
+   0.265,
+   0.02,
+   0.76,
+   0.6
+  ],
+  "legenda": "🏆 A decisão vai ser em casa! Santa Luzia recebe no próximo domingo, 3 de janeiro, a final da Chave Minas da 65ª Copa Itatiaia.\n\nO jogo será às 17h30, na Arena Frimisa. De um lado, o Fluminense, de Lagoa Santa. Do outro, o Cruzeirinho, de Itatiaiuçu, atual campeão geral do torneio.\n\nO Fluminense chega embalado: venceu as 5 partidas que fez, tem o melhor ataque, com 19 gols, e disputa a final pela primeira vez. O atacante Tocantins é o artilheiro da copa, com 7 gols. O Cruzeirinho passou nos pênaltis nas quartas e na semifinal, que também foi disputada na Frimisa.\n\nNo mesmo dia, às 15h, Mineirinho e Napoli decidem a Chave BH na Arena Santa Cruz. A Itatiaia vai transmitir os dois jogos no rádio e no YouTube.\n\nVocê vai à Frimisa? Está torcendo para quem? Conta aqui nos comentários.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #CopaItatiaia #ArenaFrimisa #FutebolAmador\n\nFonte da foto: Itatiaia/Reprodução\nFonte da matéria: Rádio Itatiaia",
+  "foco": "-497.8px 0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-28/2812_frimisafinal.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-28/2812_frimisafinal.jpg",
+  "aguardando_aprovacao_dono": true,
+  "motivo": "A trava deu REPETIDO contra o post da semifinal (26/12), mas o fato e novo: local e horario da final, dia 3/1 as 17h30. Precisa do OK do Israel."
  }
 ]
