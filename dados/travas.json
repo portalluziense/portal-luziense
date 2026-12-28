@@ -1,32 +1,7 @@
 {
- "noticia-2712_palmital": {
-  "quem": "robo-20126-6700",
-  "desde": 1798410052.5052738,
-  "min": 180
- },
- "noticia-2712_flula": {
-  "quem": "robo-20630-8782",
-  "desde": 1798411030.0307658,
-  "min": 180
- },
- "noticia-palmital_2712": {
-  "quem": "robo-18038-3532",
-  "desde": 1798413199.4591217,
-  "min": 180
- },
- "noticia-2712_juatuba": {
-  "quem": "robo-23416-5310",
-  "desde": 1798414119.968433,
-  "min": 180
- },
- "noticia-2712_cestas": {
-  "quem": "robo-2593-3472",
-  "desde": 1798416944.9419668,
-  "min": 180
- },
- "noticia-2712_iss": {
-  "quem": "robo-27963-9458",
-  "desde": 1798420627.4260473,
-  "min": 180
+ "rodada-noticias": {
+  "quem": "robo-23959-5315",
+  "desde": 1798449189.4978468,
+  "min": 55
  }
 }
