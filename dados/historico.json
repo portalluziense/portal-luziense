@@ -2876,5 +2876,33 @@
   "fonte": "Prefeitura de Belo Horizonte",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "15:19",
+  "id": "2812_cestaprazo",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Cesta grátis em BH: retirada vai até 4 de janeiro, mas voucher só sai hoje (28)",
+  "titulo_orig": "Famílias têm até 4 de janeiro para retirar alimentos do programa Cesta nas Férias",
+  "link": "https://prefeitura.pbh.gov.br/noticias/familias-tem-ate-4-de-janeiro-para-retirar-alimentos-do-programa-cesta-nas-ferias",
+  "fonte": "Prefeitura de Belo Horizonte",
+  "arte": "artes/2026-12-28/2812_cestaprazo.jpg",
+  "media_id": "18137484538829484"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "15:19",
+  "id": "2812_onibuseletrico",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Ônibus elétricos de BH devem chegar só entre o fim de março e abril de 2027",
+  "titulo_orig": "Previstos para dezembro, ônibus elétricos de BH devem chegar entre março e abril de 2027",
+  "link": "https://www.otempo.com.br/cidades/2026/12/28/previstos-para-dezembro-onibus-eletricos-de-bh-devem-chegar-entre-marco-e-abril-de-2027",
+  "fonte": "O Tempo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
