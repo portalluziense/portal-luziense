@@ -2624,5 +2624,33 @@
   "fonte": "Itatiaia",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "07:16",
+  "id": "2812_saogabriel",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Pessoa morre atropelada por ônibus na Estação São Gabriel, em BH, nesta segunda (28)",
+  "titulo_orig": "Ônibus atropela e mata pessoa na Estação São Gabriel, em BH",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/onibus-atropela-e-mata-pessoa-na-estacao-sao-gabriel-em-bh/",
+  "fonte": "Rádio Itatiaia e BHTrans",
+  "arte": "artes/2026-12-28/2812_saogabriel.jpg",
+  "media_id": "18115329530111389"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "07:16",
+  "id": "2812_camposeliseos",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BETIM",
+  "titulo": "Homem de 33 anos é morto a tiros no Campos Elíseos, em Betim; mulher é ferida",
+  "titulo_orig": "Homem é morto a tiros no bairro Campos Elíseos, em Betim",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/homem-e-morto-a-tiros-no-bairro-campos-eliseos-em-betim/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
