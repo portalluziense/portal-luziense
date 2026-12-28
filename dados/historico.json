@@ -2946,5 +2946,19 @@
   "fonte": "Portal Luziense",
   "arte": "artes/2026-12-28/catira_2812.jpg",
   "media_id": "18064973777800132"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "17:18",
+  "id": "2812_tarifazero",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "GRANDE BH",
+  "titulo": "Simões diz que vai sancionar ônibus metropolitano grátis aos domingos e feriados",
+  "titulo_orig": "Mateus Simões diz que sancionará tarifa zero no transporte metropolitano antes de deixar o governo - Diário do Comércio",
+  "link": "https://diariodocomercio.com.br/politica/mateus-simoes-sanciona-tarifa-zero/",
+  "fonte": "Diário do Comércio",
+  "arte": "artes/2026-12-28/2812_tarifazero.jpg",
+  "media_id": "17889781767691679"
  }
 ]
