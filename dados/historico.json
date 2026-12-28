@@ -2778,5 +2778,33 @@
   "fonte": "Tecle Mídia e Prefeitura de Belo Horizonte",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "12:16",
+  "id": "2812_cuba",
+  "bloco": "mundo",
+  "portal": "luziense",
+  "ed": "MUNDO",
+  "titulo": "EUA bombardeiam alvos militares em Havana; presidente de Cuba fala em um ferido",
+  "titulo_orig": "Veja tudo o que se sabe sobre o ataque a bomba dos Estados Unidos a Cuba nesta segunda (28)",
+  "link": "https://www.itatiaia.com.br/mundo/veja-tudo-o-que-se-sabe-sobre-o-ataque-a-bomba-dos-estados-unidos-a-cuba-nesta-segunda-28/",
+  "fonte": "Itatiaia",
+  "arte": "artes/2026-12-28/2812_cuba.jpg",
+  "media_id": "18092070167317277"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "12:16",
+  "id": "2812_motorapp",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SABARÁ",
+  "titulo": "Polícia apura se motorista de app tentou atropelar 2 passageiras em Sabará",
+  "titulo_orig": "Vídeo: motorista de app é suspeito de tentar atropelar passageiras após corrida na Grande BH",
+  "link": "https://www.otempo.com.br/cidades/2026/12/28/video-motorista-de-app-e-suspeito-de-tentar-atropelar-passageiras-apos-corrida-na-grande-bh",
+  "fonte": "O Tempo e Itatiaia",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
