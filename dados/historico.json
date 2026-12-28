@@ -2988,5 +2988,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-28/2812_gaivota.jpg",
   "media_id": "18133467973665408"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "20:15",
+  "id": "2812_dezdias",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "BH passa dos 32°C pelo 10º dia seguido; calor deve continuar até sexta-feira (1º)",
+  "titulo_orig": "Sem trégua no calor, BH tem temperaturas acima de 32 ºC pelo 10º dia seguido",
+  "link": "https://www.otempo.com.br/cidades/2026/12/28/sem-tregua-no-calor-bh-tem-temperaturas-acima-de-32-c-pelo-10-dia-seguido",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-28/2812_dezdias.jpg",
+  "media_id": "17997003207086928"
  }
 ]
