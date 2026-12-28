@@ -1,9 +1,4 @@
 {
- "noticia-2812_tarifazero": {
-  "quem": "robo-10841-9122",
-  "desde": 1798489096.836793,
-  "min": 180
- },
  "noticia-2812_sabara": {
   "quem": "robo-9777-5161",
   "desde": 1798492600.1768284,
@@ -22,6 +17,11 @@
  "noticia-2812_dezdias": {
   "quem": "robo-24092-2842",
   "desde": 1798499726.6418796,
+  "min": 180
+ },
+ "noticia-2812_arvores": {
+  "quem": "robo-24365-5007",
+  "desde": 1798500661.942243,
   "min": 180
  }
 }
