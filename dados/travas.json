@@ -1,9 +1,4 @@
 {
- "noticia-2812_br381": {
-  "quem": "robo-30573-6160",
-  "desde": 1798463739.343846,
-  "min": 180
- },
  "noticia-2812_afoga": {
   "quem": "robo-2950-6627",
   "desde": 1798467448.605827,
@@ -22,6 +17,11 @@
  "noticia-balanco_pref": {
   "quem": "robo-16348-3310",
   "desde": 1798474501.1237094,
+  "min": 180
+ },
+ "noticia-2812_prfnatal": {
+  "quem": "robo-28602-5771",
+  "desde": 1798475436.1297152,
   "min": 180
  }
 }
