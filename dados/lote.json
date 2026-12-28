@@ -1,31 +1,49 @@
 [
  {
-  "link": "https://pordentrodetudo.com.br/morador-pedro-leopoldo-registra-passagem-estacao-espacial-internacional/",
-  "titulo": "Morador filma a Estação Espacial Internacional passando no céu de Pedro Leopoldo",
-  "fonte": "Por Dentro de Tudo",
+  "link": "https://g1.globo.com/mg/minas-gerais/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-santa-luzia-mg-dia-de-sol-com-aumento-de-nuvens-a-partir-da-tarde-nao-chove.ghtml",
+  "titulo": "Santa Luzia tem sol e máxima de 34°C hoje; previsão indica chuva só no dia 4",
+  "fonte": "g1",
   "bloco": "rmbh",
   "concorrente": false,
   "gnews": false,
-  "titulo_orig": "Morador de Pedro Leopoldo registra passagem da Estação Espacial Internacional pelo céu da cidade",
-  "img": "https://pordentrodetudo.com.br/wp-content/uploads/2026/12/capa-iss.jpg",
-  "texto": "O morador Gusttavo Henrique, do bairro Magalhães, em Pedro Leopoldo, registrou na noite deste domingo (27) a passagem da Estação Espacial Internacional (ISS) pelo céu da cidade.\nO vídeo mostra um ponto luminoso atravessando o céu. O que pode parecer uma estrela em movimento é, na verdade, a estação espacial, que orbita a Terra a cerca de 400 quilômetros de altitude e pode ser vista a olho nu em determinadas condições, quando reflete a luz do Sol.\nA passagem também foi registrada por moradores de outras cidades brasileiras, que compartilharam imagens nas redes sociais na noite deste domingo.\nA Estação Espacial Internacional funciona como um laboratório de pesquisas em órbita da Terra e abriga astronautas de diferentes países. Ela dá uma volta completa ao redor do planeta em cerca de 90 minutos.\nO registro feito em Pedro Leopoldo mostra que até fenômenos que acontecem a centenas de quilômetros de altitude podem ser observados daqui: basta olhar para o céu na hora certa.\nFonte: Morador de Pedro Leopoldo\nFoto: NASA\nEspalhe esta notícia\nA arte vai pronta pra Stories e Reels, com a foto, o título e a marca do portal.\nNão consegui montar o Reel aqui — a legenda está abaixo, é só copiar.\nSalvar o Reel no aparelho",
-  "credito_foto": "Nasa/Arquivo (2001)",
-  "id": "2712_iss",
-  "foto": "fotos/2712_iss.jpg",
+  "titulo_orig": "Previsão do tempo hoje para Santa Luzia (MG): Dia de sol com aumento de nuvens a partir da tarde; não chove",
+  "credito_foto": "Frederico Haikal/Hoje em Dia/Arquivo",
+  "id": "2812_previsao",
+  "foto": "fotos/2812_previsao.jpg",
   "portal": "luziense",
-  "ed": "PEDRO LEOPOLDO",
+  "ed": "SANTA LUZIA",
   "assunto": [
-   0.24,
-   0.35,
-   0.75,
-   0.71
+   0.25,
+   0.3,
+   0.5,
+   0.62
   ],
-  "zoom": 133,
-  "legenda": "🛰️ Parecia uma estrela andando no céu, mas era um laboratório com astronautas a bordo.\n\nNa noite deste domingo (27), o morador Gusttavo Henrique, do bairro Magalhães, em Pedro Leopoldo, filmou a passagem da Estação Espacial Internacional. No vídeo, ela aparece como um ponto de luz que cruza o céu.\n\nA estação fica a cerca de 400 km de altitude e dá uma volta na Terra em mais ou menos 90 minutos. O brilho que a gente vê daqui é a luz do Sol refletida nela.\n\nDá para ver a olho nu, sem telescópio, quando o céu está limpo e a passagem acontece logo depois do anoitecer ou pouco antes do amanhecer.\n\nE você, viu a estação passar? Conte nos comentários.\n\nA foto da arte é de arquivo da Nasa.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #PedroLeopoldo #GrandeBH #EstaçãoEspacial\n\nFonte da foto: Nasa/Arquivo (2001)\nFonte da matéria: Por Dentro de Tudo",
-  "foco": "-348.8px -445.5px",
+  "legenda": "☀️ Prepare a garrafinha de água: a segunda-feira (28) é de sol forte e máxima de 34°C em Santa Luzia.\n\nA previsão da Climatempo, divulgada pelo g1, indica mínima de 21°C, algumas nuvens a partir da tarde e nenhuma chance de chuva hoje. O índice ultravioleta chega a 12, nível considerado extremo, e a umidade do ar pode cair para 36%.\n\nO calor continua nos próximos dias. Até domingo (3), as máximas ficam entre 33°C e 34°C, sem chuva, inclusive na virada do ano. A mudança aparece na segunda-feira que vem (4), com pancadas pela manhã e à noite e máxima de 29°C. Como a data ainda está longe, a previsão pode mudar.\n\nPara enfrentar o dia: beba água mesmo sem sede, use protetor solar e evite o sol forte entre 10h e 16h. Atenção redobrada com crianças, idosos e animais.\n\nComo está o calor aí no seu bairro? Conte nos comentários.\n\nA foto da arte é de arquivo.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #PrevisãoDoTempo #Calor #GrandeBH\n\nFonte da foto: Frederico Haikal/Hoje em Dia/Arquivo\nFonte da matéria: g1 e Climatempo",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-27/2712_iss.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-27/2712_iss.jpg"
+  "arte": "artes/2026-12-28/2812_previsao.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-28/2812_previsao.jpg",
+  "foco": "-218.1px 0.0px"
+ },
+ {
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/rotam-prende-suspeito-de-matar-mulher-a-facadas-e-queimar-corpo-em-juatuba-na-grande-bh/",
+  "titulo": "PM prende suspeito de matar mulher a facadas e queimar o corpo em Juatuba",
+  "fonte": "Itatiaia",
+  "bloco": "rmbh",
+  "concorrente": false,
+  "gnews": false,
+  "titulo_orig": "Rotam prende suspeito de matar mulher a facadas e queimar corpo em Juatuba, na Grande BH",
+  "credito_foto": "Gladyston Rodrigues/EM/D.A Press (arquivo)",
+  "id": "2812_juatuba",
+  "foto": "fotos/2812_juatuba.jpg",
+  "portal": "luziense",
+  "ed": "JUATUBA",
+  "assunto": [
+   0.1,
+   0.05,
+   0.98,
+   0.95
+  ],
+  "so_site": true
  }
 ]
