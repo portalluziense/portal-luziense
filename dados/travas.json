@@ -1,9 +1,4 @@
 {
- "noticia-balanco_pref": {
-  "quem": "robo-16348-3310",
-  "desde": 1798474501.1237094,
-  "min": 180
- },
  "noticia-2812_prfnatal": {
   "quem": "robo-28602-5771",
   "desde": 1798475436.1297152,
@@ -28,5 +23,10 @@
   "quem": "robo-9597-3944",
   "desde": 1798485221.1036787,
   "min": 55
+ },
+ "noticia-2812_onibuslagoa": {
+  "quem": "robo-10091-7071",
+  "desde": 1798485436.2599194,
+  "min": 180
  }
 }
