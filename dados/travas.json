@@ -1,9 +1,4 @@
 {
- "noticia-2812_saogabriel": {
-  "quem": "robo-6889-7157",
-  "desde": 1798452980.8274148,
-  "min": 180
- },
  "noticia-2812_calor": {
   "quem": "robo-16317-4980",
   "desde": 1798456516.6460986,
@@ -28,5 +23,10 @@
   "quem": "robo-30573-6160",
   "desde": 1798463739.343846,
   "min": 180
+ },
+ "rodada-noticias": {
+  "quem": "robo-2501-8856",
+  "desde": 1798467243.1297092,
+  "min": 55
  }
 }
