@@ -1,9 +1,4 @@
 {
- "noticia-2912_avenida": {
-  "quem": "robo-18487-3735",
-  "desde": 1798543043.5999537,
-  "min": 180
- },
  "noticia-2912_catira": {
   "quem": "robo-31801-2704",
   "desde": 1798546559.986533,
@@ -27,6 +22,11 @@
  "noticia-2912_enxurrada": {
   "quem": "robo-22441-1086",
   "desde": 1798553827.7952986,
+  "min": 180
+ },
+ "noticia-2912_uemg": {
+  "quem": "robo-22822-1893",
+  "desde": 1798554977.0270498,
   "min": 180
  }
 }
