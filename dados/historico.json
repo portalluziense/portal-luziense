@@ -3198,5 +3198,19 @@
   "fonte": "Prefeitura de Belo Horizonte",
   "arte": "artes/2026-12-29/2912_mico.jpg",
   "media_id": "18075752735792124"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "11:17",
+  "id": "2912_enxurrada",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Santa Luzia está em lista federal de cidades sujeitas a enxurrada; veja o que muda",
+  "titulo_orig": "Dois em cada três mineiros moram em cidade da lista de enxurradas, e ela muda a regra do dinheiro federal",
+  "link": "https://www.otempo.com.br/cidades/2026/12/29/dois-em-cada-tres-mineiros-moram-em-cidade-da-lista-de-enxurradas-e-ela-muda-a-regra-do",
+  "fonte": "O Tempo e Casa Civil",
+  "arte": "artes/2026-12-29/2912_enxurrada.jpg",
+  "media_id": "18451286524183491"
  }
 ]
