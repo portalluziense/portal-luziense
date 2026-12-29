@@ -3226,5 +3226,33 @@
   "fonte": "Por Dentro de Tudo e Agência Minas",
   "arte": "artes/2026-12-29/2912_uemg.jpg",
   "media_id": "17894026665478825"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "12:16",
+  "id": "2912_azul",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "CONFINS",
+  "titulo": "Azul cancela 4 voos em Confins nesta terça (29); saguão do aeroporto amanhece cheio",
+  "titulo_orig": "Aeroporto de Confins tem saguão cheio após cancelamento de voos da Azul nesta terça",
+  "link": "https://www.otempo.com.br/cidades/2026/12/29/aeroporto-de-confins-tem-saguao-cheio-apos-cancelamento-de-voos-da-azul-nesta-terca",
+  "fonte": "O Tempo e Rede 98",
+  "arte": "artes/2026-12-29/2912_azul.jpg",
+  "media_id": "17963423010317985"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "12:16",
+  "id": "2912_gato",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "CONTAGEM",
+  "titulo": "Filhote de gato fica preso em cano em Contagem e é salvo após 3 horas, com ajuda de um doce",
+  "titulo_orig": "Resgate de filhote de gato mobiliza bombeiros e voluntários em Contagem",
+  "link": "https://www.em.com.br/gerais/2026/12/7560771-resgate-de-filhote-de-gato-mobiliza-bombeiros-e-voluntarios-em-contagem.html",
+  "fonte": "Estado de Minas",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]

@@ -25,5 +25,16 @@
   "balao_ok": true,
   "arte": "artes/2026-12-29/2912_azul.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-29/2912_azul.jpg"
+ },
+ {
+  "id": "2912_gato",
+  "so_site": true,
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "CONTAGEM",
+  "fonte": "Estado de Minas",
+  "link": "https://www.em.com.br/gerais/2026/12/7560771-resgate-de-filhote-de-gato-mobiliza-bombeiros-e-voluntarios-em-contagem.html",
+  "titulo": "Filhote de gato fica preso em cano em Contagem e é salvo após 3 horas, com ajuda de um doce",
+  "titulo_orig": "Resgate de filhote de gato mobiliza bombeiros e voluntários em Contagem"
  }
 ]
