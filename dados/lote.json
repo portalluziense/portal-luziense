@@ -4,25 +4,25 @@
   "portal": "luziense",
   "concorrente": false,
   "gnews": false,
-  "id": "2912_calor7",
-  "link": "https://sbtnews.sbt.com.br/noticia/brasil/onda-de-calor-deve-continuar-na-primeira-semana-de-2027",
-  "titulo": "Calorão vai durar mais: Climatempo agora prevê onda até 7 de janeiro na Grande BH",
-  "titulo_orig": "Onda de calor deve continuar na primeira semana de 2027",
-  "fonte": "SBT News e Rádio Itatiaia",
-  "ed": "GRANDE BH",
-  "foto": "fotos/2912_calor7.jpg",
-  "credito_foto": "Pexels (imagem ilustrativa)",
+  "id": "2912_objetos",
+  "link": "https://www.otempo.com.br/turismo/2026/12/29/aeroporto-de-bh-e-o-2-do-brasil-em-objetos-esquecidos-veja-o-que-fazer",
+  "titulo": "Confins é o 2º aeroporto em objetos esquecidos, diz Azul; saiba como reaver o seu",
+  "titulo_orig": "Aeroporto de BH é o 2º do Brasil em objetos esquecidos; veja o que fazer",
+  "fonte": "O Tempo e Aeroin",
+  "ed": "CONFINS",
+  "foto": "fotos/2912_objetos.jpg",
+  "credito_foto": "Fred Magno/O Tempo (arquivo)",
   "assunto": [
-   0.5,
-   0.36,
-   0.84,
-   0.62
+   0.32,
+   0.12,
+   0.73,
+   0.6
   ],
-  "foco": "-816.7px 0.0px",
+  "legenda": "🧳 Vai viajar na virada? Confira tudo antes de sair do avião. O aeroporto de Confins é o 2º do ranking da Azul com mais objetos esquecidos por passageiros em 2026.\n\nAté outubro, a companhia contou 8.680 itens deixados em aviões, balcões de check-in e outras áreas dela, somando todos os aeroportos. Só Viracopos, em Campinas (SP), ficou na frente de Confins. O levantamento é apenas da Azul e não inclui outras empresas.\n\nNa lista dos mais esquecidos estão chaves, garrafas, roupas, carregadores, celulares, RG, CNH e passaporte. Teve até muleta, panela e carrinho de bebê.\n\nEsqueceu algo? Procure o balcão da Azul no aeroporto de desembarque, com o número do voo, a data, o assento e a descrição do objeto. Os itens ficam 30 dias no aeroporto e mais 60 em um depósito em Campinas. Depois de 90 dias, são doados ou descartados.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Confins #Viagem\n\nFonte da foto: Fred Magno/O Tempo (arquivo)\nFonte da matéria: O Tempo e Aeroin",
+  "foco": "-525.8px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-29/2912_calor7.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-29/2912_calor7.jpg",
-  "legenda": "🔥 O calorão não vai embora na virada. A Climatempo estendeu a previsão da onda de calor até pelo menos 7 de janeiro, e a Grande BH está na área afetada.\n\nAntes, a expectativa era de que o calor extremo terminasse no dia 1º. A nova previsão saiu nesta terça-feira (29). Podem cair temporais isolados, mas o alívio deve ser passageiro.\n\nSanta Luzia continua na lista do alerta vermelho do Inmet, que terminaria hoje e foi renovado até as 23h59 desta quarta-feira (30). O aviso vale para 786 cidades de Minas, com temperaturas pelo menos 5°C acima da média.\n\nBeba água mesmo sem sede, evite o sol entre 10h e 16h e dê atenção especial a crianças, idosos e animais.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #GrandeBH #OndaDeCalor\n\nFonte da foto: Pexels (imagem ilustrativa)\nFonte da matéria: SBT News, Climatempo e Rádio Itatiaia"
+  "arte": "artes/2026-12-29/2912_objetos.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-29/2912_objetos.jpg"
  }
 ]
