@@ -3142,5 +3142,33 @@
   "fonte": "Jornal Panorama Minas",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "09:17",
+  "id": "2912_catira",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Família e amigos se despedem de Filipe Catira hoje (29), em Sabará; veja os horários",
+  "titulo_orig": "Influenciador Filipe Catira será enterrado nesta terça na Grande BH",
+  "link": "https://www.otempo.com.br/cidades/2026/12/29/influenciador-filipe-catira-sera-enterrado-nesta-terca-na-grande-bh",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-29/2912_catira.jpg",
+  "media_id": "17963404869321557"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "09:17",
+  "id": "2912_ar",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "BH amplia fiscalização do ar-condicionado nos ônibus; medição chega a 20 corredores",
+  "titulo_orig": "Em meio à onda de calor, PBH aumenta fiscalização do ar-condicionado em ônibus",
+  "link": "https://www.otempo.com.br/cidades/2026/12/29/em-meio-a-onda-de-calor-pbh-aumenta-fiscalizacao-do-ar-condicionado-em-onibus",
+  "fonte": "O Tempo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
