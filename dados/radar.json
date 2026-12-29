@@ -1,6 +1,32 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "Sete Lagoas .com.br",
+  "titulo": "Super Sô do Santa Luzia divulga vagas em Sete Lagoas",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU3VYbTFJdGJmNmV6VWZNZDRydm5Td1VDSG44T0owdG4tY1pZZm9lY05yZUR1a1RodVpwRC0wc01adnk5NFdublM5SlpMSlc5MWt5QkRnRzZXdGxDd29oNXJLOG1HWEotRVlpR0xORW9INVBxWGVTV2h0Sm1aV1ZNanRhMGMzbWd6VG5naEZaUDhaTG1qcDNVY05qWm9Qa29ndkE5Nw?oc=5",
+  "ts": 1798547007,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "29/12 09:23"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Rádio Itatiaia",
+  "titulo": "Veja o preço da passagem de cada ônibus metropolitano da Grande BH com o novo reajuste",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWm1MUDZHLTNNR2ZNX2Z2NEpPS3BNa01xNUVWWE9xQmEwNDZvS21qRjM3VW1EcDlmNjRJQTNvZHBxYk92YlRqd2o2UTNuRXlHcG1YRThPY01Rbk9YLXg3SDJDNDJGNzIzazAwdEFfV3NaUmdoeVpGeHpONzZMd2hjeTJQTkpVX3ZiVjRQZXNvTjYzaFVUU0VJMUZQN2U0d0JwV1ZDWHNGLUJIYlpZbTU1OG5nZzZIX05fN1RzQUVwcklHa2ppdDFXOUE5em84dw?oc=5",
+  "ts": 1798544684,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 3,
+  "ja_no_site": false,
+  "n": 1,
+  "hora": "29/12 08:44"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Linha Verdade",
   "titulo": "Jovem é esfaqueado no peito e corre risco de morrer no bairro Caeté, em Gravatal",
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTzZFMThHeGRJeXlZZ1NqZVU2VG4yWnV2cG9UTEFncEZqUklyelFYdlY3N3hYNEVEMzJQRU1QVTBtcnQ5cUFWaXRhNFhmenBRMUJFb0ZpOS1ub3FlVWtNZFRLNjc3UHpQZXVjM2tHOFlVWmlyeFpYVGljZGZhaGZ5YU5FNXlnUnFDZ1RYVEd0ZWZyTUZsNkllYkdvbm5zUWhEelhZdXVfUHZRRi1E?oc=5",
@@ -9,21 +35,8 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 0,
+  "n": 2,
   "hora": "29/12 08:16"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Por Dentro de Tudo",
-  "titulo": "Farmácia vira refúgio de cachorros no calorão de Vespasiano",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbC1QZ202aWcxUU5DUlRHMldBdGQzVUM0RTFYN0VXeF92elB1aXBmNktRQ05UQWxENmJKdWdGUElYVTlMX3RrUU5OaDhXZ3czeURiNkpzakUwalFCQ1BRaW5seV9tRi1leHNBclJsRGpuM0VHLU9UQlZ2RlZWSHRMcjZiSlcxODJjVlE?oc=5",
-  "ts": 1798542900,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": true,
-  "n": 1,
-  "hora": "29/12 08:15"
  },
  {
   "bloco": "rmbh",
@@ -35,7 +48,7 @@
   "concorrente": false,
   "prio": 3,
   "ja_no_site": false,
-  "n": 2,
+  "n": 3,
   "hora": "29/12 07:23"
  },
  {
@@ -48,7 +61,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 4,
   "hora": "28/12 22:41"
  },
  {
@@ -61,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 5,
   "hora": "28/12 21:40"
  },
  {
@@ -74,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 6,
   "hora": "28/12 20:58"
  },
  {
@@ -87,7 +100,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 6,
+  "n": 7,
   "hora": "28/12 20:38"
  },
  {
@@ -100,7 +113,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 7,
+  "n": 8,
   "hora": "28/12 16:56"
  },
  {
@@ -113,7 +126,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 8,
+  "n": 9,
   "hora": "28/12 15:53"
  },
  {
@@ -126,7 +139,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 9,
+  "n": 10,
   "hora": "28/12 10:24"
  }
 ]
