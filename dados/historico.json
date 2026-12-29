@@ -3044,5 +3044,19 @@
   "fonte": "Itatiaia e Diário do Comércio",
   "arte": "artes/2026-12-29/2912_rodoanel.jpg",
   "media_id": "18116329703462267"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "06:19",
+  "id": "2912_calor",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Santa Luzia tem último dia de alerta vermelho de calor; máxima é de 34°C nesta terça (29)",
+  "titulo_orig": "",
+  "link": "https://apiprevmet3.inmet.gov.br/previsao/3157807#2026-12-29",
+  "fonte": "Inmet e O Tempo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]

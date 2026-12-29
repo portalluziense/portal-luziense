@@ -49,5 +49,15 @@
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-29/2912_cartao.jpg",
   "zoom": 120,
   "legenda": "🚌 Um cartão só para os ônibus municipais de Sabará e para os metropolitanos.\n\nA Prefeitura de Sabará anunciou que as linhas municipais passam a usar o sistema Ótimo em 4 de janeiro. Com isso, quem já tem o cartão dos ônibus metropolitanos poderá usar o mesmo nas linhas da cidade.\n\n📍 Quem precisa do cartão pode retirar nesta quarta (30) e de 4 a 8 de janeiro, das 9h às 12h e das 13h às 16h30:\n• Ravena: Rua Benedito Saturnino da Rocha, 140\n• Nossa Senhora de Fátima: Rua Minas Nova, 290\n• Adelmolândia: Rua José Rodrigues, 709\n• Itacolomi: Rua Itajubá, 535\n• Santo Antônio: Av. Doutor Henrique de Melo, 1\n• Valparaíso: Rua Diamante, 108\n• Centro: 61º Batalhão da PM, na Praça Getúlio Vargas\n\nSegundo o prefeito Sargento Rodolfo, os dados do cartão vão ajudar a ajustar rotas e horários.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Sabara\n\nFonte da foto: Reprodução/Prefeitura de Sabará\nFonte da matéria: Itatiaia"
+ },
+ {
+  "id": "2912_calor",
+  "so_site": true,
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "fonte": "Inmet e O Tempo",
+  "link": "https://apiprevmet3.inmet.gov.br/previsao/3157807#2026-12-29",
+  "titulo": "Santa Luzia tem último dia de alerta vermelho de calor; máxima é de 34°C nesta terça (29)"
  }
 ]
