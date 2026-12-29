@@ -3072,5 +3072,33 @@
   "fonte": "Itatiaia",
   "arte": "artes/2026-12-29/2912_cartao.jpg",
   "media_id": "18141408017497936"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "07:16",
+  "id": "2912_passagem",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Ônibus metropolitano sobe 7,88% em 9 de janeiro; em Santa Luzia, vai a R$ 9,65",
+  "titulo_orig": "Passagens de ônibus da Grande BH sobem 7,88% em 9 de janeiro; veja novos preços",
+  "link": "https://www.otempo.com.br/cidades/2026/12/29/passagens-de-onibus-da-grande-bh-sobem-7-88-em-9-de-janeiro-veja-novos-precos",
+  "fonte": "O Tempo e Diário do Transporte",
+  "arte": "artes/2026-12-29/2912_passagem.jpg",
+  "media_id": "18138345154682950"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "07:16",
+  "id": "2912_belooriente",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO ORIENTE",
+  "titulo": "BR-381 amanhece fechada em Belo Oriente após incêndio em caminhão-tanque; motorista morreu",
+  "titulo_orig": "BR-381 tem horas de interdição total após acidente com caminhão-tanque",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/br-381-tem-horas-de-interdicao-total-apos-acidente-com-caminhao-tanque/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
