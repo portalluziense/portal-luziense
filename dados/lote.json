@@ -1,30 +1,53 @@
 [
  {
-  "link": "https://www.otempo.com.br/cidades/2026/12/28/guarda-municipal-de-bh-passa-a-ter-acesso-a-sistemas-de-seguranca-do-estado-apos-acordo",
-  "titulo": "Guarda Municipal de BH vai ter acesso a sistemas de segurança do Estado em 2027",
-  "fonte": "O Tempo",
+  "id": "2912_rodoanel",
   "bloco": "rmbh",
-  "concorrente": false,
-  "gnews": false,
-  "titulo_orig": "Guarda Municipal de BH passa a ter acesso a sistemas de segurança do estado após acordo",
-  "img": "https://midias.em.com.br/_midias/jpg/2026/12/28/1000x1000/1_tec-1986-68515589.jpg",
-  "texto": "A Guarda Civil Municipal de Belo Horizonte terá acesso a sistemas de segurança do governo de Minas após um acordo de cooperação válido por 60 meses entre o estado e a prefeitura. As duas administrações formalizaram a parceria na tarde desta segunda-feira (28/12), na sede da Secretaria de Estado de Justiça e Segurança Pública (Sejusp), na Cidade Administrativa. A medida busca ampliar a troca de informações e melhorar a atuação conjunta das forças de segurança.\nOs acordos estabelecem duas frentes de integração e devem começar a valar na prática no primeiro semestre de 2027. A primeira prevê o compartilhamento de dados e informações por meio da Base Integrada de Segurança Pública (BISP). A segunda permite que a Guarda Municipal tenha acesso aos sistemas de Registro de Eventos de Defesa Social (REDS) e de Controle de Atendimento e Despacho (CAD), além do Centro Integrado de Atendimento e Despacho (CIAD).\nCom a integração, a corporação poderá acessar informações utilizadas pelas forças estaduais de segurança. Segundo a proposta, a medida deve facilitar o planejamento das ações, ampliar a coordenação entre as instituições e contribuir para a prevenção de crimes e a melhoria do atendimento à população.\nA parceria não prevê transferência de recursos financeiros entre o estado e o município. Para viabilizar o uso das ferramentas, a Sejusp também oferecerá capacitação aos servidores da Guarda Municipal, por meio da Academia Estadual de Segurança Pública e em articulação com o Sistema Integrado de Segurança Pública (Sisp).\nO compartilhamento de dados seguirá a legislação e os protocolos de segurança. O acesso às plataformas terá credenciais individuais, controle de usuários, rastreabilidade e mecanismos de auditoria.\nA assinatura dos acordos contou com representantes das principais forças de segurança de Minas Gerais. Participaram o secretário-adjunto da Sejusp, Edgard Estevo da Silva; a comandante-geral da Polícia Militar, Cleide Barcelos dos Reis Rodrigues; o representante do comando-geral do Corpo de Bombeiros, tenente-coronel Rocha; e a chefe da Polícia Civil, Letícia Baptista Gamboge Reis.\nPela Prefeitura de Belo Horizonte, estiveram presentes o secretário municipal de Segurança e Prevenção, Márcio Lobato Rodrigues; o chefe de gabinete da pasta, Silvio Piragibe Portugal Tambasco; e o comandante da Guarda Civil Municipal, Júlio César Pereira de Freitas.\nComentários\nDenunciar comentário",
-  "credito_foto": "Mauricio Vieira/Ascom Sejusp",
-  "id": "2812_guarda",
-  "foto": "fotos/2812_guarda.jpg",
   "portal": "luziense",
-  "ed": "BELO HORIZONTE",
+  "ed": "SANTA LUZIA",
+  "fonte": "Itatiaia e Diário do Comércio",
+  "concorrente": false,
+  "link": "https://www.itatiaia.com.br/politica/justica-libera-analise-de-licencas-por-trechos-do-rodoanel-de-bh-e-marca-conciliacao-para-janeiro/",
+  "titulo_orig": "Justiça libera análise de licenças por trechos do Rodoanel de BH e marca conciliação para janeiro",
+  "titulo": "Rodoanel: Justiça libera análise de licenças em trecho que passa por Santa Luzia",
+  "foto": "fotos/2912_rodoanel.jpg",
   "assunto": [
-   0.045,
-   0.335,
-   0.835,
-   0.6
+   0.05,
+   0.06,
+   0.97,
+   0.36
   ],
-  "legenda": "🚓 A Guarda Municipal de BH vai passar a usar sistemas de segurança do Estado, os mesmos em que são registradas ocorrências e despachadas equipes.\n\nO acordo entre o Governo de Minas e a Prefeitura de Belo Horizonte foi assinado nesta segunda-feira (28), na Cidade Administrativa. A previsão é que comece a funcionar na prática no primeiro semestre de 2027.\n\nOs agentes terão acesso ao registro de ocorrências (REDS), ao controle de atendimento e despacho (CAD) e à base integrada de dados da segurança pública. Antes, vão passar por capacitação do Estado.\n\nO acordo vale por 60 meses e não prevê repasse de dinheiro. Cada consulta terá credencial individual e poderá ser auditada. Para quem sai de Santa Luzia para trabalhar ou estudar em BH, a promessa é de mais integração entre a Guarda, as polícias e os bombeiros na capital.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #GuardaMunicipal #Segurança\n\nFonte da foto: Mauricio Vieira/Ascom Sejusp\nFonte da matéria: O Tempo e Estado de Minas",
-  "foco": "-54.0px 0.0px",
+  "credito_foto": "Imagem: Reprodução/Rodoanel BH",
+  "foco": "0.0px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-28/2812_guarda.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-28/2812_guarda.jpg"
+  "arte": "artes/2026-12-29/2912_rodoanel.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-29/2912_rodoanel.jpg",
+  "legenda": "🛣️ O projeto do Rodoanel, que corta Santa Luzia, teve um novo capítulo na Justiça.\n\nNesta segunda-feira (28), o presidente do TRF-6, desembargador Ricardo Machado Rabelo, autorizou que as licenças ambientais das Alças Norte e Oeste sejam analisadas trecho por trecho. O traçado da Alça Norte passa por Santa Luzia.\n\n⚠️ Isso não libera o início das obras. Para cada licença, o órgão ambiental terá que comprovar que o trecho é independente e que não prejudica a consulta às comunidades tradicionais, que continua obrigatória. A comunidade de Pinhões, em Santa Luzia, está entre as citadas no processo.\n\n📅 Uma audiência de conciliação foi marcada para 12 de janeiro, com o Estado, a federação das comunidades quilombolas, a concessionária e órgãos públicos.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Rodoanel\n\nFonte da foto: Reprodução/Rodoanel BH\nFonte da matéria: Itatiaia e Diário do Comércio"
+ },
+ {
+  "id": "2912_cartao",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SABARÁ",
+  "fonte": "Itatiaia",
+  "concorrente": false,
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/onibus-municipais-de-cidade-da-grande-bh-passarao-a-aceitar-cartao-metropolitano/",
+  "titulo_orig": "Ônibus municipais de cidade da Grande BH passarão a aceitar cartão metropolitano",
+  "titulo": "Ônibus de Sabará vão aceitar o cartão Ótimo a partir de 4/1; veja onde retirar",
+  "foto": "fotos/2912_cartao.jpg",
+  "assunto": [
+   0.54,
+   0.32,
+   0.99,
+   0.68
+  ],
+  "credito_foto": "Foto: Reprodução/Prefeitura de Sabará",
+  "foco": "-1080.0px -270.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-29/2912_cartao.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-29/2912_cartao.jpg",
+  "zoom": 120,
+  "legenda": "🚌 Um cartão só para os ônibus municipais de Sabará e para os metropolitanos.\n\nA Prefeitura de Sabará anunciou que as linhas municipais passam a usar o sistema Ótimo em 4 de janeiro. Com isso, quem já tem o cartão dos ônibus metropolitanos poderá usar o mesmo nas linhas da cidade.\n\n📍 Quem precisa do cartão pode retirar nesta quarta (30) e de 4 a 8 de janeiro, das 9h às 12h e das 13h às 16h30:\n• Ravena: Rua Benedito Saturnino da Rocha, 140\n• Nossa Senhora de Fátima: Rua Minas Nova, 290\n• Adelmolândia: Rua José Rodrigues, 709\n• Itacolomi: Rua Itajubá, 535\n• Santo Antônio: Av. Doutor Henrique de Melo, 1\n• Valparaíso: Rua Diamante, 108\n• Centro: 61º Batalhão da PM, na Praça Getúlio Vargas\n\nSegundo o prefeito Sargento Rodolfo, os dados do cartão vão ajudar a ajustar rotas e horários.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Sabara\n\nFonte da foto: Reprodução/Prefeitura de Sabará\nFonte da matéria: Itatiaia"
  }
 ]

@@ -1,6 +1,32 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "Conexão 424",
+  "titulo": "Sabará adota cartão metropolitano para ônibus municipais a partir de janeiro",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNREgzVG1RVElfeVFveVBVNXVYSWpFZEc1ZVNDWURMSGNWQlJULXB5d2thd2VMQzB2UHN0ODRWd19SR2FnNG91QUs3TzNKWmNXaFRCTzJpRjBfeXA2T0J1aTRPMS1YRDg5bW5QZUNWcHM0UmxtbG9DYzc2NHdkbWFMMmd4MkRMQ2IxbUxxdTBmSUpPdEU5S3VyM3B6YzVRTVR6LU01WU9iVlZ1NXc?oc=5",
+  "ts": 1798520244,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "29/12 01:57"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Espaço do Povo",
+  "titulo": "Filipe Catira morre aos 35 anos após ser baleado na cabeça em Santa Luzia",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zaGJKXy1Vb0Y5czhwVF9mTjFRWGZLODlRWnI2Qnh6OHR5MzB6QmhBZ3ZvNjUwcWpyVDlUYmtxcUlWdm5lX3dLQjhBZW9TNXNXNmpFdS03cS05ZVpJR1RzZlZlQ1M1bFRjcXMxbQ?oc=5",
+  "ts": 1798508472,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 1,
+  "hora": "28/12 22:41"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Por Dentro de Tudo",
   "titulo": "Morre Bilé, ex-prefeito que governou Santa Luzia por dez anos em dois mandatos",
   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd2NXNnpRNDlRNE1URGJjYXRHc2k5YkVfdjlsYm1zdF9yNWhKbG1xalQzOHk1SHNlNXVnWTF4Um1renZDNzlDUFZPdS1va1hObW1pVzBodDdZVklkcVdiVWQ0XzAxeUpTRUsyclRYc3FDSGpla0JVSFhjNjBpUEtBZ1JCTDFuTkE?oc=5",
@@ -9,7 +35,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 0,
+  "n": 2,
   "hora": "28/12 21:40"
  },
  {
@@ -22,34 +48,21 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 1,
+  "n": 3,
   "hora": "28/12 20:58"
  },
  {
   "bloco": "rmbh",
-  "fonte": "R7",
-  "titulo": "Acidente na BR-381 em Caeté resulta em uma morte e feridos",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQnJELW9vM0pDMXlRMlUzU0h5YTAwbmhtNVdyOERBdzlVMS10TVVxb0dhOVlkY1YyZmRvQ1pSeWhBcUNfOTEtWmtfUEEtLUpqWEJuUFkyOXltbHFuQUYzYU5aWDFnVndHN0J6NkVOUExnWG9QUDhCUGxOMHdJVEN5VFhJTlR5NUQtejhXTzV6UnMxaF85eFJrN1A0cDZHS1NHODFjSTJwMzRMVmdFeFJ6dnJxVUhaVXpHWFpuS29R?oc=5",
-  "ts": 1798500134,
+  "fonte": "www.radiocatedraljf.com.br",
+  "titulo": "PJF rescinde contrato com empresa que faria obras do Córrego Santa Luzia",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNDNlWjlOY2RkcV9tN2tyU0h0UDR1ZUZMNzRMMXdmdU1xVExmZ3BmbDRaVmxHUDRhblhEekN3TUNpa3IyWkViYjh3dVBtWWNqWmhiX3NQLTBTck16RHk4WWhHdUVkQXowaWZtLVA3NE5UaUNDbnk1eHFMdmNhZ20wMjRwdFBrMU1PZE94VDhSQlh4Rlo1UEVyUVRicjdRM1pZT0R5X1Z5d251R29rUkdwSl9mUUxpWDdJ?oc=5",
+  "ts": 1798501116,
   "gnews": true,
   "concorrente": false,
-  "prio": 2,
+  "prio": 1,
   "ja_no_site": false,
-  "n": 2,
-  "hora": "28/12 20:22"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Por Dentro de Tudo",
-  "titulo": "Jaboticatubas ganha nove veículos zero para a saúde, com van adaptada",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZlcya1JaQ2FXVjBxVEprQTBSczFYRWMxYldLWHNzTlRzaTEtRDFvSDZWd3JPa0NCU01zZGpZOTRrUFROd21zM1gtN3VwNzJmRlViUkRCRk9MOVhYZW1PWEZDTFhDVjdGUWlTSDVmUU8zQmlhUWFvU25UaHY2SDBZY2dfZkpxQ3Nmb2Rj?oc=5",
-  "ts": 1798495200,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 3,
-  "hora": "28/12 19:00"
+  "n": 4,
+  "hora": "28/12 20:38"
  },
  {
   "bloco": "rmbh",
@@ -61,34 +74,8 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
-  "hora": "28/12 15:53"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "BH 24 Horas",
-  "titulo": "Polícia Civil investiga ameaça e tentativa de atropelamento de passageiras em Sabará",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX1dfYllUblhJRmhPWHdPUXhhaElxMU44cHJBSTNNYWhoTlpqYzNWZ25KT2dHSFI4RXQyMjAtazlabHdUUVlSWUVUc3Q0MlhMWUl1VkZxZm1kT2F6eF8zMWJ2STl5ZVYzS0dCc1M5MEhpbnF5N1AyVWkwakFwXzNLOVhYbllMUFBidTVueUNyZDUyRjlrZWotSGtLeHZ2NkZWZmx3SGwtTGFuT2ZrR3VhdFp5dnlNMXdXNXQtbldTbkw?oc=5",
-  "ts": 1798482853,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
   "n": 5,
-  "hora": "28/12 15:34"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Jornal Panorama Minas",
-  "titulo": "Emenda impositiva indicada pelo vereador Irmão Josué beneficia Projeto Semente do Bem em Vespasiano",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcDhkSFJpM1QzcVE4UUtlNm9lM1FpR2JGYlFpdzJLY1A0dlZ5VnV4YnhSSVY2dGNOUWc1NjEwNHpZTFRQSVB4NGRfVDREQW9jLWliNmRXdXNqdFFxUGctVGEtVGVKd2EzaWRvelMzVHphY0pZdG05a25uZTJXYmNZMUVPUV9GckZLenBBZW5RTzYtR1gwSE5ERkFnYmswNUp6bTdoelN1WUd3aXdXaWdSdDgzdmNIVWRoYUdYY3RNd1dla3JzaEU2OENrd2t3UDc4?oc=5",
-  "ts": 1798482106,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 6,
-  "hora": "28/12 15:21"
+  "hora": "28/12 15:53"
  },
  {
   "bloco": "rmbh",
@@ -100,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 7,
+  "n": 6,
   "hora": "28/12 10:24"
  },
  {
@@ -113,8 +100,21 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 8,
+  "n": 7,
   "hora": "28/12 08:55"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "G1",
+  "titulo": "Povoado de Santa Luzia recebe evento de Natal com música, poesia e solidariedade",
+  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORkxya0lIbS1BcjVBUGpTOTI2UE44MlBQYVR1WnNQdXJubVRNcUZLUm1wVFdrZHc4QUxLWkZfdjh3bXl5MzN6WklRNlVVUXJQOUV0b2M2ZVRSRkZsRUNwRFVOMUQxeldVR19TeEFVM1Rac2pPT3VlOTFHZ25OMW9aamtnQ1ctczBCUFZtX1FQX0hRQ3hwYVZ3UFhDZnVEa29aZHppbnE5VU4yOW5CWXl2U3NzZ3lYQ2NzdFo5SFJSZ2Fad19jaGl0d1hCTko2a3M5MWcxQVVIVEN0TTFlbTdzeVBJd2xpUldTZkxuS9IB-wFBVV95cUxOaGhnVnptYm9mV3VXLXpHQ0Z3RldNYUlNQWtZRW92NTR6Q2d6QnRINTZ3cXNHMkpUa1lSZkcxM2JkMEFKa3BBRXJxR3FIZlNFamlfSzBaUGx1dU1mYXY4MmhlY0laeXFGaVdhZzFKOTcxaXVPNTNsczhQMzRqdWw4Sk5pRjU5dmFiVDBtZklWOHoyekRpZmFlYzNvZjVxaXluMEl0TnNfY19xS0lvY1YzTXozQUZwR2dOYUI5c0hkVllibGJSSFBrVFBuS0IwOTUzTlV6X2d3dDlXaGJOY3JLZGRyZ2pWeC1tZHUxWnhuMlFUWnByQVRXOGhLdw?oc=5",
+  "ts": 1798457991,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 8,
+  "hora": "28/12 08:39"
  },
  {
   "bloco": "rmbh",
@@ -128,5 +128,18 @@
   "ja_no_site": false,
   "n": 9,
   "hora": "28/12 08:04"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Linha Verdade",
+  "titulo": "Motociclista sem habilitação fica ferido em colisão na Santa Luzia, em Criciúma",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMWZKQ1VuUzE2UnN3djFlaG5QOTRWRENEOXVwMnE2VEQ3eDR2S3pJZ1JSbUUwZ2JpOUFibURJOElLWHQ1akltenVqbUhZeTVkYkFKVDlNTVIteFJHRHFIdm10cWRxWmQySHlMa2stQ0FoYjFXTVNkaWRmVFVLZUF3ZzRvR3M1dFFUWjEzU3Fzc21sM3JJdFQ2YWx0cVc0c2Q4dHdJVTZGQ0U4WjJiYmc?oc=5",
+  "ts": 1798455720,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 10,
+  "hora": "28/12 08:02"
  }
 ]
