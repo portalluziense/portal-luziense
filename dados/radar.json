@@ -1,6 +1,32 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "BH 24 Horas",
+  "titulo": "Morte de Filipe “Catira” é investigada pela Polícia Civil em Santa Luzia",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWR0VVc3eGU2d05xQlc0Nk0tdnNzMF9BS0ZCcGUtQ1dnQTk0R0lCMk04UHVNRUhkT3VMdk5XWVVwRVAxQU5pbDJ1WGJSaGNoU1lZZ04zVlp3TmttRC1LSEY5VFRoZ1lyWmd5VGNxZnQ1cm14YmNEMFFndHM3Vk9BSGZIbUlhZE9FbjFyVnVEMzFuNml5VTdRb1hlVnVoeXRaMGFuNG5wQ2NheWFaNHc?oc=5",
+  "ts": 1798502318,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "28/12 20:58"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "R7",
+  "titulo": "Acidente na BR-381 em Caeté resulta em uma morte e feridos",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQnJELW9vM0pDMXlRMlUzU0h5YTAwbmhtNVdyOERBdzlVMS10TVVxb0dhOVlkY1YyZmRvQ1pSeWhBcUNfOTEtWmtfUEEtLUpqWEJuUFkyOXltbHFuQUYzYU5aWDFnVndHN0J6NkVOUExnWG9QUDhCUGxOMHdJVEN5VFhJTlR5NUQtejhXTzV6UnMxaF85eFJrN1A0cDZHS1NHODFjSTJwMzRMVmdFeFJ6dnJxVUhaVXpHWFpuS29R?oc=5",
+  "ts": 1798500134,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 1,
+  "hora": "28/12 20:22"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Por Dentro de Tudo",
   "titulo": "Jaboticatubas ganha nove veículos zero para a saúde, com van adaptada",
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZlcya1JaQ2FXVjBxVEprQTBSczFYRWMxYldLWHNzTlRzaTEtRDFvSDZWd3JPa0NCU01zZGpZOTRrUFROd21zM1gtN3VwNzJmRlViUkRCRk9MOVhYZW1PWEZDTFhDVjdGUWlTSDVmUU8zQmlhUWFvU25UaHY2SDBZY2dfZkpxQ3Nmb2Rj?oc=5",
@@ -9,7 +35,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 0,
+  "n": 2,
   "hora": "28/12 19:00"
  },
  {
@@ -22,7 +48,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 1,
+  "n": 3,
   "hora": "28/12 15:53"
  },
  {
@@ -35,7 +61,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 2,
+  "n": 4,
   "hora": "28/12 15:39"
  },
  {
@@ -48,7 +74,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 3,
+  "n": 5,
   "hora": "28/12 15:34"
  },
  {
@@ -61,7 +87,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 4,
+  "n": 6,
   "hora": "28/12 15:21"
  },
  {
@@ -74,60 +100,8 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 5,
-  "hora": "28/12 14:07"
- },
- {
-  "bloco": "comercio",
-  "fonte": "Por Dentro de Tudo",
-  "titulo": "VÍDEO: Motorista de app dá ré e atropela passageiras em Sabará",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNVVSWjhXczlGb0tXV3NGYjBLZ1pob0NDNDlFeEdoMlJCMmZCSjU1QkJzY1c0WlpDMkFKQWM1V3lMV2pQTVNKMTZPNmVBNmoxNlMtR3lfQXZrVVRTdnVVTngzdHZIeVVYckZyQjhEbWtIeWgwTlNfczVKSW50TGk3STlpQjd2QzFaUDlFaGhQYmxlT09vNGlBbg?oc=5",
-  "ts": 1798472940,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": true,
-  "n": 6,
-  "hora": "28/12 12:49"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Por Dentro de Tudo",
-  "titulo": "GER prende homem com pistola na porta de adega em Vespasiano",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlMG1IQlpQYkw4Y3hYWmdzeGJGV0l3cDFZRURtUGo5aVpEYXJCTFpvcUdwQjNOZ0xhTlVsbmtXMnkwd1dmbUtIMkI2aU01Y2lyQjRpQzh6aWFZZlFEcjlaRkdpM1AtY3ExRXJsWDRROTRIMkRSZUpONTdIQ0xfQQ?oc=5",
-  "ts": 1798472700,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
   "n": 7,
-  "hora": "28/12 12:45"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "DiviNews",
-  "titulo": "Acidente com dois veículos termina com uma morte e mobiliza equipes de resgate na BR-381 em Belo Horizonte",
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdU1IQzQwYmE3NEY2UGFoaTgyVFIyRlcyRXh6Y0pWRERoc1NVcEVBRjltOWs1THZMR0RzTm8wRWZIQ1lhT3ZqSnk0NmoyOEN0VDlkVURBaWJnbXI2SDh3U1FMLTItNGpRSVNkZ0dtVHdJeHJvSm9Nc0dIVXBqZHE2a0VuZkdMRnNOTDhERWJmR3Q0OXY5aFM0YVlxVzhMZnNUNERSRk9aeE44bXZ6QzFOSzZlTkZtdVNXbkRVV01zd0swOFJVUE5zTmtwRFRmVlp1b2NPM1pB?oc=5",
-  "ts": 1798472445,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 8,
-  "hora": "28/12 12:40"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "bhaz.com.br",
-  "titulo": "VÍDEO: Motorista de aplicativo joga veículo sobre mulheres, que denunciam tentativa de atropelamento em Sabará",
-  "link": "https://bhaz.com.br/noticias/minas-gerais/video-motorista-de-aplicativo-joga-veiculo-sobre-mulheres-que-denunciam-tentativa-de-atropelamento-apos-discussao/",
-  "ts": 1798472256,
-  "gnews": false,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 9,
-  "hora": "28/12 12:37"
+  "hora": "28/12 14:07"
  },
  {
   "bloco": "rmbh",
@@ -139,7 +113,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 10,
+  "n": 8,
   "hora": "28/12 10:24"
  },
  {
@@ -152,7 +126,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 11,
+  "n": 9,
   "hora": "28/12 08:55"
  },
  {
@@ -165,20 +139,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 12,
+  "n": 10,
   "hora": "28/12 08:04"
- },
- {
-  "bloco": "comercio",
-  "fonte": "Por Dentro de Tudo",
-  "titulo": "Oito dias sem água em Santa Luzia: morador divide baldes e Copasa não dá prazo",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNzV3MHgzZk0wTUg0RHpmNDN0SlV1UGxDVnB5OW93VEQxVWJ6X1hySm1NOWhaOHRKVm5JTjFTeUc3aWxlMVF1R1dJZFIxeDduRno3LVpDWlQxUFpUU0prdU9fcndhQTNCeUtXSm5WOU1YckQzaW9UVW9aaXEyTkVmd1hNc3Y2UQ?oc=5",
-  "ts": 1798452000,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 13,
-  "hora": "28/12 07:00"
  }
 ]
