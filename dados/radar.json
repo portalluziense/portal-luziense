@@ -1,6 +1,19 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "Via Trolebus",
+  "titulo": "Grande BH: ônibus metropolitanos sobem 7,88%",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN2xuM0YweFFDQkt4dXFXTVZudGQzQnR5dHJzRExSR2x5ZHQxM192MEMzd09aSC1IT3lhcVlrT1MwelU4eXE5MlNTZmtSSlMtQUJGZ3Jyd3V1cW5KdURQT1NmVkt4TlZuckVIcG5KRE9VUXBNdFJpdE01dGZwQXBjTlNMUQ?oc=5",
+  "ts": 1798539816,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 3,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "29/12 07:23"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Espaço do Povo",
   "titulo": "Filipe Catira morre aos 35 anos após ser baleado na cabeça em Santa Luzia",
   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zaGJKXy1Vb0Y5czhwVF9mTjFRWGZLODlRWnI2Qnh6OHR5MzB6QmhBZ3ZvNjUwcWpyVDlUYmtxcUlWdm5lX3dLQjhBZW9TNXNXNmpFdS03cS05ZVpJR1RzZlZlQ1M1bFRjcXMxbQ?oc=5",
@@ -9,7 +22,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 0,
+  "n": 1,
   "hora": "28/12 22:41"
  },
  {
@@ -22,7 +35,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 1,
+  "n": 2,
   "hora": "28/12 21:40"
  },
  {
@@ -35,7 +48,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 2,
+  "n": 3,
   "hora": "28/12 20:58"
  },
  {
@@ -48,7 +61,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 4,
   "hora": "28/12 20:38"
  },
  {
@@ -61,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 5,
   "hora": "28/12 15:53"
  },
  {
@@ -74,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 6,
   "hora": "28/12 10:24"
  },
  {
@@ -87,7 +100,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 6,
+  "n": 7,
   "hora": "28/12 08:55"
  },
  {
@@ -100,33 +113,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 7,
-  "hora": "28/12 08:39"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Rádio Alto Minho",
-  "titulo": "UPGALL denuncia novo ataque de lobo ibérico em Santa Luzia com morte de um garrano",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR1dBU2Zhb3NMVDQ1dUpmcFJlY01hTjZTUVNLV2IzR2ZfMzB5ZlAxTkhpT2RYSWtVYWdkVEU4SERMelF2Z1d2Z0tTVWktVkl3TWtLUUk2bHhrOTg2QVB2SEp5ZVM2azdlQkN2cFBQWkNjNGkxcW91ekRUbHdUd1Y3MGQyXzZiMTdiWjF3ZGMtaHNld0I2bVUybW1xYWFjdDNBRGxqNENMcTZyVkdNWXRXR0Vncw?oc=5",
-  "ts": 1798455840,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
   "n": 8,
-  "hora": "28/12 08:04"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Linha Verdade",
-  "titulo": "Motociclista sem habilitação fica ferido em colisão na Santa Luzia, em Criciúma",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMWZKQ1VuUzE2UnN3djFlaG5QOTRWRENEOXVwMnE2VEQ3eDR2S3pJZ1JSbUUwZ2JpOUFibURJOElLWHQ1akltenVqbUhZeTVkYkFKVDlNTVIteFJHRHFIdm10cWRxWmQySHlMa2stQ0FoYjFXTVNkaWRmVFVLZUF3ZzRvR3M1dFFUWjEzU3Fzc21sM3JJdFQ2YWx0cVc0c2Q4dHdJVTZGQ0U4WjJiYmc?oc=5",
-  "ts": 1798455720,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 9,
-  "hora": "28/12 08:02"
+  "hora": "28/12 08:39"
  }
 ]
