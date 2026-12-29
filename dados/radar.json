@@ -1,16 +1,29 @@
 [
  {
   "bloco": "rmbh",
-  "fonte": "Rádio Itatiaia",
-  "titulo": "Morre Fernando Antônio de Castro, ex-prefeito de Caeté, aos 78 anos",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS1ZVTVE4T0FvM1FjVU9mbngwaVdndk1kbU9NTmczX2lQWUQ5WXZWUkprdnZNSlRhVk9jNlZnS2pWRVRUSlBFQWpBdjdLeU1qOFdoNlBvWk8td2VwYV9DOHIyaldYcGJLb0RINjNuWGg1ZXhaWWN1MndfMzIxTjUwdUVYTy1ZSTA3YnlDTVdOUU5RNkUxaFRRWkUzMlMzeldMbUE4Vmpn?oc=5",
-  "ts": 1798567698,
+  "fonte": "Por Dentro de Tudo",
+  "titulo": "Ônibus municipal de Santa Luzia passa a custar R$ 2,60 em 2027; domingo segue de graça",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLXFjcWprVzBmYlFmUTJ3cGxESGFSRDRlQkJwWUxra0szeFhyOHdNaU56Y2lUa2FZQVY2dnA4S2t3MUIzZ2VSaXJwamQzQUZzdzdCZXBmN0FuOVNlYm5mSkVCOTFhZG9LZDlZNXBHRkFkRjFTYWpHSEIyVmpBTWtrdmRZREJLcjJEM3puWnd1ZEJhekZfc2NRUXBDRzFfTXJYMzBYS0JDdk5wUjk5bkZaZHRERWd3UQ?oc=5",
+  "ts": 1798574400,
   "gnews": true,
   "concorrente": false,
-  "prio": 2,
+  "prio": 1,
   "ja_no_site": false,
   "n": 0,
-  "hora": "29/12 15:08"
+  "hora": "29/12 17:00"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Rádio Itatiaia",
+  "titulo": "Dois homens são mortos a tiros em frente a barbearia no bairro Céu Azul, em BH",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUx5NjBGWldtWGIta2t4dU40Q3JrRUFIeDEzSVpnc0hrNUdjbTBNNWc0NXNvOFZERi0tWHkwcmVxLVlGamFZeDNYOWxNWmNPLU0wNkVsM3pUOWhDLUxKM2pwUFRWVmpoakctbXdaWjVsQzBtYUdGdnNCMHN4T1NUU0wzcE9tNWNidDYxNDJONkhCY0lRWTd3NDZPN3EwZ3pCTW5xTXYtRnh6d2ZodlVNMXFJc3JXQQ?oc=5",
+  "ts": 1798574134,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 3,
+  "ja_no_site": false,
+  "n": 1,
+  "hora": "29/12 16:55"
  },
  {
   "bloco": "rmbh",
@@ -22,7 +35,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 1,
+  "n": 2,
   "hora": "29/12 15:02"
  },
  {
@@ -35,21 +48,8 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 2,
-  "hora": "29/12 14:59"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Tecle Mídia",
-  "titulo": "Assalto a motorista de aplicativo em Contagem termina com dois suspeitos mortos em confronto com a PM em Sabará",
-  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQzhDZzJnbjFncDFXSnlJOTZxcFVYS2ZyS0ZsUjA2TVhWR1JmOVJKTUtLdWZvY1V0LS1hWEE1VFBvWWRhdEg1ZVJuSTdFRDU2bEt3dTVwMUQ4a2EwemswV2Z2TU9Jc2hVWkx6SG11UUlrbzJ3Q3ZtZlBjcWJZeTN1bVI1blpWZGZIbFVkOHlMa3VXRkZFbkVjc0dIY29scktfY1ota1gyTU5Pb2swcWVZYTJhWFdzZmN4QVVRVHFZSk9KQzk5Ty1sUlNuSDVVWk14Vk5lb2tfbU5Xd2pFNlFV?oc=5",
-  "ts": 1798560043,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": true,
   "n": 3,
-  "hora": "29/12 13:00"
+  "hora": "29/12 14:59"
  },
  {
   "bloco": "rmbh",
@@ -105,58 +105,6 @@
  },
  {
   "bloco": "rmbh",
-  "fonte": "Rádio Itatiaia",
-  "titulo": "Veja o preço da passagem de cada ônibus metropolitano da Grande BH com o novo reajuste",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWm1MUDZHLTNNR2ZNX2Z2NEpPS3BNa01xNUVWWE9xQmEwNDZvS21qRjM3VW1EcDlmNjRJQTNvZHBxYk92YlRqd2o2UTNuRXlHcG1YRThPY01Rbk9YLXg3SDJDNDJGNzIzazAwdEFfV3NaUmdoeVpGeHpONzZMd2hjeTJQTkpVX3ZiVjRQZXNvTjYzaFVUU0VJMUZQN2U0d0JwV1ZDWHNGLUJIYlpZbTU1OG5nZzZIX05fN1RzQUVwcklHa2ppdDFXOUE5em84dw?oc=5",
-  "ts": 1798544684,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 3,
-  "ja_no_site": false,
-  "n": 8,
-  "hora": "29/12 08:44"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Linha Verdade",
-  "titulo": "Jovem é esfaqueado no peito e corre risco de morrer no bairro Caeté, em Gravatal",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTzZFMThHeGRJeXlZZ1NqZVU2VG4yWnV2cG9UTEFncEZqUklyelFYdlY3N3hYNEVEMzJQRU1QVTBtcnQ5cUFWaXRhNFhmenBRMUJFb0ZpOS1ub3FlVWtNZFRLNjc3UHpQZXVjM2tHOFlVWmlyeFpYVGljZGZhaGZ5YU5FNXlnUnFDZ1RYVEd0ZWZyTUZsNkllYkdvbm5zUWhEelhZdXVfUHZRRi1E?oc=5",
-  "ts": 1798542960,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 9,
-  "hora": "29/12 08:16"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Por Dentro de Tudo",
-  "titulo": "Farmácia vira refúgio de cachorros no calorão de Vespasiano",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbC1QZ202aWcxUU5DUlRHMldBdGQzVUM0RTFYN0VXeF92elB1aXBmNktRQ05UQWxENmJKdWdGUElYVTlMX3RrUU5OaDhXZ3czeURiNkpzakUwalFCQ1BRaW5seV9tRi1leHNBclJsRGpuM0VHLU9UQlZ2RlZWSHRMcjZiSlcxODJjVlE?oc=5",
-  "ts": 1798542900,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": true,
-  "n": 10,
-  "hora": "29/12 08:15"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Via Trolebus",
-  "titulo": "Grande BH: ônibus metropolitanos sobem 7,88%",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN2xuM0YweFFDQkt4dXFXTVZudGQzQnR5dHJzRExSR2x5ZHQxM192MEMzd09aSC1IT3lhcVlrT1MwelU4eXE5MlNTZmtSSlMtQUJGZ3Jyd3V1cW5KdURQT1NmVkt4TlZuckVIcG5KRE9VUXBNdFJpdE01dGZwQXBjTlNMUQ?oc=5",
-  "ts": 1798539816,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 3,
-  "ja_no_site": false,
-  "n": 11,
-  "hora": "29/12 07:23"
- },
- {
-  "bloco": "rmbh",
   "fonte": "Espaço do Povo",
   "titulo": "Filipe Catira morre aos 35 anos após ser baleado na cabeça em Santa Luzia",
   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zaGJKXy1Vb0Y5czhwVF9mTjFRWGZLODlRWnI2Qnh6OHR5MzB6QmhBZ3ZvNjUwcWpyVDlUYmtxcUlWdm5lX3dLQjhBZW9TNXNXNmpFdS03cS05ZVpJR1RzZlZlQ1M1bFRjcXMxbQ?oc=5",
@@ -165,21 +113,8 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 12,
+  "n": 8,
   "hora": "28/12 22:41"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Por Dentro de Tudo",
-  "titulo": "Morre Bilé, ex-prefeito que governou Santa Luzia por dez anos em dois mandatos",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd2NXNnpRNDlRNE1URGJjYXRHc2k5YkVfdjlsYm1zdF9yNWhKbG1xalQzOHk1SHNlNXVnWTF4Um1renZDNzlDUFZPdS1va1hObW1pVzBodDdZVklkcVdiVWQ0XzAxeUpTRUsyclRYc3FDSGpla0JVSFhjNjBpUEtBZ1JCTDFuTkE?oc=5",
-  "ts": 1798504800,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 13,
-  "hora": "28/12 21:40"
  },
  {
   "bloco": "rmbh",
@@ -191,7 +126,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 14,
+  "n": 9,
   "hora": "28/12 20:58"
  },
  {
@@ -204,20 +139,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 15,
+  "n": 10,
   "hora": "28/12 20:38"
- },
- {
-  "bloco": "comercio",
-  "fonte": "Real News",
-  "titulo": "Criciúma: o que mudou na Praça da Santa Luzia",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT05hRUt4RFFERzVPdnpZbU1sRHp0QWlWTS1TUmpYSDN4R21yRGpqUExuQUZ1YlpmR1p4OXQ4UkpYdkthRUg3MExScVEwNjhjVzJCM0NZOXN6NlQwR1ZhRTZoVkdPUW1pWklLSUhSVGU1OThHRlYxa0ZQWHJlc1NHbTNkN3NCc1Vob09qUjhVVEZZcTlqZzhnZHJpeC1oRnZIelZOSzhXS0hKa2RLUjNDRktR?oc=5",
-  "ts": 1798487764,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 16,
-  "hora": "28/12 16:56"
  }
 ]
