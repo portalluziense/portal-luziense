@@ -3254,5 +3254,33 @@
   "fonte": "Estado de Minas",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "13:16",
+  "id": "2912_ouro",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Princípio de incêndio no Hotel Ouro Minas, em BH, assusta; brigada controlou o fogo",
+  "titulo_orig": "Incêndio é registrado no Hotel Ouro Minas, em BH, e mobiliza Bombeiros; veja vídeo",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/incendio-e-registrado-no-hotel-ouro-minas-em-bh-e-mobiliza-bombeiros-veja-video/",
+  "fonte": "Itatiaia e Rede 98",
+  "arte": "artes/2026-12-29/2912_ouro.jpg",
+  "media_id": "17928398829224296"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "13:16",
+  "id": "2912_voyage",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SABARÁ",
+  "titulo": "Roubo de carro em Contagem termina com dois suspeitos mortos após fuga por Sabará",
+  "titulo_orig": "Suspeitos armados são mortos em abordagem policial após roubo de carro na Grande BH",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/suspeitos-armados-sao-mortos-em-abordagem-policial-apos-roubo-de-carro-na-grande-bh/",
+  "fonte": "Itatiaia e Tecle Mídia",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
