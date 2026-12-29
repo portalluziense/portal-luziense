@@ -3058,5 +3058,19 @@
   "fonte": "Inmet e O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "06:34",
+  "id": "2912_cartao",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SABARÁ",
+  "titulo": "Ônibus de Sabará vão aceitar o cartão Ótimo a partir de 4/1; veja onde retirar",
+  "titulo_orig": "Ônibus municipais de cidade da Grande BH passarão a aceitar cartão metropolitano",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/onibus-municipais-de-cidade-da-grande-bh-passarao-a-aceitar-cartao-metropolitano/",
+  "fonte": "Itatiaia",
+  "arte": "artes/2026-12-29/2912_cartao.jpg",
+  "media_id": "18141408017497936"
  }
 ]
