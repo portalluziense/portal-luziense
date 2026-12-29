@@ -3282,5 +3282,33 @@
   "fonte": "Itatiaia e Tecle Mídia",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "14:19",
+  "id": "2912_mg010",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "MG-010",
+  "titulo": "MG-010 terá restrição a caminhões grandes na virada do ano; veja dias e horários",
+  "titulo_orig": "Feriado de Ano-Novo terá restrição para veículos de grande porte em rodovias estaduais de Minas Gerais",
+  "link": "https://www.agenciaminas.mg.gov.br/noticia/feriado-de-ano-novo-tera-restricao-para-veiculos-de-grande-porte-em-rodovias-estaduais-de-minas-gerais",
+  "fonte": "Agência Minas (DER-MG)",
+  "arte": "artes/2026-12-29/2912_mg010.jpg",
+  "media_id": "18004244750824862"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "14:19",
+  "id": "2912_cemig",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Fogos no Ano-Novo: Cemig orienta a soltar longe dos fios e a não tirar objeto preso na rede",
+  "titulo_orig": "Ano Novo: Cemig alerta para riscos com fogos de artifício e uso inadequado da energia elétrica durante as festas",
+  "link": "https://www.agenciaminas.mg.gov.br/noticia/ano-novo-cemig-alerta-para-riscos-com-fogos-de-artificio-e-uso-inadequado-da-energia-eletrica-durante-as-festas",
+  "fonte": "Agência Minas (Cemig)",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
