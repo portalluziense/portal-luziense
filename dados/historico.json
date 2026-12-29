@@ -3100,5 +3100,47 @@
   "fonte": "Rádio Itatiaia",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "08:17",
+  "id": "2912_avenida",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "NOVA LIMA",
+  "titulo": "Nova Lima abre licitação de R$ 296 milhões para avenida que vai ligar a cidade a BH",
+  "titulo_orig": "Nova avenida ligará Nova Lima a Belo Horizonte; edital é lançado",
+  "link": "https://www.em.com.br/gerais/2026/12/7560657-nova-avenida-ligara-nova-lima-a-belo-horizonte-edital-e-lancado.html",
+  "fonte": "Estado de Minas, Rádio Itatiaia e O Fator",
+  "arte": "artes/2026-12-29/2912_avenida.jpg",
+  "media_id": "18118040941892933"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "08:17",
+  "id": "2912_carreta",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Carreta trava em curva, atinge casa e fecha acesso do Anel Rodoviário à Teresa Cristina",
+  "titulo_orig": "Carreta atinge casa no Anel Rodoviário e interdita acesso da Teresa Cristina",
+  "link": "https://www.otempo.com.br/cidades/2026/12/29/carreta-atinge-casa-no-anel-rodoviario-e-interdita-acesso-da-teresa-cristina",
+  "fonte": "O Tempo",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "08:17",
+  "id": "2912_jabo",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "JABOTICATUBAS",
+  "titulo": "Jaboticatubas recebe 9 veículos novos para a saúde; van tem cadeira elevatória",
+  "titulo_orig": "Jaboticatubas recebe nove veículos zero quilômetro para reforçar os serviços de saúde",
+  "link": "https://jornalpanoramaminas.com.br/jaboticatubas-recebe-nove-veiculos-zero-quilometro-para-reforcar-os-servicos-de-saude/",
+  "fonte": "Jornal Panorama Minas",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
