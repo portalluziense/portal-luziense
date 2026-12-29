@@ -1,14 +1,4 @@
 {
- "noticia-2912_superanonovo": {
-  "quem": "robo-13720-1033",
-  "desde": 1798550331.3413699,
-  "min": 180
- },
- "noticia-2912_mico": {
-  "quem": "robo-14012-4032",
-  "desde": 1798551233.9395902,
-  "min": 180
- },
  "noticia-2912_enxurrada": {
   "quem": "robo-22441-1086",
   "desde": 1798553827.7952986,
@@ -28,5 +18,10 @@
   "quem": "robo-28375-5786",
   "desde": 1798560959.1661613,
   "min": 180
+ },
+ "rodada-noticias": {
+  "quem": "robo-18486-5550",
+  "desde": 1798564404.4681027,
+  "min": 55
  }
 }
