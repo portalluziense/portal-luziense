@@ -3324,5 +3324,19 @@
   "fonte": "Prefeitura de Belo Horizonte",
   "arte": "artes/2026-12-29/2912_faixarn.jpg",
   "media_id": "18044143079849788"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "16:16",
+  "id": "2912_caete",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "CAETÉ",
+  "titulo": "Morre aos 78 anos Fernando de Castro, que foi prefeito de Caeté por dois mandatos",
+  "titulo_orig": "Morre Fernando Antônio de Castro, ex-prefeito de Caeté, aos 78 anos",
+  "link": "https://www.itatiaia.com.br/politica/morre-fernando-antonio-de-castro-ex-prefeito-de-caete-aos-78-anos/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-29/2912_caete.jpg",
+  "media_id": "18138254599766229"
  }
 ]
