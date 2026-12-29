@@ -1,1 +1,29 @@
-[]
+[
+ {
+  "link": "https://www.otempo.com.br/politica/2026/12/29/passagens-dos-onibus-de-contagem-ficam-mais-caras-a-partir-de-1-de-janeiro",
+  "titulo": "Passagem de ônibus em Contagem sobe para R$ 7,25 em 1º de janeiro; alta é de 7,41%",
+  "fonte": "www.otempo.com.br",
+  "bloco": "rmbh",
+  "concorrente": false,
+  "gnews": false,
+  "titulo_orig": "Passagens dos ônibus de Contagem ficam mais caras a partir de 1º de janeiro",
+  "img": "https://www.otempo.com.br/content/dam/otempo/imagens-polopoly/editorias/cidades/2017/2/2/cidades-onibus-contagem-1712096846.jpg",
+  "credito_foto": "Prefeitura de Contagem/Divulgação (arquivo, via O Tempo)",
+  "id": "2912_contagem",
+  "foto": "fotos/2912_contagem.jpg",
+  "portal": "luziense",
+  "ed": "CONTAGEM",
+  "assunto": [
+   0.39,
+   0.055,
+   0.925,
+   0.89
+  ],
+  "legenda": "🚌 A passagem dos ônibus municipais de Contagem vai ficar R$ 0,50 mais cara na virada do ano.\n\nA tarifa passa de R$ 6,75 para R$ 7,25 em 1º de janeiro de 2027. O reajuste é de 7,41%.\n\nO preço é o mesmo para quem paga em dinheiro e para quem usa o cartão. O novo valor saiu nesta terça-feira (29), em edição extra do Diário Oficial do município.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Contagem #Ônibus\n\nFonte da foto: Prefeitura de Contagem/Divulgação (arquivo)\nFonte da matéria: O Tempo",
+  "foco": "-810.7px 0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "assunto_cortado": true,
+  "motivo": "Falta foto em que o onibus de Contagem caiba inteiro acima do balao (testadas as de O Tempo, Rede 98, Hoje em Dia, Diario de Contagem e Impactto). Vence em 30/12 as 16h45. Limite de 8 materias so do site ja atingido em 29/12; no dia 30 pode sair so no site."
+ }
+]
