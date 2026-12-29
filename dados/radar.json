@@ -1,19 +1,6 @@
 [
  {
   "bloco": "rmbh",
-  "fonte": "Conexão 424",
-  "titulo": "Sabará adota cartão metropolitano para ônibus municipais a partir de janeiro",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNREgzVG1RVElfeVFveVBVNXVYSWpFZEc1ZVNDWURMSGNWQlJULXB5d2thd2VMQzB2UHN0ODRWd19SR2FnNG91QUs3TzNKWmNXaFRCTzJpRjBfeXA2T0J1aTRPMS1YRDg5bW5QZUNWcHM0UmxtbG9DYzc2NHdkbWFMMmd4MkRMQ2IxbUxxdTBmSUpPdEU5S3VyM3B6YzVRTVR6LU01WU9iVlZ1NXc?oc=5",
-  "ts": 1798520244,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 0,
-  "hora": "29/12 01:57"
- },
- {
-  "bloco": "rmbh",
   "fonte": "Espaço do Povo",
   "titulo": "Filipe Catira morre aos 35 anos após ser baleado na cabeça em Santa Luzia",
   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zaGJKXy1Vb0Y5czhwVF9mTjFRWGZLODlRWnI2Qnh6OHR5MzB6QmhBZ3ZvNjUwcWpyVDlUYmtxcUlWdm5lX3dLQjhBZW9TNXNXNmpFdS03cS05ZVpJR1RzZlZlQ1M1bFRjcXMxbQ?oc=5",
@@ -22,7 +9,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 1,
+  "n": 0,
   "hora": "28/12 22:41"
  },
  {
@@ -35,7 +22,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 2,
+  "n": 1,
   "hora": "28/12 21:40"
  },
  {
@@ -48,7 +35,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 2,
   "hora": "28/12 20:58"
  },
  {
@@ -61,7 +48,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 3,
   "hora": "28/12 20:38"
  },
  {
@@ -74,7 +61,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 4,
   "hora": "28/12 15:53"
  },
  {
@@ -87,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 6,
+  "n": 5,
   "hora": "28/12 10:24"
  },
  {
@@ -100,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 7,
+  "n": 6,
   "hora": "28/12 08:55"
  },
  {
@@ -113,7 +100,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 8,
+  "n": 7,
   "hora": "28/12 08:39"
  },
  {
@@ -126,7 +113,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 9,
+  "n": 8,
   "hora": "28/12 08:04"
  },
  {
@@ -139,7 +126,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 10,
+  "n": 9,
   "hora": "28/12 08:02"
  }
 ]
