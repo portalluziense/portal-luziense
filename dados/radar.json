@@ -1,6 +1,32 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "Linha Verdade",
+  "titulo": "Jovem é esfaqueado no peito e corre risco de morrer no bairro Caeté, em Gravatal",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTzZFMThHeGRJeXlZZ1NqZVU2VG4yWnV2cG9UTEFncEZqUklyelFYdlY3N3hYNEVEMzJQRU1QVTBtcnQ5cUFWaXRhNFhmenBRMUJFb0ZpOS1ub3FlVWtNZFRLNjc3UHpQZXVjM2tHOFlVWmlyeFpYVGljZGZhaGZ5YU5FNXlnUnFDZ1RYVEd0ZWZyTUZsNkllYkdvbm5zUWhEelhZdXVfUHZRRi1E?oc=5",
+  "ts": 1798542960,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "29/12 08:16"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Por Dentro de Tudo",
+  "titulo": "Farmácia vira refúgio de cachorros no calorão de Vespasiano",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbC1QZ202aWcxUU5DUlRHMldBdGQzVUM0RTFYN0VXeF92elB1aXBmNktRQ05UQWxENmJKdWdGUElYVTlMX3RrUU5OaDhXZ3czeURiNkpzakUwalFCQ1BRaW5seV9tRi1leHNBclJsRGpuM0VHLU9UQlZ2RlZWSHRMcjZiSlcxODJjVlE?oc=5",
+  "ts": 1798542900,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": true,
+  "n": 1,
+  "hora": "29/12 08:15"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Via Trolebus",
   "titulo": "Grande BH: ônibus metropolitanos sobem 7,88%",
   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN2xuM0YweFFDQkt4dXFXTVZudGQzQnR5dHJzRExSR2x5ZHQxM192MEMzd09aSC1IT3lhcVlrT1MwelU4eXE5MlNTZmtSSlMtQUJGZ3Jyd3V1cW5KdURQT1NmVkt4TlZuckVIcG5KRE9VUXBNdFJpdE01dGZwQXBjTlNMUQ?oc=5",
@@ -9,7 +35,7 @@
   "concorrente": false,
   "prio": 3,
   "ja_no_site": false,
-  "n": 0,
+  "n": 2,
   "hora": "29/12 07:23"
  },
  {
@@ -22,7 +48,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 1,
+  "n": 3,
   "hora": "28/12 22:41"
  },
  {
@@ -35,7 +61,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 2,
+  "n": 4,
   "hora": "28/12 21:40"
  },
  {
@@ -48,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 5,
   "hora": "28/12 20:58"
  },
  {
@@ -61,8 +87,21 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 6,
   "hora": "28/12 20:38"
+ },
+ {
+  "bloco": "comercio",
+  "fonte": "Real News",
+  "titulo": "Criciúma: o que mudou na Praça da Santa Luzia",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT05hRUt4RFFERzVPdnpZbU1sRHp0QWlWTS1TUmpYSDN4R21yRGpqUExuQUZ1YlpmR1p4OXQ4UkpYdkthRUg3MExScVEwNjhjVzJCM0NZOXN6NlQwR1ZhRTZoVkdPUW1pWklLSUhSVGU1OThHRlYxa0ZQWHJlc1NHbTNkN3NCc1Vob09qUjhVVEZZcTlqZzhnZHJpeC1oRnZIelZOSzhXS0hKa2RLUjNDRktR?oc=5",
+  "ts": 1798487764,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 7,
+  "hora": "28/12 16:56"
  },
  {
   "bloco": "rmbh",
@@ -74,7 +113,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 8,
   "hora": "28/12 15:53"
  },
  {
@@ -87,33 +126,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 6,
+  "n": 9,
   "hora": "28/12 10:24"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Jornal Pequeno",
-  "titulo": "Polícia prende ex-companheiro de jovem assassinada a facadas no Natal em Santa Luzia",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTkx5TTJ3XzBvQjA2TnRDaGdBcVNCaDA5WDZKLU9oeXBzYzUzd2VKTUU5dTVWOTlLeF9lNDFzb09UVWlCUklXUlhZa05RdFRzNndTUGIyd3JwRDVhNE5RWmRWMlMtNEtpLUxhY1ZoLUhVQnM5T3FuVEJqWlU4WmhLSzZMd0JTb2hpeC1FQzQwRnRteUZTbEhUNWlUV2JxWE5lNy1MMGFlTEoxS3NzTHVreWFkTHdPbnhNeDhIaE41WU83Vmc?oc=5",
-  "ts": 1798458942,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 7,
-  "hora": "28/12 08:55"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "G1",
-  "titulo": "Povoado de Santa Luzia recebe evento de Natal com música, poesia e solidariedade",
-  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORkxya0lIbS1BcjVBUGpTOTI2UE44MlBQYVR1WnNQdXJubVRNcUZLUm1wVFdrZHc4QUxLWkZfdjh3bXl5MzN6WklRNlVVUXJQOUV0b2M2ZVRSRkZsRUNwRFVOMUQxeldVR19TeEFVM1Rac2pPT3VlOTFHZ25OMW9aamtnQ1ctczBCUFZtX1FQX0hRQ3hwYVZ3UFhDZnVEa29aZHppbnE5VU4yOW5CWXl2U3NzZ3lYQ2NzdFo5SFJSZ2Fad19jaGl0d1hCTko2a3M5MWcxQVVIVEN0TTFlbTdzeVBJd2xpUldTZkxuS9IB-wFBVV95cUxOaGhnVnptYm9mV3VXLXpHQ0Z3RldNYUlNQWtZRW92NTR6Q2d6QnRINTZ3cXNHMkpUa1lSZkcxM2JkMEFKa3BBRXJxR3FIZlNFamlfSzBaUGx1dU1mYXY4MmhlY0laeXFGaVdhZzFKOTcxaXVPNTNsczhQMzRqdWw4Sk5pRjU5dmFiVDBtZklWOHoyekRpZmFlYzNvZjVxaXluMEl0TnNfY19xS0lvY1YzTXozQUZwR2dOYUI5c0hkVllibGJSSFBrVFBuS0IwOTUzTlV6X2d3dDlXaGJOY3JLZGRyZ2pWeC1tZHUxWnhuMlFUWnByQVRXOGhLdw?oc=5",
-  "ts": 1798457991,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 8,
-  "hora": "28/12 08:39"
  }
 ]
