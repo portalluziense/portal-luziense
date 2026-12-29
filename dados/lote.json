@@ -1,26 +1,50 @@
 [
  {
-  "id": "2912_faixarn",
   "bloco": "rmbh",
   "portal": "luziense",
-  "ed": "BELO HORIZONTE",
-  "titulo": "BH ganha faixa para ônibus no Funcionários amanhã (30); 22 linhas metropolitanas usam",
-  "titulo_orig": "Rua Rio Grande do Norte passa a ter faixa preferencial para ônibus a partir desta quarta-feira (30)",
-  "link": "https://prefeitura.pbh.gov.br/noticias/rua-rio-grande-norte-passa-ter-faixa-preferencial-para-onibus-partir-desta-quarta-feira-30",
-  "fonte": "Prefeitura de Belo Horizonte",
-  "foto": "fotos/2912_faixarn.jpg",
-  "credito_foto": "Reprodução/TV Globo (arquivo)",
+  "data": "2026-12-29",
+  "id": "2912_caete",
+  "ed": "CAETÉ",
+  "fonte": "Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/politica/morre-fernando-antonio-de-castro-ex-prefeito-de-caete-aos-78-anos/",
+  "titulo_orig": "Morre Fernando Antônio de Castro, ex-prefeito de Caeté, aos 78 anos",
+  "titulo": "Morre aos 78 anos Fernando de Castro, que foi prefeito de Caeté por dois mandatos",
+  "foto": "fotos/2912_caete.jpg",
   "assunto": [
-   0.13,
-   0.22,
-   0.36,
-   0.62
+   0.2,
+   0.08,
+   0.8,
+   0.6
   ],
-  "legenda": "🚌 Quem vai de ônibus para a região da Savassi e do Funcionários, em BH, ganha uma faixa nova a partir de amanhã, quarta-feira (30).\n\nA Rua Rio Grande do Norte passa a ter 550 metros de faixa preferencial para o transporte coletivo, entre as ruas Gonçalves Dias e Tomé de Souza. Ela vale de segunda a sexta, das 6h às 19h30.\n\nSegundo a Prefeitura de BH, a mudança atende 22 linhas metropolitanas e 8 municipais, com a promessa de viagem mais rápida e menos espera no ponto. A lista das linhas não foi informada no comunicado.\n\nPara os carros, continuam 2 faixas no trecho entre a Avenida Getúlio Vargas e a Tomé de Souza. Outra rota para ônibus, no sentido contrário, está sendo implantada na Rua Professor Moraes.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #Onibus\n\nFonte da foto: Reprodução/TV Globo (arquivo, faixa da Avenida Afonso Pena)\nFonte da matéria: Prefeitura de Belo Horizonte",
-  "foco": "-48.0px 0.0px",
+  "legenda": "🖤 Caeté se despede de um ex-prefeito.\n\nFernando Antônio de Castro morreu aos 78 anos. A informação foi confirmada nesta terça-feira (29) pela Prefeitura de Caeté, cidade vizinha de Santa Luzia.\n\nEle governou o município em dois períodos: de 1983 a 1988 e de 1993 a 1996.\n\nEm nota de pesar, a Prefeitura lembrou a dedicação dele à vida pública e prestou solidariedade à família e aos amigos. A causa da morte não foi informada.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Caeté\n\nFonte da foto: Reprodução/Prefeitura de Caeté\nFonte da matéria: Itatiaia e Prefeitura de Caeté",
+  "foco": "0.0px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-29/2912_faixarn.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-29/2912_faixarn.jpg"
+  "arte": "artes/2026-12-29/2912_caete.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-29/2912_caete.jpg"
+ },
+ {
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "data": "2026-12-29",
+  "id": "2912_viagem",
+  "ed": "SERVIÇO",
+  "fonte": "O Tempo",
+  "link": "https://www.otempo.com.br/cidades/2026/12/29/onibus-quebrou-na-viagem-de-ano-novo-a-lei-da-um-prazo-para-seguir-e-depois-dele-a",
+  "titulo_orig": "Ônibus quebrou na viagem de Ano-Novo? A lei dá um prazo para seguir, e depois dele a passagem pode ser devolvida",
+  "titulo": "Vai viajar de ônibus na virada? Veja seus direitos se ele atrasar ou quebrar",
+  "foto": "fotos/2912_viagem.jpg",
+  "assunto": [
+   0.31,
+   0.17,
+   0.82,
+   0.62
+  ],
+  "legenda": "🚌 Vai pegar a estrada de ônibus na virada? Salve este post antes de embarcar.\n\nA Lei 11.975, de 2009, protege quem viaja de uma cidade para outra:\n\n• Atraso de mais de 1 hora na saída: a empresa tem que colocar você em outra companhia com serviço equivalente, se houver, ou devolver o dinheiro na hora, se você preferir.\n• Ônibus quebrou no caminho: a empresa tem até 3 horas para dar continuidade à viagem. Se não conseguir, deve devolver o valor da passagem.\n• Comida e, quando for o caso, hospedagem ficam por conta da empresa.\n\nA lei não vale para linhas urbanas e semiurbanas, as do dia a dia.\n\nGuarde o bilhete, anote a hora em que o ônibus parou e junte fotos e recibos. Procure primeiro o atendimento da empresa. Em viagem interestadual, a reclamação pode ir para a ANTT, pelo telefone 166.\n\nConhece alguém que vai viajar? Mande para essa pessoa.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #AnoNovo #DireitoDoPassageiro\n\nFonte da foto: Flávio Tavares/O Tempo (arquivo)\nFonte da matéria: O Tempo e Lei 11.975/2009",
+  "foco": "-603.2px 0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-29/2912_viagem.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-29/2912_viagem.jpg"
  }
 ]
