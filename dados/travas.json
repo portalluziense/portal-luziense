@@ -1,9 +1,4 @@
 {
- "noticia-2912_catira": {
-  "quem": "robo-31801-2704",
-  "desde": 1798546559.986533,
-  "min": 180
- },
  "noticia-2912_superanonovo": {
   "quem": "robo-13720-1033",
   "desde": 1798550331.3413699,
@@ -28,5 +23,10 @@
   "quem": "lz-1229-12h",
   "desde": 1798557345.3101304,
   "min": 180
+ },
+ "rodada-noticias": {
+  "quem": "robo-28085-9894",
+  "desde": 1798560804.1175375,
+  "min": 55
  }
 }
