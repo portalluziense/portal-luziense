@@ -1,22 +1,7 @@
 {
- "noticia-2812_gaivota": {
-  "quem": "robo-10727-2205",
-  "desde": 1798496506.0698774,
-  "min": 180
- },
- "noticia-2812_dezdias": {
-  "quem": "robo-24092-2842",
-  "desde": 1798499726.6418796,
-  "min": 180
- },
- "noticia-2812_arvores": {
-  "quem": "robo-24365-5007",
-  "desde": 1798500661.942243,
-  "min": 180
- },
- "noticia-2812_guarda": {
-  "quem": "robo-26157-9729",
-  "desde": 1798503377.344186,
-  "min": 180
+ "rodada-noticias": {
+  "quem": "robo-7253-7030",
+  "desde": 1798535593.7288344,
+  "min": 55
  }
 }
