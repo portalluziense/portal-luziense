@@ -1,9 +1,4 @@
 {
- "noticia-2912_passagem": {
-  "quem": "robo-16454-4123",
-  "desde": 1798539385.5798318,
-  "min": 180
- },
  "noticia-2912_avenida": {
   "quem": "robo-18487-3735",
   "desde": 1798543043.5999537,
@@ -18,5 +13,10 @@
   "quem": "robo-13073-4424",
   "desde": 1798549989.7254393,
   "min": 55
+ },
+ "noticia-2912_superanonovo": {
+  "quem": "robo-13720-1033",
+  "desde": 1798550331.3413699,
+  "min": 180
  }
 }
