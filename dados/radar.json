@@ -1,6 +1,32 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "Por Dentro de Minas",
+  "titulo": "Dois homens são mortos a tiros em frente a barbearia no bairro Céu Azul, em BH",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQXdsMGRabVZxbkZENmtVdGZfZTBJamNnN181YjBhYW8xNUhwMjVBX1VoSWtCVF9MWWlXZmN1c1EyQkpBQ25lQzVrdlQtMGV3cEVGWHdvTVl1SmJtci1mVWZmZGFhNHFHR3M3a3pVSVJTam0xZ1VrX3h2SThNS05CNEtlSjZoMHBlNktvQTRkMnJKN1RKdkx5NXVQaDVscGt2R1F4WFFsSVpyUlA1bU9CSDd2VG1iS0cwQnc3djQ2OXhpUG05LU5vX1FNSExicEk?oc=5",
+  "ts": 1798581681,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 3,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "29/12 19:01"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Por Dentro de Tudo",
+  "titulo": "Salário de dezembro cai nesta quarta em Vespasiano; rescisões da Educação também serão pagas",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON0tvNTNFLTBDUWJYTl9vZFlBS2Q5YTdoRmdyOG1haEJFWlR6dVhuLUJtTlRqVHZ2Nmc5a3d0aDJjeXA5TWNfNm1tLUFPRW9pOXFiZENsYWE5Q1VIekFkWnJCTnpWcnZKdEd0T3hUYm1JZEFudFd3OHlEcGJXMUstZk1oZjhGbERoQi1zU0Q1eTlKd3djQ29FYUFqQzF2M0RRR21RYUd3Rkd3VXBhNHhscW1obElVSUNKb1N4NFAzbFg?oc=5",
+  "ts": 1798580100,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 1,
+  "hora": "29/12 18:35"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Conexão 424",
   "titulo": "Carro perde freio e capota na Avenida das Indústrias em Santa Luzia",
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUldzMDNLLVJfbHUycGRPZ2d4TVJaa3hqdzRORWpHb2NCQ0RDNGx2LUFrUWJ6RmxCSTc3U3ctem5Jbi1VQW5xWW9vd2RzWUdFdzNzZkZhZFNWNGN2eWVWR1BXeEpXcl95SUUzM2sxTElBOVo3YW1NMDI2WHdnWUlGc0lVbzU0NWFVWmsxRll1R1BPT2M4dkptMUNlSm4zOXg5d2lNU3pVTjg?oc=5",
@@ -9,7 +35,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 0,
+  "n": 2,
   "hora": "29/12 18:10"
  },
  {
@@ -22,21 +48,8 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 1,
+  "n": 3,
   "hora": "29/12 17:15"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Rádio Itatiaia",
-  "titulo": "Dois homens são mortos a tiros em frente a barbearia no bairro Céu Azul, em BH",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUx5NjBGWldtWGIta2t4dU40Q3JrRUFIeDEzSVpnc0hrNUdjbTBNNWc0NXNvOFZERi0tWHkwcmVxLVlGamFZeDNYOWxNWmNPLU0wNkVsM3pUOWhDLUxKM2pwUFRWVmpoakctbXdaWjVsQzBtYUdGdnNCMHN4T1NUU0wzcE9tNWNidDYxNDJONkhCY0lRWTd3NDZPN3EwZ3pCTW5xTXYtRnh6d2ZodlVNMXFJc3JXQQ?oc=5",
-  "ts": 1798574134,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 3,
-  "ja_no_site": false,
-  "n": 2,
-  "hora": "29/12 16:55"
  },
  {
   "bloco": "rmbh",
@@ -48,7 +61,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 3,
+  "n": 4,
   "hora": "29/12 15:02"
  },
  {
@@ -61,7 +74,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 4,
+  "n": 5,
   "hora": "29/12 14:59"
  },
  {
@@ -74,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 6,
   "hora": "29/12 13:07"
  },
  {
@@ -87,7 +100,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": true,
-  "n": 6,
+  "n": 7,
   "hora": "29/12 13:00"
  },
  {
@@ -100,21 +113,8 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 7,
-  "hora": "29/12 12:52"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Por Dentro de Tudo",
-  "titulo": "Pagamento dos servidores de Vespasiano sai nesta quarta, 30 de dezembro",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWFlqaFlUQXpPVEFDVkJzenJRVTFQT1RMQ202UnpMam1wRE9pNlFyNGxMbWNDN0s0ejg3b3NHYUNpal9zc0k4dlkyM2x6YXktbU92Y1lCVElQYlB2R2t0TjJQMm5lcUJfWGxjNVVzT1lWN25aclRGdmZYY05GMUtrM210cGpuZC16U19wdnM0V0xlLUliY0djTzFOeXd5TWlCMmdHSQ?oc=5",
-  "ts": 1798558800,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
   "n": 8,
-  "hora": "29/12 12:40"
+  "hora": "29/12 12:52"
  },
  {
   "bloco": "rmbh",
