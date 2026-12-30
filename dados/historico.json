@@ -3758,5 +3758,33 @@
   "fonte": "Agência Sertão",
   "arte": "artes/2026-12-30/3012_trilhas.jpg",
   "media_id": "18204793801376762"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "16:17",
+  "id": "3012_pampulha",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Virada da Pampulha: trecho da orla fecha às 17h de quinta (31); veja os desvios",
+  "titulo_orig": "Operação de trânsito para o evento “Virada da Pampulha”",
+  "link": "https://prefeitura.pbh.gov.br/noticias/operacao-de-transito-para-o-evento-virada-da-pampulha",
+  "fonte": "Prefeitura de Belo Horizonte",
+  "arte": "artes/2026-12-30/3012_pampulha.jpg",
+  "media_id": "17875503186678661"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "16:33",
+  "id": "3012_zoo",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Zoo de BH terá girafas, visita guiada e oficina para crianças nas férias de janeiro",
+  "titulo_orig": "Zoológico de BH vai oferecer programação educativa especial nas férias de janeiro",
+  "link": "https://prefeitura.pbh.gov.br/noticias/zoologico-de-bh-vai-oferecer-programacao-educativa-especial-nas-ferias-de-janeiro",
+  "fonte": "Prefeitura de Belo Horizonte",
+  "arte": "artes/2026-12-30/3012_zoo.jpg",
+  "media_id": "18125519566954434"
  }
 ]
