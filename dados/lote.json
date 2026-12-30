@@ -1,50 +1,26 @@
 [
  {
-  "id": "3012_copasa",
-  "bloco": "rmbh",
-  "portal": "luziense",
-  "ed": "GRANDE BH",
-  "fonte": "O Tempo",
-  "link": "https://www.otempo.com.br/cidades/2026/12/30/falta-de-agua-na-grande-bh-como-denunciar-falha-no-abastecimento",
-  "titulo_orig": "Falta de água na Grande BH: como denunciar falha no abastecimento?",
-  "titulo": "Faltou água em casa? Veja os canais da Copasa e por que guardar o protocolo",
-  "foto": "fotos/3012_copasa.jpg",
-  "credito_foto": "O Tempo/Reprodução",
-  "assunto": [
-   0.42,
-   0.07,
-   0.65,
-   0.625
-  ],
-  "legenda": "🚰 Faltou água em casa? Avisar a Copasa pelo canal certo e anotar o protocolo ajuda a provar por quanto tempo o problema durou.\n\nO registro é gratuito, e os canais são os mesmos para Santa Luzia e toda a Grande BH:\n\n📞 Telefone: 0800 0300 115\n💬 WhatsApp: (31) 99770-7000, de segunda a sexta, das 8h às 18h; sábado, domingo e feriado não nacional, das 8h às 12h\n📱 Aplicativo Copasa Digital: botão \"Estou Sem Água\"\n💻 Site: copasa.com.br\n\nSe a água não voltar no prazo informado, faça um novo registro e cite o protocolo anterior. A companhia diz usar esses avisos para achar os pontos mais críticos e enviar caminhões-pipa: são 57 na região.\n\nSobre a conta, a Copasa afirma que cobra só o que passou pelo hidrômetro. Quem discordar do valor pode pedir análise.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Copasa #FaltaDeÁgua\n\nFonte da foto: O Tempo/Reprodução\nFonte da matéria: O Tempo",
-  "foco": "-543.4px 0.0px",
-  "linhas": 3,
-  "balao_ok": true,
-  "arte": "artes/2026-12-30/3012_copasa.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-30/3012_copasa.jpg"
- },
- {
-  "id": "3012_anobh",
+  "id": "3012_metrobh",
   "bloco": "rmbh",
   "portal": "luziense",
   "ed": "BELO HORIZONTE",
-  "fonte": "Prefeitura de BH",
-  "link": "https://prefeitura.pbh.gov.br/noticias/confira-o-funcionamento-da-pbh-no-recesso-de-ano-novo",
-  "titulo_orig": "Confira o funcionamento da PBH no recesso de Ano Novo",
-  "titulo": "Zoo e parques de BH abrem no Ano-Novo; ônibus têm horário de feriado já na quinta",
-  "foto": "fotos/3012_anobh.jpg",
-  "credito_foto": "Suziane Brugnara/PBH",
+  "fonte": "Diário do Transporte",
+  "link": "https://diariodotransporte.com.br/2026/12/30/minas-gerais-e-grupo-comporte-formalizam-antecipacao-de-14-trens-e-de-trecho-da-linha-2-do-metro-bh-chegada-ao-barreiro-esta-mantida-para-marco-de-2028/",
+  "titulo_orig": "Minas Gerais e Grupo Comporte formalizam antecipação de 14 trens e de trecho da Linha 2 do Metrô BH; chegada ao Barreiro está mantida para março de 2028",
+  "titulo": "Metrô de BH: acordo antecipa 14 trens novos e mantém a Linha 2 completa para 2028",
+  "foto": "fotos/3012_metrobh.jpg",
+  "credito_foto": "Diário do Transporte/Reprodução (arquivo)",
   "assunto": [
-   0.38,
-   0.14,
-   0.8,
-   0.62
+   0.49,
+   0.06,
+   0.82,
+   0.6
   ],
-  "legenda": "🎆 Vai a BH na virada? Os ônibus da capital já rodam com horário de feriado amanhã, quinta-feira (31), e também na sexta (1º).\n\nA Prefeitura de BH divulgou o que abre e o que fecha até domingo (3). Veja o que mais interessa para quem sai de Santa Luzia:\n\n🦁 Zoológico: abre todos os dias, das 8h às 17h, com entrada até as 16h\n🌳 Parques: na sexta (1º), seguem o horário de domingo\n🏥 UPAs, Samu e Hospital Odilon Behrens: 24 horas\n💉 Centros de saúde e de especialidades: amanhã, só das 7h às 12h; depois, fecham até domingo\n🛍️ Feira Hippie: normal no domingo (3), das 8h às 15h\n🖼️ Museus municipais: fechados amanhã e na sexta\n\nA mudança de horário vale para os ônibus municipais de BH. Quem usa linha metropolitana deve consultar o quadro da própria linha.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #AnoNovo #BeloHorizonte\n\nFonte da foto: Suziane Brugnara/PBH (arquivo)\nFonte da matéria: Prefeitura de BH",
-  "foco": "-522.0px 0.0px",
+  "legenda": "🚇 O metrô de BH teve o contrato alterado: a entrega de 14 trens novos foi antecipada, e a Linha 2 tem de chegar completa ao Barreiro até 23 de março de 2028.\n\nO resumo do acordo entre o Governo de Minas e o Grupo Comporte, que controla a concessionária, saiu nesta quarta-feira (30) no Diário Oficial do Estado, segundo o Diário do Transporte.\n\nO que está previsto:\n\n🚆 14 trens com entrega e início de operação antecipados. Eles fazem parte dos 24 já encomendados, não são compra extra. Todos têm ar-condicionado\n♿ Troca de 13 elevadores e 10 escadas rolantes; o resumo não diz em quais estações\n🌉 Passarela nova entre a estação Nova Suíça e o bairro Padre Eustáquio\n\nO texto não informa a data em que cada trem começa a rodar. Na Linha 2, só Nova Suíça e Amazonas estão abertas; outras 5 estações ainda serão entregues.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #MetrôBH #GrandeBH\n\nFonte da foto: Diário do Transporte/Reprodução (arquivo)\nFonte da matéria: Diário do Transporte",
+  "foco": "-786.4px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-30/3012_anobh.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-30/3012_anobh.jpg"
+  "arte": "artes/2026-12-30/3012_metrobh.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-30/3012_metrobh.jpg"
  }
 ]

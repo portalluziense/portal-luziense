@@ -1,6 +1,32 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "R7",
+  "titulo": "Crise de água e energia provoca protestos em Santa Luzia e Serra Azul",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSnptbDBSU3FhMXdOODRMMWhrbnJsN0R5MGs5R1lpUGdzOHBRM05DbDJfT3F2bHhoWlpjVmtseFI4U3dxc3NWRkd3UXg4RTFOdTRFcTZRTjVWWGJNN29qSWxadzFBLWdoWUh1b0I2U1gyeDAyZ2FrcGI2UWdVRnFpN09QeW12bDZBY1hBRmhWSjB1SGRXbW5lcGpfdlpFaXRlZ0FoN0YyN1JYUG96RWl3aVhPWEtMZmVtcVgwQkxzeHdvc28tME1UTDktSQ?oc=5",
+  "ts": 1798637541,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "30/12 10:32"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Jornal Geraes",
+  "titulo": "Barbeiro e cliente são mortos a tiros no bairro Céu Azul, em BH",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1URWtUeG8xY09HeW16S0h6cE93VHZlVzRQQ1VyeS11OGhsaEhvSnJka1ZMSXBjdjFocnJWUVRScUh5VGpZYWQ0MUZEYlRtSm9IblJGNXhTWHlOMHAwaFRYTHRCNldjbTRz?oc=5",
+  "ts": 1798637348,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 3,
+  "ja_no_site": true,
+  "n": 1,
+  "hora": "30/12 10:29"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Por Dentro de Tudo",
   "titulo": "Uma semana sem água: moradores da Granja Werneck fazem vaquinha por caminhão-pipa em BH",
   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMFJOenRsV3V3X1pOc0dtQUIwUDJ4T3JfY1lPMzdKRjQ4elFXQkJhLWY5NGNfQzNXalRlT2tVaC1heXlnZFhuaXRVOTh4UWEzRlVxbUI3d1pibXp0dUU4aElVQWZXT05WcnMxUi1naVpHaEhrZW5WUGQxY21QdVA5UlZxdFVMS0tRTV9aVFNXY3dSelNMa0JHTGlRNzV5S0VhalowdU9TekUweWZ5YmRSbk1qRElwTWZvOUE?oc=5",
@@ -9,7 +35,7 @@
   "concorrente": false,
   "prio": 3,
   "ja_no_site": false,
-  "n": 0,
+  "n": 2,
   "hora": "30/12 09:30"
  },
  {
@@ -22,7 +48,7 @@
   "concorrente": false,
   "prio": 3,
   "ja_no_site": true,
-  "n": 1,
+  "n": 3,
   "hora": "30/12 08:57"
  },
  {
@@ -35,7 +61,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 2,
+  "n": 4,
   "hora": "30/12 08:46"
  },
  {
@@ -48,21 +74,8 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 5,
   "hora": "30/12 08:10"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "R7",
-  "titulo": "Barbeiro e cliente morrem baleados em barbearia no bairro Céu Azul, em BH",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcXdYZHV0dlRYLUk1OUtNZk9tSGxoX3B1NlJqWGc0SjNLa3BXWWt4SGlld1VfbnRUSDFZQmhfd0RiLXVId0NJQW1ScW1LSlpRcTRJU3dfMWwxZDYteHZtSVp0U2JxRDlKTmg3aUg2MHY5UDJxd09PYWhuZU5UeUl3OXVVQ01nQnN2Z0d5bUVVVnVCSXlIWHNRYTlwbVNYaGMyRU9hOE1PX2VPektzd1ktRG9OUjZtNWEyT204?oc=5",
-  "ts": 1798625207,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 3,
-  "ja_no_site": true,
-  "n": 4,
-  "hora": "30/12 07:06"
  },
  {
   "bloco": "rmbh",
@@ -74,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 6,
   "hora": "30/12 06:03"
  },
  {
@@ -87,7 +100,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 6,
+  "n": 7,
   "hora": "29/12 20:39"
  },
  {
@@ -100,7 +113,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": true,
-  "n": 7,
+  "n": 8,
   "hora": "29/12 18:10"
  },
  {
@@ -113,7 +126,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 8,
+  "n": 9,
   "hora": "29/12 13:07"
  },
  {
@@ -126,7 +139,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 9,
+  "n": 10,
   "hora": "29/12 11:24"
  }
 ]
