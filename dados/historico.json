@@ -3786,5 +3786,19 @@
   "fonte": "Prefeitura de Belo Horizonte",
   "arte": "artes/2026-12-30/3012_zoo.jpg",
   "media_id": "18125519566954434"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "17:16",
+  "id": "3012_nfm",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Nota Fiscal Mineira: Santa Luzia terá um ganhador de R$ 500 no sorteio de 25/1",
+  "titulo_orig": "Nota Fiscal Mineira vai distribuir R$ 682 mil em prêmios em janeiro de 2027",
+  "link": "https://www.agenciaminas.mg.gov.br/noticia/nota-fiscal-mineira-vai-distribuir-r-682-mil-em-premios-em-janeiro-de-2027",
+  "fonte": "Agência Minas",
+  "arte": "artes/2026-12-30/3012_nfm.jpg",
+  "media_id": "18161708836521225"
  }
 ]
