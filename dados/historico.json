@@ -3646,5 +3646,33 @@
   "fonte": "Prefeitura de BH",
   "arte": "artes/2026-12-30/3012_anobh.jpg",
   "media_id": "18141263482645125"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "11:17",
+  "id": "3012_metrobh",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Metrô de BH: acordo antecipa 14 trens novos e mantém a Linha 2 completa para 2028",
+  "titulo_orig": "Minas Gerais e Grupo Comporte formalizam antecipação de 14 trens e de trecho da Linha 2 do Metrô BH; chegada ao Barreiro está mantida para março de 2028",
+  "link": "https://diariodotransporte.com.br/2026/12/30/minas-gerais-e-grupo-comporte-formalizam-antecipacao-de-14-trens-e-de-trecho-da-linha-2-do-metro-bh-chegada-ao-barreiro-esta-mantida-para-marco-de-2028/",
+  "fonte": "Diário do Transporte",
+  "arte": "artes/2026-12-30/3012_metrobh.jpg",
+  "media_id": "18137366102476722"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "11:17",
+  "id": "3012_subsidio",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "MINAS GERAIS",
+  "titulo": "Minas cria regras para subsidiar ônibus, mas lei não baixa a passagem de imediato",
+  "titulo_orig": "Simões sanciona lei que cria política estadual de subsídios ao transporte público em Minas",
+  "link": "https://rede98.com.br/noticias/politica/simoes-sanciona-lei-que-cria-politica-estadual-de-subsidios-ao-transporte-publico-em-minas/",
+  "fonte": "Rede 98",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]

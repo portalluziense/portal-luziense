@@ -22,5 +22,16 @@
   "balao_ok": true,
   "arte": "artes/2026-12-30/3012_metrobh.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-30/3012_metrobh.jpg"
+ },
+ {
+  "id": "3012_subsidio",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "MINAS GERAIS",
+  "fonte": "Rede 98",
+  "so_site": true,
+  "link": "https://rede98.com.br/noticias/politica/simoes-sanciona-lei-que-cria-politica-estadual-de-subsidios-ao-transporte-publico-em-minas/",
+  "titulo_orig": "Simões sanciona lei que cria política estadual de subsídios ao transporte público em Minas",
+  "titulo": "Minas cria regras para subsidiar ônibus, mas lei não baixa a passagem de imediato"
  }
 ]
