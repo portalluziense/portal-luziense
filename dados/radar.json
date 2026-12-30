@@ -2,14 +2,27 @@
  {
   "bloco": "rmbh",
   "fonte": "Por Dentro de Tudo",
+  "titulo": "Uma semana sem água: moradores da Granja Werneck fazem vaquinha por caminhão-pipa em BH",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMFJOenRsV3V3X1pOc0dtQUIwUDJ4T3JfY1lPMzdKRjQ4elFXQkJhLWY5NGNfQzNXalRlT2tVaC1heXlnZFhuaXRVOTh4UWEzRlVxbUI3d1pibXp0dUU4aElVQWZXT05WcnMxUi1naVpHaEhrZW5WUGQxY21QdVA5UlZxdFVMS0tRTV9aVFNXY3dSelNMa0JHTGlRNzV5S0VhalowdU9TekUweWZ5YmRSbk1qRElwTWZvOUE?oc=5",
+  "ts": 1798633800,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 3,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "30/12 09:30"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Por Dentro de Tudo",
   "titulo": "Confronto com a PM deixa dois suspeitos mortos e um policial ferido no Aarão Reis, em BH",
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSUVWQlRxN213V2FhVjZPNmw3N09nM2tPT3JQSFlZUENrOE9mblM1TS14NXBITXN5eWFRVW5hclBVb3BQTDRGaFpqSnBJS3kwZ3dQWnRGRUpaRnlRSzZyeWNfOV9XLV9ROVVSQUxUeVU0T2dNV0pvaF9TRnFUcjdNTkRKc3ZoSUx3NVBRZTBsOEE2c2VIemVQVE5ZTWE?oc=5",
   "ts": 1798631820,
   "gnews": true,
   "concorrente": false,
   "prio": 3,
-  "ja_no_site": false,
-  "n": 0,
+  "ja_no_site": true,
+  "n": 1,
   "hora": "30/12 08:57"
  },
  {
@@ -22,7 +35,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 1,
+  "n": 2,
   "hora": "30/12 08:46"
  },
  {
@@ -35,7 +48,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 2,
+  "n": 3,
   "hora": "30/12 08:10"
  },
  {
@@ -48,21 +61,8 @@
   "concorrente": false,
   "prio": 3,
   "ja_no_site": true,
-  "n": 3,
-  "hora": "30/12 07:06"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "R7",
-  "titulo": "Reboquista morre após ser atingido por caminhonete enquanto trabalhava na MG-010, em BH",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeWpfNTlEOXdTS1RrZzc1b3dCNzdrSUh6QWVrTHpXakk1UDJ0bHdOaS1zdDhkVVZ1a2Q2VTlXMl9UbzdhdUFpYjZleElzcXcyeC14aFRLVUo0TFZHUDdiLWRiOVRiYklBTUdYRjB2OWJDNTJLSmluZXFDOGQ2NFVFR2JGOVY1REMyY0lhYUJzWnh0ZFR5WGNDRl9HckNZWjlMYkNLTWtnbG9LOXlhYWRkaGZJaFBya0tfbzhWcG5VOFRGU0hqV1JzQl9jRTdmdw?oc=5",
-  "ts": 1798624522,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": true,
   "n": 4,
-  "hora": "30/12 06:55"
+  "hora": "30/12 07:06"
  },
  {
   "bloco": "rmbh",

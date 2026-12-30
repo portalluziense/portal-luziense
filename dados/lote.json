@@ -1,40 +1,50 @@
 [
  {
-  "id": "3012_ipva",
-  "bloco": "minas",
+  "id": "3012_copasa",
+  "bloco": "rmbh",
   "portal": "luziense",
-  "ed": "MINAS GERAIS",
+  "ed": "GRANDE BH",
   "fonte": "O Tempo",
-  "link": "https://www.otempo.com.br/cidades/2026/12/30/ipva-em-mg-pessoa-com-doenca-rara-entra-na-isencao-mas-beneficio-so-vale-daqui-a-180-dias",
-  "titulo_orig": "IPVA em MG: pessoa com doença rara entra na isenção, mas benefício só vale daqui a 180 dias",
-  "titulo": "Minas isenta de IPVA quem tem doença rara; regra vale a partir do fim de junho",
-  "foto": "fotos/3012_ipva.jpg",
+  "link": "https://www.otempo.com.br/cidades/2026/12/30/falta-de-agua-na-grande-bh-como-denunciar-falha-no-abastecimento",
+  "titulo_orig": "Falta de água na Grande BH: como denunciar falha no abastecimento?",
+  "titulo": "Faltou água em casa? Veja os canais da Copasa e por que guardar o protocolo",
+  "foto": "fotos/3012_copasa.jpg",
   "credito_foto": "O Tempo/Reprodução",
   "assunto": [
-   0.14,
-   0.26,
-   0.53,
-   0.62
+   0.42,
+   0.07,
+   0.65,
+   0.625
   ],
-  "legenda": "🚗 Quem tem doença rara vai ficar livre do IPVA em Minas Gerais, mas só a partir do fim de junho de 2027.\n\nA lei foi sancionada nesta quarta-feira (30) pelo governador Mateus Simões. Ela coloca as pessoas com doença rara na lista de isentos, ao lado de pessoas com deficiência, com síndrome de Down e autistas. Vale também para o carro registrado no nome do representante legal.\n\nO efeito começa 180 dias depois da publicação. Por isso, a isenção não está garantida no IPVA 2027, que vence em fevereiro. Os documentos e as condições ainda serão definidos em regulamento.\n\nPara os demais motoristas, inclusive os de Santa Luzia, o pagamento abre em 4 de janeiro, e a cota única tem 3% de desconto.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #IPVA #MinasGerais\n\nFonte da foto: O Tempo/Reprodução\nFonte da matéria: O Tempo",
-  "foco": "-264.0px 0.0px",
+  "legenda": "🚰 Faltou água em casa? Avisar a Copasa pelo canal certo e anotar o protocolo ajuda a provar por quanto tempo o problema durou.\n\nO registro é gratuito, e os canais são os mesmos para Santa Luzia e toda a Grande BH:\n\n📞 Telefone: 0800 0300 115\n💬 WhatsApp: (31) 99770-7000, de segunda a sexta, das 8h às 18h; sábado, domingo e feriado não nacional, das 8h às 12h\n📱 Aplicativo Copasa Digital: botão \"Estou Sem Água\"\n💻 Site: copasa.com.br\n\nSe a água não voltar no prazo informado, faça um novo registro e cite o protocolo anterior. A companhia diz usar esses avisos para achar os pontos mais críticos e enviar caminhões-pipa: são 57 na região.\n\nSobre a conta, a Copasa afirma que cobra só o que passou pelo hidrômetro. Quem discordar do valor pode pedir análise.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Copasa #FaltaDeÁgua\n\nFonte da foto: O Tempo/Reprodução\nFonte da matéria: O Tempo",
+  "foco": "-543.4px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-30/3012_ipva.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-30/3012_ipva.jpg"
+  "arte": "artes/2026-12-30/3012_copasa.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-30/3012_copasa.jpg"
  },
  {
-  "id": "3012_aarao",
+  "id": "3012_anobh",
   "bloco": "rmbh",
   "portal": "luziense",
   "ed": "BELO HORIZONTE",
-  "so_site": true,
-  "fonte": "Rádio Itatiaia",
-  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/confronto-com-a-pm-deixa-dois-suspeitos-mortos-e-policial-baleado-em-bh/",
-  "titulo_orig": "Confronto com a PM deixa dois suspeitos mortos e policial baleado em BH",
-  "titulo": "Abordagem a carro com placa clonada em BH termina com 2 suspeitos mortos e PM ferido",
-  "foto": "fotos/3012_aarao.jpg",
-  "credito_foto": "Divulgação/PMMG",
-  "legenda": ""
+  "fonte": "Prefeitura de BH",
+  "link": "https://prefeitura.pbh.gov.br/noticias/confira-o-funcionamento-da-pbh-no-recesso-de-ano-novo",
+  "titulo_orig": "Confira o funcionamento da PBH no recesso de Ano Novo",
+  "titulo": "Zoo e parques de BH abrem no Ano-Novo; ônibus têm horário de feriado já na quinta",
+  "foto": "fotos/3012_anobh.jpg",
+  "credito_foto": "Divulgação/Prefeitura de BH",
+  "assunto": [
+   0.4,
+   0.26,
+   0.71,
+   0.61
+  ],
+  "legenda": "🎆 Vai a BH na virada? Os ônibus da capital já rodam com horário de feriado amanhã, quinta-feira (31), e também na sexta (1º).\n\nA Prefeitura de BH divulgou o que abre e o que fecha até domingo (3). Veja o que mais interessa para quem sai de Santa Luzia:\n\n🦁 Zoológico: abre todos os dias, das 8h às 17h, com entrada até as 16h\n🌳 Parques: na sexta (1º), seguem o horário de domingo\n🏥 UPAs, Samu e Hospital Odilon Behrens: 24 horas\n💉 Centros de saúde e de especialidades: amanhã, só das 7h às 12h; depois, fecham até domingo\n🛍️ Feira Hippie: normal no domingo (3), das 8h às 15h\n🖼️ Museus municipais: fechados amanhã e na sexta\n\nA mudança de horário vale para os ônibus municipais de BH. Quem usa linha metropolitana deve consultar o quadro da própria linha.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #AnoNovo #BeloHorizonte\n\nFonte da foto: Divulgação/Prefeitura de BH\nFonte da matéria: Prefeitura de BH",
+  "foco": "-584.6px 0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-30/3012_anobh.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-30/3012_anobh.jpg"
  }
 ]
