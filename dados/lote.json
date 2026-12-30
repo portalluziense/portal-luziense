@@ -1,27 +1,30 @@
 [
  {
-  "id": "3012_neves",
-  "portal": "luziense",
+  "link": "https://www.otempo.com.br/cidades/2026/12/30/motorista-e-preso-apos-acidente-na-mg-010-que-deixou-um-morto-e-um-ferido-em-santa-luzia",
+  "titulo": "Motorista é preso em flagrante após acidente que matou reboquista na MG-010",
+  "fonte": "O Tempo",
   "bloco": "rmbh",
-  "ed": "RIB. DAS NEVES",
-  "titulo": "Encapuzado manda dono de barbearia sair e mata cliente a tiros em Ribeirão das Neves",
-  "titulo_orig": "Cliente de barbearia é morto a tiros por homem encapuzado na Grande BH",
-  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/cliente-de-barbearia-e-morto-a-tiros-por-homem-encapuzado-na-grande-bh/",
-  "fonte": "O Tempo e Rádio Itatiaia",
-  "credito_foto": "O Tempo (arquivo)",
-  "foto": "fotos/3012_neves.jpg",
+  "concorrente": false,
+  "gnews": false,
+  "titulo_orig": "Motorista é preso após acidente na MG-010 que deixou um morto e um ferido em Santa Luzia",
+  "img": "https://www.agenciaminas.mg.gov.br/api/files/news_d069025827fd04a1c5b4c8f5b07a4439-desvio-mg-010-divulgacao-der-mg-3.png",
+  "texto": "O motorista de uma caminhonete foi preso em flagrante após se envolver em um acidente que matou um homem de 31 anos e deixou outro, de 27, ferido na madrugada desta quarta-feira (30/12), na MG-010, em Santa Luzia, na Região Metropolitana de Belo Horizonte.\nSegundo a Polícia Civil de Minas Gerais (PCMG), o condutor apresentava sinais de alteração da capacidade psicomotora e foi autuado por homicídio culposo e lesão corporal culposa na direção de veículo sob influência de álcool ou outra substância psicoativa.\nA batida envolveu três veículos. A vítima que morreu conduzia um caminhão-reboque. O homem de 27 anos era passageiro de um dos veículos transportados pelo reboque e precisou de atendimento do Serviço de Atendimento Móvel de Urgência (Samu). Ele foi encaminhado a um hospital.\n+Leia também: Em 24 horas, ataques a tiros em barbearias deixam três mortos na Grande BH\nA perícia da PCMG esteve no local para realizar os levantamentos. Depois dos trabalhos, os agentes removeram o corpo do motorista do reboque para o Instituto Médico-Legal (IML), em Belo Horizonte.\nO condutor da caminhonete, de 44 anos, foi levado à Coordenação Regional do Plantão Digital de BH, onde prestou depoimento na tarde desta quarta-feira.\nApós ouvi-lo, a autoridade policial ratificou a prisão em flagrante pelos crimes de homicídio culposo na direção de veículo automotor sob influência de álcool ou outra substância psicoativa e lesão corporal culposa nas mesmas circunstâncias.\nConcluídos os procedimentos policiais, o homem foi encaminhado ao sistema prisional, onde permanece à disposição da Justiça.\nComentários\nDenunciar comentário",
+  "credito_foto": "DER-MG / Divulgação (arquivo)",
+  "id": "3012_presomg010",
+  "foto": "fotos/3012_presomg010.jpg",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
   "assunto": [
-   0.29,
-   0.29,
-   0.61,
-   0.66
+   0.12,
+   0.2,
+   0.6,
+   0.6
   ],
-  "zoom": 114,
-  "legenda": "🚨 Um cliente de 32 anos foi morto a tiros dentro de uma barbearia no bairro Jardim Alvorada, na divisa entre Ribeirão das Neves e Contagem, no início da tarde desta quarta-feira (30).\n\nSegundo a Polícia Militar, um homem encapuzado entrou no local por volta das 12h40, mandou o dono sair e atirou. O Samu esteve na barbearia e constatou a morte.\n\nO suspeito não havia sido identificado até a última atualização, e não há câmeras de segurança por perto. A Polícia Civil investiga se o crime tem relação com um desentendimento sobre a venda de um veículo.\n\nFoi o segundo ataque em barbearia na Grande BH em cerca de 24 horas. Na terça (29), duas pessoas foram mortas no Céu Azul, em Venda Nova. Até agora, não há informação que ligue os dois casos.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #RibeirãoDasNeves #GrandeBH\n\nFonte da foto: O Tempo (arquivo)\nFonte da matéria: O Tempo e Rádio Itatiaia",
-  "foco": "-499.5px -189.0px",
+  "legenda": "🚔 Foi preso em flagrante o motorista da caminhonete envolvida no acidente que matou um reboquista de 31 anos na MG-010, em Santa Luzia, na madrugada desta quarta-feira (30).\n\nO condutor, de 44 anos, prestou depoimento à tarde, em Belo Horizonte. Segundo a Polícia Civil, ele apresentava sinais de alteração da capacidade psicomotora.\n\nA prisão foi confirmada por suspeita de homicídio culposo e lesão corporal culposa na direção, sob influência de álcool ou outra substância. O homem foi levado ao sistema prisional e está à disposição da Justiça.\n\nOutro homem, de 27 anos, ficou ferido no acidente e foi levado a um hospital pelo Samu.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #MG010 #Trânsito\n\nFonte da foto: DER-MG / Divulgação (foto de arquivo da MG-010)\nFonte da matéria: O Tempo e Polícia Civil",
+  "foco": "-207.7px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-30/3012_neves.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-30/3012_neves.jpg"
+  "arte": "artes/2026-12-30/3012_presomg010.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-30/3012_presomg010.jpg"
  }
 ]
