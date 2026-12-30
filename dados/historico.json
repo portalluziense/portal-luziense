@@ -3730,5 +3730,19 @@
   "fonte": "Inmet e Rede 98",
   "arte": "artes/2026-12-30/3012_viradatempo.jpg",
   "media_id": "18087578261732123"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "14:34",
+  "id": "3012_liberdade",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Praça da Liberdade terá ruas fechadas na virada; veja os bloqueios e os desvios",
+  "titulo_orig": "Ano-Novo na Praça da Liberdade: veja ruas interditadas e desvios no trânsito em BH",
+  "link": "https://www.otempo.com.br/cidades/2026/12/30/ano-novo-na-praca-da-liberdade-veja-ruas-interditadas-e-desvios-no-transito-em-bh",
+  "fonte": "Prefeitura de BH e O Tempo",
+  "arte": "artes/2026-12-30/3012_liberdade.jpg",
+  "media_id": "18048418937833169"
  }
 ]
