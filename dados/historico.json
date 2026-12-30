@@ -3520,5 +3520,47 @@
   "fonte": "Via Cristais, via Mega Cidade",
   "arte": "artes/2026-12-30/3012_br040.jpg",
   "media_id": "18241987537322440"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "07:16",
+  "id": "3012_iptubh",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "IPTU 2027 de BH terá 6% de desconto para quem antecipar; prazo vai até 29 de janeiro",
+  "titulo_orig": "PBH define desconto menor para pagamento à vista do IPTU 2027",
+  "link": "https://www.otempo.com.br/cidades/2026/12/30/pbh-define-desconto-menor-para-pagamento-a-vista-do-iptu-2027",
+  "fonte": "O Tempo e Rádio Itatiaia",
+  "arte": "artes/2026-12-30/3012_iptubh.jpg",
+  "media_id": "18024726989966888"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "07:16",
+  "id": "3012_mg010",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Reboquista morre atingido por caminhonete ao socorrer carro na MG-010, em BH",
+  "titulo_orig": "Reboquista morre após ser atingido por caminhonete enquanto trabalhava na MG-010, em BH",
+  "link": "https://noticias.r7.com/minas-gerais/reboquista-morre-apos-ser-atingido-por-caminhonete-enquanto-trabalhava-na-mg-010-em-bh-30122026/",
+  "fonte": "R7 / Record Minas",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "07:16",
+  "id": "2912_barbeiro",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Barbeiro é baleado no trabalho e morre em BH; cliente também foi morto no Céu Azul",
+  "titulo_orig": "Barbeiro e cliente morrem baleados em barbearia no bairro Céu Azul, em BH",
+  "link": "https://noticias.r7.com/minas-gerais/barbeiro-e-cliente-morrem-baleados-em-barbearia-no-bairro-ceu-azul-em-bh-30122026/",
+  "fonte": "R7 / Record Minas e Rádio Itatiaia",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
