@@ -118,19 +118,6 @@
  },
  {
   "bloco": "rmbh",
-  "fonte": "Jornal Geraes",
-  "titulo": "Barbeiro e cliente são mortos a tiros no bairro Céu Azul, em BH",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1URWtUeG8xY09HeW16S0h6cE93VHZlVzRQQ1VyeS11OGhsaEhvSnJka1ZMSXBjdjFocnJWUVRScUh5VGpZYWQ0MUZEYlRtSm9IblJGNXhTWHlOMHAwaFRYTHRCNldjbTRz?oc=5",
-  "ts": 1798637348,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 3,
-  "ja_no_site": true,
-  "n": 9,
-  "hora": "30/12 10:29"
- },
- {
-  "bloco": "rmbh",
   "fonte": "Manhuaçu News",
   "titulo": "Condenado é preso pela polícia no Santa Luzia; Motocicleta clonada é apreendida",
   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUUdNcnZFNHhPYjBsLXNvS0hOSjVxbW5sTDJ5X2ZzVjF0MzdTYnBlNWd1d1hiNnRpRTNjQmtRd3R0TzBjclFfSUJXU1BpRjVMY3pnOG4zOU44ZzdZU0JSY0ZyV0ViZzRFU2ZYZFR4QVI5SHFrM202NDhSdnhNR3RLM3lxMlNiM3Z0X0xmb1FvT04wMFQ4aUt5M0wySFpFNEVLUUpmUnJNb2l1TXpCTkNhZmwwRzdWR05aOEdHNExwUQ?oc=5",
@@ -139,7 +126,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 10,
+  "n": 9,
   "hora": "30/12 08:10"
  },
  {
@@ -152,7 +139,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 11,
+  "n": 10,
   "hora": "30/12 06:03"
  }
 ]

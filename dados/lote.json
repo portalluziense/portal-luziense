@@ -1,26 +1,27 @@
 [
  {
-  "id": "3012_upas",
+  "id": "3012_neves",
   "portal": "luziense",
   "bloco": "rmbh",
-  "ed": "BELO HORIZONTE",
-  "fonte": "CNN Brasil e O Tempo",
-  "link": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/atendimentos-aumentam-10-nas-upas-de-belo-horizonte-em-funcao-das-altas-temperaturas/",
-  "titulo_orig": "Atendimentos aumentam 10% nas UPAs de Belo Horizonte em função das altas temperaturas",
-  "foto": "fotos/3012_upas.jpg",
-  "credito_foto": "Rodney Costa / O Tempo",
+  "ed": "RIB. DAS NEVES",
+  "titulo": "Encapuzado manda dono de barbearia sair e mata cliente a tiros em Ribeirão das Neves",
+  "titulo_orig": "Cliente de barbearia é morto a tiros por homem encapuzado na Grande BH",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/cliente-de-barbearia-e-morto-a-tiros-por-homem-encapuzado-na-grande-bh/",
+  "fonte": "O Tempo e Rádio Itatiaia",
+  "credito_foto": "O Tempo (arquivo)",
+  "foto": "fotos/3012_neves.jpg",
   "assunto": [
-   0.66,
-   0.28,
-   0.92,
-   0.62
+   0.29,
+   0.29,
+   0.61,
+   0.66
   ],
-  "titulo": "UPAs de BH têm 468 atendimentos por calor em 26 dias, 10% a mais que em 2025",
-  "legenda": "🌡️ O calorão está levando mais gente às UPAs de BH. De 1º a 26 de dezembro, as 9 unidades fizeram 468 atendimentos ligados às altas temperaturas.\n\nSão 10,4% a mais que no mesmo período de 2025, quando foram 424. As queixas mais comuns são mal-estar, fadiga e exaustão. A Prefeitura de BH diz que a rede não está sobrecarregada.\n\nAtenção aos sinais: tontura, fraqueza, dor de cabeça forte, náusea, cãibra e suor em excesso. Nesses casos, saia do calor, procure um lugar fresco e busque atendimento médico.\n\nConfusão mental, convulsão e desmaio são emergência: ligue para o Samu, no 192.\n\nO alerta vermelho de calor do Inmet em Minas vai até sábado (2). Beba água mesmo sem sede e evite o sol entre 10h e 16h.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #Calor #Saúde\n\nFonte da foto: Rodney Costa / O Tempo (arquivo)\nFonte da matéria: CNN Brasil e O Tempo",
-  "foco": "-1023.2px 0.0px",
+  "zoom": 114,
+  "legenda": "🚨 Um cliente de 32 anos foi morto a tiros dentro de uma barbearia no bairro Jardim Alvorada, na divisa entre Ribeirão das Neves e Contagem, no início da tarde desta quarta-feira (30).\n\nSegundo a Polícia Militar, um homem encapuzado entrou no local por volta das 12h40, mandou o dono sair e atirou. O Samu esteve na barbearia e constatou a morte.\n\nO suspeito não havia sido identificado até a última atualização, e não há câmeras de segurança por perto. A Polícia Civil investiga se o crime tem relação com um desentendimento sobre a venda de um veículo.\n\nFoi o segundo ataque em barbearia na Grande BH em cerca de 24 horas. Na terça (29), duas pessoas foram mortas no Céu Azul, em Venda Nova. Até agora, não há informação que ligue os dois casos.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #RibeirãoDasNeves #GrandeBH\n\nFonte da foto: O Tempo (arquivo)\nFonte da matéria: O Tempo e Rádio Itatiaia",
+  "foco": "-499.5px -189.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-30/3012_upas.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-30/3012_upas.jpg"
+  "arte": "artes/2026-12-30/3012_neves.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-30/3012_neves.jpg"
  }
 ]
