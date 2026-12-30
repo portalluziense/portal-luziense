@@ -3590,5 +3590,33 @@
   "fonte": "Prefeitura de BH e Agência Brasil",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "09:18",
+  "id": "3012_ipva",
+  "bloco": "minas",
+  "portal": "luziense",
+  "ed": "MINAS GERAIS",
+  "titulo": "Minas isenta de IPVA quem tem doença rara; regra vale a partir do fim de junho",
+  "titulo_orig": "IPVA em MG: pessoa com doença rara entra na isenção, mas benefício só vale daqui a 180 dias",
+  "link": "https://www.otempo.com.br/cidades/2026/12/30/ipva-em-mg-pessoa-com-doenca-rara-entra-na-isencao-mas-beneficio-so-vale-daqui-a-180-dias",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-30/3012_ipva.jpg",
+  "media_id": "18196671910416958"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "09:18",
+  "id": "3012_aarao",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Abordagem a carro com placa clonada em BH termina com 2 suspeitos mortos e PM ferido",
+  "titulo_orig": "Confronto com a PM deixa dois suspeitos mortos e policial baleado em BH",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/confronto-com-a-pm-deixa-dois-suspeitos-mortos-e-policial-baleado-em-bh/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
