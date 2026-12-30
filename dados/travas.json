@@ -1,9 +1,4 @@
 {
- "noticia-3012_anobh": {
-  "quem": "robo-9057-6952",
-  "desde": 1798637511.6076896,
-  "min": 180
- },
  "noticia-3012_metrobh": {
   "quem": "robo-30214-4478",
   "desde": 1798640245.5466235,
@@ -23,5 +18,10 @@
   "quem": "rodada-3012-13h",
   "desde": 1798647645.2421389,
   "min": 180
+ },
+ "rodada-noticias": {
+  "quem": "robo-16140-6596",
+  "desde": 1798650822.9341853,
+  "min": 55
  }
 }
