@@ -1,27 +1,54 @@
 [
  {
-  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/carreta-cegonha-tomba-e-interdita-a-br-381-em-rio-manso-mg-veja-fotos/",
-  "titulo": "Carreta-cegonha tomba e espalha carros na Fernão Dias, em Rio Manso; um ficou ferido",
-  "fonte": "Itatiaia",
   "bloco": "rmbh",
-  "concorrente": false,
-  "titulo_orig": "Carreta-cegonha tomba e interdita a BR-381, em Rio Manso-MG; veja fotos",
-  "credito_foto": "Imagens cedidas à Itatiaia",
-  "id": "2912_cegonha",
-  "foto": "fotos/2912_cegonha.jpg",
   "portal": "luziense",
-  "ed": "RIO MANSO",
+  "concorrente": false,
+  "gnews": false,
+  "id": "3012_ufmg",
+  "ed": "BELO HORIZONTE",
+  "titulo": "UFMG abre concurso com 108 vagas de nível médio e superior; ganhos vão até R$ 6,4 mil",
+  "titulo_orig": "UFMG abre concurso técnico-administrativo com 108 vagas",
+  "link": "https://tvsimbrasil.com.br/mg/belo-horizonte/concursos/noticia/2026/12/30/ufmg-abre-concurso-tecnico-administrativo-108-vagas",
+  "fonte": "TV Sim Brasil e Gran Concursos",
+  "credito_foto": "UFMG (arquivo)",
+  "foto": "fotos/3012_ufmg.jpg",
   "assunto": [
-   0.355,
-   0.28,
-   0.85,
-   0.585
+   0.03,
+   0.25,
+   0.97,
+   0.6
   ],
-  "legenda": "🚛 Vai pegar a Fernão Dias? Uma carreta-cegonha tombou e fechou toda a pista no sentido São Paulo.\n\nO acidente foi no fim da tarde desta terça-feira (29), na descida da Serra de Igarapé, em Rio Manso, na Grande BH. A concessionária Motiva foi acionada às 17h22, na altura do km 530 da BR-381. Carros que estavam em cima da carreta caíram na pista.\n\nDuas pessoas se envolveram: uma teve ferimentos leves e foi levada para o Hospital Regional de Betim, e a outra saiu ilesa. A causa ainda não foi informada.\n\nNo começo da noite, a fila chegava a quase 5 km. O desvio indicado sai pela BR-262, passa por Juatuba e Mateus Leme, segue pela MG-050 e pela MG-431 até Itatiaiuçu. Até a última atualização das fontes, não havia informação sobre a liberação: confira o trânsito antes de sair.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #FernãoDias #BR381 #Trânsito\n\nFonte da foto: Imagens cedidas à Itatiaia\nFonte da matéria: Itatiaia e Por Dentro de Minas",
-  "foco": "-680.1px 0.0px",
+  "legenda": "🎓 Quer trabalhar na UFMG? Saiu o edital de um concurso com 108 vagas, e a maioria é para BH e região metropolitana.\n\nSão 70 vagas de nível médio e 38 de nível superior, na área técnico-administrativa. A remuneração inicial é de R$ 4.373,39 para o nível médio e de R$ 6.407,39 para o superior, já com o auxílio-alimentação.\n\nAs inscrições vão de 1º de fevereiro a 1º de março de 2027, no site da Copeve/UFMG. A taxa é de R$ 110 (médio) ou R$ 165 (superior). O pedido de isenção vai só até 5 de fevereiro.\n\nA prova objetiva está marcada para 11 de abril. Das 108 vagas, 92 são para BH e região metropolitana e 16 para Montes Claros.\n\nMarque quem está estudando para concurso.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Concurso #UFMG\n\nFonte da foto: UFMG (arquivo)\nFonte da matéria: TV Sim Brasil e Gran Concursos",
+  "foco": "-1.8px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-29/2912_cegonha.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-29/2912_cegonha.jpg"
+  "arte": "artes/2026-12-30/3012_ufmg.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-30/3012_ufmg.jpg"
+ },
+ {
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "concorrente": false,
+  "gnews": false,
+  "id": "3012_br040",
+  "ed": "CONTAGEM",
+  "titulo": "BR-040 tem obras em 4 pontos de Contagem na semana do Ano-Novo; veja os trechos",
+  "titulo_orig": "BR-040 tem obras em Contagem na semana do Ano-Novo; motorista deve redobrar a atenção",
+  "link": "https://www.megacidade.com/noticia/71214/br-040-tera-obras-de-recuperacao-do-asfalto-e-sinalizacao-na-ultima-semana-de-2026",
+  "fonte": "Via Cristais, via Mega Cidade",
+  "credito_foto": "ViaCristais",
+  "foto": "fotos/3012_br040.jpg",
+  "assunto": [
+   0.478,
+   0.12,
+   0.795,
+   0.6
+  ],
+  "legenda": "🚧 Vai pegar a BR-040 para passar a virada? A rodovia tem obras em Contagem nesta semana.\n\nSão 4 pontos na cidade, segundo a concessionária Via Cristais:\n\n• km 520 e km 524: recuperação do asfalto e pintura de faixas\n• km 528 e km 531: recuperação do asfalto e instalação de tachas refletivas, que ajudam a enxergar a pista à noite\n\nTambém há serviço previsto no km 244, em São Gonçalo do Abaeté.\n\nA orientação é redobrar a atenção perto das obras, respeitar a sinalização provisória e seguir as equipes que estão na pista. Se puder, saia com folga no horário.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BR040 #Contagem #Trânsito\n\nFonte da foto: ViaCristais\nFonte da matéria: Via Cristais, via Mega Cidade",
+  "foco": "-1424.1px 0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-30/3012_br040.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-30/3012_br040.jpg"
  }
 ]

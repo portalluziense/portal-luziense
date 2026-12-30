@@ -1,6 +1,58 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "Conexão 424",
+  "titulo": "Moradores denunciam abandono de banco e mato em Santa Luzia",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUl9CRDZhMWJYNEV6NG1PNXN4UWRQMDIzOWI3MjdVdUxFVTFEalhfZ1dkRDBkU3c4VVZIRVp1bnp3VEdKcUJLYnQzVjRzVnhXNWZpY1Utd1owUWxaTEt2V29uOWRTbjRreEFpcFhWaTZ1NjhDSEVZbVpqWGEwTjhrbVl1WFdUMWRoOWRKcEVqS3prMlpyNTc3S0Nn?oc=5",
+  "ts": 1798621407,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "30/12 06:03"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "O Tempo",
+  "titulo": "Dois homens são mortos a tiros em frente a barbearia no bairro Céu Azul, em BH",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNlhiSGZlWkhtR1RsYUw3d0ticWRRR0lPQm9vM2Ridy1MZXlOVGpyZkJjdFppZUNJbHgzWUZmYWdKUm13NWpHTmgteDZsUThRNW8tV2l1c3hNTUZZcmhDLUlBS2tFVVpDakt5RW1hdXhNM3hvV3Q0aVd5OWJJOUdxNzJqNmVLOUg2Q3RuUVkxbTlyeU1RRUR4dkVYVTYxSDI4RnJuMGcyRmVJeVBMQkt6OC1xWlVJNzJ4UVc0T2h1SQ?oc=5",
+  "ts": 1798594800,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 3,
+  "ja_no_site": false,
+  "n": 1,
+  "hora": "29/12 22:40"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Por Dentro de Tudo",
+  "titulo": "Seis são presos com crack, cocaína, revólver e R$ 1,7 mil em Sabará",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdFR4S29ic0VTQ1NrSF8xZ3JNTGVvLTU1ZkhBN3pyUzNMdnpJRVQtYklBSEhmODkzbWVyYWMwd0szRmdrMEdEQ0xIanhCcWJBLWF6WDRDS2pmWGV4cEZ0SEVMcEtHX21rRFNCYjUyOXd5Q2FmSVE4ZVBUQ0JBUGpQNWQ2aUlTa2V5Wk1sRGt1dzk1ZVg0UmFGWmJrMA?oc=5",
+  "ts": 1798594200,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 2,
+  "hora": "29/12 22:30"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Por Dentro de Tudo",
+  "titulo": "Acidente grave com moto interdita marginal da MG-10 em Vespasiano",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUHRpSkxHU1Z2ekpqbVJKVzJ4QTNFckxXcmdlY3JLNnlSSDZJbU5VNnhXZzRKaTVkMkRUbkxZOG1zdjJ4dWlTeVp5OEx6YXJiTGxHWTBCWVFybGFUNzMzdGFoWnROTDh1NGFLaWNCSkZFellQaEl3UzJTNmZQbzdkWmZib1gwQ29xaUw3clpuTHBRRHVjZkhwN2F5UExMdw?oc=5",
+  "ts": 1798593600,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 3,
+  "hora": "29/12 22:20"
+ },
+ {
+  "bloco": "comercio",
   "fonte": "Sete Lagoas .com.br",
   "titulo": "Super Sô do Santa Luzia divulga vagas em Sete Lagoas",
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU3VYbTFJdGJmNmV6VWZNZDRydm5Td1VDSG44T0owdG4tY1pZZm9lY05yZUR1a1RodVpwRC0wc01adnk5NFdublM5SlpMSlc5MWt5QkRnRzZXdGxDd29oNXJLOG1HWEotRVlpR0xORW9INVBxWGVTV2h0Sm1aV1ZNanRhMGMzbWd6VG5naEZaUDhaTG1qcDNVY05qWm9Qa29ndkE5Nw?oc=5",
@@ -9,47 +61,8 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 0,
+  "n": 4,
   "hora": "29/12 20:39"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Por Dentro de Tudo",
-  "titulo": "Após homicídio, GER aperta o cerco em Vespasiano e flagra suspeito com drogas",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPODB5ZG16LTNQcTFSdFQybDNiNzZSNFc5Y1VpY3dTSUF3RkJZbFVNNkM5ZGxFQ2Jjc1BvQnJ3X1ViYU5HT2JFZW9KZGEzakJPX3NWdzhsT2RNUHVYc1ZEVVBZUkFKekxMZzZ4UzBmN291N3o5VGNSLUdWTW1LZnZKNGg4VlZlbXNYWGYybjZWM1JXT3Y1ckNGdjFHUHlVeFQ3Q09KczdtU3BOaDh3?oc=5",
-  "ts": 1798585200,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 1,
-  "hora": "29/12 20:00"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Por Dentro de Minas",
-  "titulo": "Dois homens são mortos a tiros em frente a barbearia no bairro Céu Azul, em BH",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQXdsMGRabVZxbkZENmtVdGZfZTBJamNnN181YjBhYW8xNUhwMjVBX1VoSWtCVF9MWWlXZmN1c1EyQkpBQ25lQzVrdlQtMGV3cEVGWHdvTVl1SmJtci1mVWZmZGFhNHFHR3M3a3pVSVJTam0xZ1VrX3h2SThNS05CNEtlSjZoMHBlNktvQTRkMnJKN1RKdkx5NXVQaDVscGt2R1F4WFFsSVpyUlA1bU9CSDd2VG1iS0cwQnc3djQ2OXhpUG05LU5vX1FNSExicEk?oc=5",
-  "ts": 1798581681,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 3,
-  "ja_no_site": false,
-  "n": 2,
-  "hora": "29/12 19:01"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Por Dentro de Tudo",
-  "titulo": "Salário de dezembro cai nesta quarta em Vespasiano; rescisões da Educação também serão pagas",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON0tvNTNFLTBDUWJYTl9vZFlBS2Q5YTdoRmdyOG1haEJFWlR6dVhuLUJtTlRqVHZ2Nmc5a3d0aDJjeXA5TWNfNm1tLUFPRW9pOXFiZENsYWE5Q1VIekFkWnJCTnpWcnZKdEd0T3hUYm1JZEFudFd3OHlEcGJXMUstZk1oZjhGbERoQi1zU0Q1eTlKd3djQ29FYUFqQzF2M0RRR21RYUd3Rkd3VXBhNHhscW1obElVSUNKb1N4NFAzbFg?oc=5",
-  "ts": 1798580100,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 3,
-  "hora": "29/12 18:35"
  },
  {
   "bloco": "rmbh",
@@ -61,34 +74,8 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
-  "hora": "29/12 18:10"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "YacoNews",
-  "titulo": "Prefeitura de Sena Madureira inicia revitalização da ponte sobre o igarapé Cafezal que dá acesso à Boca do Caeté",
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUEI5VDFHWWlHWU1iTUJlREtRYjRfdDNvMl9KYUNuX3daZlVFb25rLWZfWVlKRFc4d0g3S2NnRTl0clUxdzFyQlJnTjJEY1ctVHNjcFM2WHJGbHZmbHk1Nnh1MTlpS05hS0NCYk1selBxb0NEUDlxekdMR0dwNUo5THRHdENteWVlLUs3T0h2RTZ2REpEcklTdUw3Y3pyTGxIb0xCaDhQTWJKNFNyZkJDUndzSlRuX2l0clJWRFVtSGVVcUhfbmt6M2VRb2RNcW1MWF96TWpIZlNoS28?oc=5",
-  "ts": 1798575335,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
   "n": 5,
-  "hora": "29/12 17:15"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "g1.globo.com",
-  "titulo": "Seis pessoas são presas suspeitas de tráfico de drogas em Sabará, na Grande BH",
-  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/29/seis-pessoas-sao-presas-suspeitas-de-trafico-de-drogas-em-sabara-na-grande-bh.ghtml",
-  "ts": 1798567140,
-  "gnews": false,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 6,
-  "hora": "29/12 14:59"
+  "hora": "29/12 18:10"
  },
  {
   "bloco": "rmbh",
@@ -100,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 7,
+  "n": 6,
   "hora": "29/12 13:07"
  },
  {
@@ -113,20 +100,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 8,
+  "n": 7,
   "hora": "29/12 11:24"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Espaço do Povo",
-  "titulo": "Filipe Catira morre aos 35 anos após ser baleado na cabeça em Santa Luzia",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zaGJKXy1Vb0Y5czhwVF9mTjFRWGZLODlRWnI2Qnh6OHR5MzB6QmhBZ3ZvNjUwcWpyVDlUYmtxcUlWdm5lX3dLQjhBZW9TNXNXNmpFdS03cS05ZVpJR1RzZlZlQ1M1bFRjcXMxbQ?oc=5",
-  "ts": 1798508472,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 9,
-  "hora": "28/12 22:41"
  }
 ]
