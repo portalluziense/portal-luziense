@@ -1,9 +1,4 @@
 {
- "noticia-3012_motofaixa": {
-  "quem": "rodada-3012-13h",
-  "desde": 1798647645.2421389,
-  "min": 180
- },
  "noticia-3012_viradatempo": {
   "quem": "robo-16585-7778",
   "desde": 1798651159.7234674,
@@ -27,6 +22,11 @@
  "noticia-3012_pampulha": {
   "quem": "robo-18119-9908",
   "desde": 1798658218.7069347,
+  "min": 180
+ },
+ "noticia-3012_zoo": {
+  "quem": "robo-18569-3796",
+  "desde": 1798659212.777284,
   "min": 180
  }
 }
