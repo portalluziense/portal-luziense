@@ -1,14 +1,4 @@
 {
- "noticia-3012_viradatempo": {
-  "quem": "robo-16585-7778",
-  "desde": 1798651159.7234674,
-  "min": 180
- },
- "noticia-3012_liberdade": {
-  "quem": "robo-16813-7001",
-  "desde": 1798652067.2838752,
-  "min": 180
- },
  "noticia-3012_trilhas": {
   "quem": "robo-15055-1223",
   "desde": 1798654697.0488312,
@@ -28,5 +18,10 @@
   "quem": "robo-12651-5575",
   "desde": 1798661778.6354735,
   "min": 180
+ },
+ "rodada-noticias": {
+  "quem": "robo-6524-6635",
+  "desde": 1798665194.7851698,
+  "min": 55
  }
 }
