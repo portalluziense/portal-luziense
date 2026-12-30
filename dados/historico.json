@@ -3744,5 +3744,19 @@
   "fonte": "Prefeitura de BH e O Tempo",
   "arte": "artes/2026-12-30/3012_liberdade.jpg",
   "media_id": "18048418937833169"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "15:19",
+  "id": "3012_trilhas",
+  "bloco": "minas",
+  "portal": "luziense",
+  "ed": "MINAS GERAIS",
+  "titulo": "Trilhas de Futuro: matrícula em curso técnico grátis vai até 8/1; veja o que levar",
+  "titulo_orig": "Matrícula do Trilhas de Futuro pode ser feita até 8 de janeiro",
+  "link": "https://agenciasertao.com/educacao/noticias/matricula-do-trilhas-de-futuro-pode-ser-feita-ate-8-de-janeiro/",
+  "fonte": "Agência Sertão",
+  "arte": "artes/2026-12-30/3012_trilhas.jpg",
+  "media_id": "18204793801376762"
  }
 ]
