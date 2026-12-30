@@ -3842,5 +3842,19 @@
   "fonte": "O Tempo e Rádio Itatiaia",
   "arte": "artes/2026-12-30/3012_neves.jpg",
   "media_id": "18139571915499194"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "20:16",
+  "id": "3012_presomg010",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Motorista é preso em flagrante após acidente que matou reboquista na MG-010",
+  "titulo_orig": "Motorista é preso após acidente na MG-010 que deixou um morto e um ferido em Santa Luzia",
+  "link": "https://www.otempo.com.br/cidades/2026/12/30/motorista-e-preso-apos-acidente-na-mg-010-que-deixou-um-morto-e-um-ferido-em-santa-luzia",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-30/3012_presomg010.jpg",
+  "media_id": "18365786644218505"
  }
 ]
