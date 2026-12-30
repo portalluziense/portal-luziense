@@ -1,9 +1,4 @@
 {
- "noticia-2912_farda": {
-  "quem": "robo-29058-9438",
-  "desde": 1798579050.0005262,
-  "min": 180
- },
  "noticia-2912_calor7": {
   "quem": "robo-23134-9913",
   "desde": 1798582680.2670872,
@@ -17,6 +12,11 @@
  "noticia-2912_mauricio": {
   "quem": "robo-25655-3404",
   "desde": 1798589824.9986846,
+  "min": 180
+ },
+ "noticia-2912_boidamanta": {
+  "quem": "robo-25975-8379",
+  "desde": 1798590755.7094605,
   "min": 180
  }
 }
