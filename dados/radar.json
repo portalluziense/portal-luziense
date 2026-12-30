@@ -1,6 +1,19 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "Por Dentro de Minas",
+  "titulo": "Reboquista morre atropelado durante atendimento na MG-010, na Grande BH",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQXzlKNkhNUzNDZVhBSnR6NkJtTk03UFp3aGVYNUpVUFk2eWszRlYyU3A5aVVBeVhjMjV2dlR3dGJwajRhYkNUSk1HT1ZZbi1fcmJnSS1ydzFSV3dVdGhJYU1OUHEyNWNjMFcxdXlYOVhWS2pyeE1NdnNoNzhuamI4VFl5VW9tTGx6RGcxclZIWXlZSWxjUnZLZk5hbVJmQl9RQno1WVZfZXRjTFdVbzdsSk84Z3dTWkZQQjgyV0pWdFZmbV8yeGc?oc=5",
+  "ts": 1798643801,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "30/12 12:16"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Conexão 424",
   "titulo": "Moradores do Bom Destino, em Santa Luzia, protestam por falta de luz",
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdlI1SjNRZFNfX1JtZnVYWkJPMWNrbWRweTVhNWh3blViUTlzaXpDT3FJdHFxUnBJUndSb3BvMDFESXR1bHlzZWE4c2ExM1k3ME9GNGhQdkdSYTRPNmVsZGZqbk1qdkNfdlVONUhVbTVyT3g2bFpwNHJuUkI0RGVtdm13VzBSaVRmX3dwdlJucktOZ2RLRHI1WnJLRjVtQ3QyMFZybEd5UQ?oc=5",
@@ -9,7 +22,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 0,
+  "n": 1,
   "hora": "30/12 12:08"
  },
  {
@@ -22,21 +35,8 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 1,
-  "hora": "30/12 12:05"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "RCWTV",
-  "titulo": "PRF inicia fiscalização do transporte coletivo na BR-381 em Sabará",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMlBwd3ZwOGJoTXRSVGFvMFozd3ZwWDdYdlVnVVE3TkFWY3BZZ2hSSDNBLVY2NVhZV0RaQTVuYS1LZzJaUTBmWElNTTJXYmNidGVQQmVLeGM1bVVUU1daeFJOS1l3LUZ5VXlsUHJoRFFXd3hrbDE3eUtqcEg0TjFCeHdHdDZmN1BWYmtweUo4NzdQaUsyTEswaUZjU0tkTHhw?oc=5",
-  "ts": 1798641900,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
   "n": 2,
-  "hora": "30/12 11:45"
+  "hora": "30/12 12:05"
  },
  {
   "bloco": "rmbh",
@@ -180,18 +180,5 @@
   "ja_no_site": true,
   "n": 13,
   "hora": "29/12 18:10"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "G1",
-  "titulo": "Moradores de povoado em Santa Luzia vivem noite especial na segunda-feira",
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUWVnX2pMcDZiWlN1NjJzS3NDUVRiaFVBcE1zVVpDQmFqUGxoZzAtZjYwS0YxT1dudzVYN0hRZm5wcFZSb29IQkVQWThXSTltdlg0TDBibGlwd1JHTmVEREkzX1hyZUMzQUZZRE1FVmxUWEZWcElXdjA4djl5bEEycnVNdE16Uk1QeF9FeUlKY2laaEtNa3VIVEpiUk1PVmxjVzZfZFFyaWJJTGw5ZUgwMmRQOE9SbWRieEsza2dhbHNIZU9EYmhHUTFTZldORVUxRjhTd1hWZ3hxRGR3MGRXQ2JR0gHwAUFVX3lxTE9ZSWk5bkw2WVpIdVowcjZPMFota2hWLV9zTzBqZGZ3MmlQSVlhT1NOdFdPRjhvOGxtMV9JMlF3OUR3dFNlTHVPRnM0akcxUjVMR0ljR2JzUUlQV3VkYlNudTg3ekNVUnFuZnluTzNXUERsRzM1dFNnV29UWG5wb29MemZHMndiZGZfdDRhTEhqclV3VHhmZk8xSXl6TFNGaFo4cWp1N2hac2tDOFZPbGlPaHZjM3ZqUmVqbUlmcEdKdXRoYVB0SjNRRXFmSTdsVUw2STNRTzlkNFpqTm4xRTZESWdTMUd2UXY3R3pJLW9fMg?oc=5",
-  "ts": 1798560466,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 14,
-  "hora": "29/12 13:07"
  }
 ]

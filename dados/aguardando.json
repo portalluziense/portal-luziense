@@ -187,5 +187,53 @@
   "titulo": "Moradores do Bom Destino, em Santa Luzia, protestam e relatam 5 dias sem energia",
   "legenda": "💡 Moradores do Bom Destino, em Santa Luzia, protestaram e relatam ter ficado cinco dias sem energia, em plena onda de calor.\n\nSegundo a reportagem da Record Minas, eles atribuem o problema a um transformador que não daria conta da demanda. Uma moradora contou que a falta de luz atrapalhou o tratamento de saúde da mãe.\n\nA comunidade pede uma solução definitiva.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BomDestino\n\nFonte da foto: <definir>\nFonte da matéria: R7 / Record Minas",
   "motivo": "Cobra a Cemig (item 13): falta o OK do Israel. Fonte única (R7), que só traz um resumo do vídeo. Falta foto, a data do protesto, saber se a luz já voltou e a posição da Cemig."
+ },
+ {
+  "id": "3012_calorsab",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Alerta vermelho de calor em Santa Luzia é prorrogado e agora vai até sábado (2)",
+  "titulo_orig": "Inmet estende alerta de onda de calor em Minas, e estado pode ter sete dias de temperaturas extremas",
+  "link": "https://www.otempo.com.br/cidades/2026/12/30/inmet-estende-alerta-de-onda-de-calor-em-minas-e-estado-pode-ter-sete-dias-de-temperaturas-extremas",
+  "fonte": "O Tempo",
+  "foto": "fotos/3012_calorsab.jpg",
+  "assunto": [
+   0.34,
+   0.24,
+   0.67,
+   0.62
+  ],
+  "legenda": "🌡️ O alerta vermelho de calor em Santa Luzia ficou mais longo: agora vai até as 23h59 de sábado (2).\n\nO aviso é do Instituto Nacional de Meteorologia (Inmet), que classifica a situação como de \"grande perigo\", o nível mais alto. A temperatura fica pelo menos 5°C acima da média, com risco à saúde. O alerta terminaria nesta quarta-feira (30).\n\nHoje também tem aviso de baixa umidade para a cidade, das 10h às 21h: o ar pode ficar entre 20% e 30%.\n\nSegundo a Climatempo, a chuva deve voltar a partir de domingo (3) e trazer algum alívio.\n\n💧 Beba água mesmo sem sede, evite o sol nas horas mais quentes e cuide de idosos, crianças e animais. Emergência: 199 (Defesa Civil) e 193 (Bombeiros).\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #OndaDeCalor #GrandeBH\n\nFonte da foto: Reprodução/TV Globo\nFonte da matéria: Inmet e O Tempo",
+  "foco": "-672.0px 0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-30/3012_calorsab.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-30/3012_calorsab.jpg",
+  "motivo": "30/12 13h: a trava deu REPETIDO por titulo parecido (post de 23/12; fato novo: alerta do Inmet prorrogado ate 2/1). Falta o OK do Israel."
+ },
+ {
+  "id": "3012_der",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "MINAS GERAIS",
+  "titulo": "DER-MG abre concurso com 155 vagas de nível médio e superior; veja prazos e cargos",
+  "titulo_orig": "Concurso DER MG 2027: publicado novo edital com 155 vagas",
+  "link": "https://folha.qconcursos.com/n/concurso-der-mg-2027-edital",
+  "fonte": "Folha Dirigida",
+  "foto": "fotos/3012_der.jpg",
+  "assunto": [
+   0.185,
+   0.32,
+   0.765,
+   0.61
+  ],
+  "legenda": "📚 O DER-MG publicou nesta quarta-feira (30) o edital do concurso com 155 vagas de níveis médio e superior.\n\nSão 40 vagas para fiscal assistente (ensino médio e CNH B), 100 para fiscal de transportes e obras (Engenharia Civil e CNH B) e 15 para gestor, em áreas como administração, geologia e agrimensura.\n\nPara quem mora em Santa Luzia, atenção ao Grupo 1: ele reúne 49 vagas e é o único que permite trabalhar na sede, na Cidade Administrativa, em BH. O grupo também inclui cidades do interior, e quem define o local é o DER-MG.\n\n🗓️ Inscrições: de 1º a 30 de março de 2027, no site do IBGP\n💰 Taxa: R$ 60 (médio) e R$ 90 (superior)\n🙋 Pedido de isenção: de 1º a 3 de março\n📝 Provas: 2 de maio de 2027\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Concurso #DERMG\n\nFonte da foto: Divulgação/PRF\nFonte da matéria: Folha Dirigida e Estratégia Concursos",
+  "foco": "-315.0px 0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-30/3012_der.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-30/3012_der.jpg",
+  "motivo": "30/12 13h: a trava deu REPETIDO por titulo parecido (post da UFMG das 6h19; e outro concurso). Falta o OK do Israel."
  }
 ]
