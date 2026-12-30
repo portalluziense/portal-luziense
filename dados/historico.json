@@ -3814,5 +3814,19 @@
   "fonte": "Estado de Minas e Itatiaia",
   "arte": "artes/2026-12-30/3012_consumo.jpg",
   "media_id": "18348932416259243"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "18:33",
+  "id": "3012_upas",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "UPAs de BH têm 468 atendimentos por calor em 26 dias, 10% a mais que em 2025",
+  "titulo_orig": "Atendimentos aumentam 10% nas UPAs de Belo Horizonte em função das altas temperaturas",
+  "link": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/atendimentos-aumentam-10-nas-upas-de-belo-horizonte-em-funcao-das-altas-temperaturas/",
+  "fonte": "CNN Brasil e O Tempo",
+  "arte": "artes/2026-12-30/3012_upas.jpg",
+  "media_id": "18119845337125181"
  }
 ]
