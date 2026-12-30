@@ -3716,5 +3716,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-30/3012_motofaixa.jpg",
   "media_id": "18133564948864478"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "14:19",
+  "id": "3012_viradatempo",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Santa Luzia deve virar o ano sem chuva; quinta-feira (31) pode chegar a 35°C",
+  "titulo_orig": "Virada de ano será sem chuva em BH, mas pancadas voltam no domingo; onda de calor deve perder força a partir de sábado",
+  "link": "https://rede98.com.br/98/virada-de-ano-sera-sem-chuva-em-bh-mas-pancadas-voltam-no-domingo-onda-de-calor-deve-perder-forca-a-patir-de-sabado/",
+  "fonte": "Inmet e Rede 98",
+  "arte": "artes/2026-12-30/3012_viradatempo.jpg",
+  "media_id": "18087578261732123"
  }
 ]
