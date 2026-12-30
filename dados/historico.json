@@ -3674,5 +3674,19 @@
   "fonte": "Rede 98",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "12:16",
+  "id": "3012_prf381",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SABARÁ",
+  "titulo": "PRF fiscaliza ônibus na BR-381, em Sabará, e abre a Operação Ano-Novo em Minas",
+  "titulo_orig": "PRF inicia fiscalização do transporte coletivo na BR-381 em Sabará",
+  "link": "https://www.rcwtv.com.br/noticia/prf-inicia-fiscalizacao-do-transporte-coletivo-na-br-381-em-sabara",
+  "fonte": "Polícia Rodoviária Federal (PRF)",
+  "arte": "artes/2026-12-30/3012_prf381.jpg",
+  "media_id": "18359232160253108"
  }
 ]
