@@ -3576,5 +3576,19 @@
   "fonte": "Estado de Minas",
   "arte": "artes/2026-12-30/3012_cadunico.jpg",
   "media_id": "17944068498123795"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "08:18",
+  "id": "3012_cnpj",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "CNPJ para autônomos em BH é adiado para 1º de março; veja quem precisa e como fazer",
+  "titulo_orig": "Obrigatoriedade de nota fiscal para profissionais com CNPJ valerá a partir de março",
+  "link": "https://prefeitura.pbh.gov.br/noticias/obrigatoriedade-de-nota-fiscal-para-profissionais-com-cnpj-valera-partir-de-marco",
+  "fonte": "Prefeitura de BH e Agência Brasil",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
