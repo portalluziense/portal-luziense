@@ -1,9 +1,4 @@
 {
- "noticia-3012_copasa": {
-  "quem": "robo-8631-8795",
-  "desde": 1798636572.443374,
-  "min": 180
- },
  "noticia-3012_anobh": {
   "quem": "robo-9057-6952",
   "desde": 1798637511.6076896,
@@ -28,5 +23,10 @@
   "quem": "rodada-3012-13h",
   "desde": 1798647252.410712,
   "min": 55
+ },
+ "noticia-3012_motofaixa": {
+  "quem": "rodada-3012-13h",
+  "desde": 1798647645.2421389,
+  "min": 180
  }
 }
