@@ -1,6 +1,32 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "R7",
+  "titulo": "Barbeiro e cliente morrem baleados em barbearia no bairro Céu Azul, em BH",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcXdYZHV0dlRYLUk1OUtNZk9tSGxoX3B1NlJqWGc0SjNLa3BXWWt4SGlld1VfbnRUSDFZQmhfd0RiLXVId0NJQW1ScW1LSlpRcTRJU3dfMWwxZDYteHZtSVp0U2JxRDlKTmg3aUg2MHY5UDJxd09PYWhuZU5UeUl3OXVVQ01nQnN2Z0d5bUVVVnVCSXlIWHNRYTlwbVNYaGMyRU9hOE1PX2VPektzd1ktRG9OUjZtNWEyT204?oc=5",
+  "ts": 1798625207,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 3,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "30/12 07:06"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "R7",
+  "titulo": "Reboquista morre após ser atingido por caminhonete enquanto trabalhava na MG-010, em BH",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeWpfNTlEOXdTS1RrZzc1b3dCNzdrSUh6QWVrTHpXakk1UDJ0bHdOaS1zdDhkVVZ1a2Q2VTlXMl9UbzdhdUFpYjZleElzcXcyeC14aFRLVUo0TFZHUDdiLWRiOVRiYklBTUdYRjB2OWJDNTJLSmluZXFDOGQ2NFVFR2JGOVY1REMyY0lhYUJzWnh0ZFR5WGNDRl9HckNZWjlMYkNLTWtnbG9LOXlhYWRkaGZJaFBya0tfbzhWcG5VOFRGU0hqV1JzQl9jRTdmdw?oc=5",
+  "ts": 1798624522,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 1,
+  "hora": "30/12 06:55"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Conexão 424",
   "titulo": "Moradores denunciam abandono de banco e mato em Santa Luzia",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUl9CRDZhMWJYNEV6NG1PNXN4UWRQMDIzOWI3MjdVdUxFVTFEalhfZ1dkRDBkU3c4VVZIRVp1bnp3VEdKcUJLYnQzVjRzVnhXNWZpY1Utd1owUWxaTEt2V29uOWRTbjRreEFpcFhWaTZ1NjhDSEVZbVpqWGEwTjhrbVl1WFdUMWRoOWRKcEVqS3prMlpyNTc3S0Nn?oc=5",
@@ -9,50 +35,11 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 0,
+  "n": 2,
   "hora": "30/12 06:03"
  },
  {
   "bloco": "rmbh",
-  "fonte": "O Tempo",
-  "titulo": "Dois homens são mortos a tiros em frente a barbearia no bairro Céu Azul, em BH",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNlhiSGZlWkhtR1RsYUw3d0ticWRRR0lPQm9vM2Ridy1MZXlOVGpyZkJjdFppZUNJbHgzWUZmYWdKUm13NWpHTmgteDZsUThRNW8tV2l1c3hNTUZZcmhDLUlBS2tFVVpDakt5RW1hdXhNM3hvV3Q0aVd5OWJJOUdxNzJqNmVLOUg2Q3RuUVkxbTlyeU1RRUR4dkVYVTYxSDI4RnJuMGcyRmVJeVBMQkt6OC1xWlVJNzJ4UVc0T2h1SQ?oc=5",
-  "ts": 1798594800,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 3,
-  "ja_no_site": false,
-  "n": 1,
-  "hora": "29/12 22:40"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Por Dentro de Tudo",
-  "titulo": "Seis são presos com crack, cocaína, revólver e R$ 1,7 mil em Sabará",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdFR4S29ic0VTQ1NrSF8xZ3JNTGVvLTU1ZkhBN3pyUzNMdnpJRVQtYklBSEhmODkzbWVyYWMwd0szRmdrMEdEQ0xIanhCcWJBLWF6WDRDS2pmWGV4cEZ0SEVMcEtHX21rRFNCYjUyOXd5Q2FmSVE4ZVBUQ0JBUGpQNWQ2aUlTa2V5Wk1sRGt1dzk1ZVg0UmFGWmJrMA?oc=5",
-  "ts": 1798594200,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 2,
-  "hora": "29/12 22:30"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Por Dentro de Tudo",
-  "titulo": "Acidente grave com moto interdita marginal da MG-10 em Vespasiano",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUHRpSkxHU1Z2ekpqbVJKVzJ4QTNFckxXcmdlY3JLNnlSSDZJbU5VNnhXZzRKaTVkMkRUbkxZOG1zdjJ4dWlTeVp5OEx6YXJiTGxHWTBCWVFybGFUNzMzdGFoWnROTDh1NGFLaWNCSkZFellQaEl3UzJTNmZQbzdkWmZib1gwQ29xaUw3clpuTHBRRHVjZkhwN2F5UExMdw?oc=5",
-  "ts": 1798593600,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 3,
-  "hora": "29/12 22:20"
- },
- {
-  "bloco": "comercio",
   "fonte": "Sete Lagoas .com.br",
   "titulo": "Super Sô do Santa Luzia divulga vagas em Sete Lagoas",
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU3VYbTFJdGJmNmV6VWZNZDRydm5Td1VDSG44T0owdG4tY1pZZm9lY05yZUR1a1RodVpwRC0wc01adnk5NFdublM5SlpMSlc5MWt5QkRnRzZXdGxDd29oNXJLOG1HWEotRVlpR0xORW9INVBxWGVTV2h0Sm1aV1ZNanRhMGMzbWd6VG5naEZaUDhaTG1qcDNVY05qWm9Qa29ndkE5Nw?oc=5",
@@ -61,7 +48,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 3,
   "hora": "29/12 20:39"
  },
  {
@@ -73,8 +60,8 @@
   "gnews": true,
   "concorrente": false,
   "prio": 1,
-  "ja_no_site": false,
-  "n": 5,
+  "ja_no_site": true,
+  "n": 4,
   "hora": "29/12 18:10"
  },
  {
@@ -87,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 6,
+  "n": 5,
   "hora": "29/12 13:07"
  },
  {
@@ -100,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 7,
+  "n": 6,
   "hora": "29/12 11:24"
  }
 ]
