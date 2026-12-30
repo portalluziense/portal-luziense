@@ -3632,5 +3632,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-30/3012_copasa.jpg",
   "media_id": "17916138711599248"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "10:32",
+  "id": "3012_anobh",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Zoo e parques de BH abrem no Ano-Novo; ônibus têm horário de feriado já na quinta",
+  "titulo_orig": "Confira o funcionamento da PBH no recesso de Ano Novo",
+  "link": "https://prefeitura.pbh.gov.br/noticias/confira-o-funcionamento-da-pbh-no-recesso-de-ano-novo",
+  "fonte": "Prefeitura de BH",
+  "arte": "artes/2026-12-30/3012_anobh.jpg",
+  "media_id": "18141263482645125"
  }
 ]
