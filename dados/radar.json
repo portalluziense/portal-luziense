@@ -1,6 +1,19 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "Sete Lagoas .com.br",
+  "titulo": "Super Sô do Santa Luzia divulga vagas em Sete Lagoas",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU3VYbTFJdGJmNmV6VWZNZDRydm5Td1VDSG44T0owdG4tY1pZZm9lY05yZUR1a1RodVpwRC0wc01adnk5NFdublM5SlpMSlc5MWt5QkRnRzZXdGxDd29oNXJLOG1HWEotRVlpR0xORW9INVBxWGVTV2h0Sm1aV1ZNanRhMGMzbWd6VG5naEZaUDhaTG1qcDNVY05qWm9Qa29ndkE5Nw?oc=5",
+  "ts": 1798587582,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "29/12 20:39"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Por Dentro de Tudo",
   "titulo": "Após homicídio, GER aperta o cerco em Vespasiano e flagra suspeito com drogas",
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPODB5ZG16LTNQcTFSdFQybDNiNzZSNFc5Y1VpY3dTSUF3RkJZbFVNNkM5ZGxFQ2Jjc1BvQnJ3X1ViYU5HT2JFZW9KZGEzakJPX3NWdzhsT2RNUHVYc1ZEVVBZUkFKekxMZzZ4UzBmN291N3o5VGNSLUdWTW1LZnZKNGg4VlZlbXNYWGYybjZWM1JXT3Y1ckNGdjFHUHlVeFQ3Q09KczdtU3BOaDh3?oc=5",
@@ -9,7 +22,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 0,
+  "n": 1,
   "hora": "29/12 20:00"
  },
  {
@@ -22,7 +35,7 @@
   "concorrente": false,
   "prio": 3,
   "ja_no_site": false,
-  "n": 1,
+  "n": 2,
   "hora": "29/12 19:01"
  },
  {
@@ -35,7 +48,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 2,
+  "n": 3,
   "hora": "29/12 18:35"
  },
  {
@@ -48,7 +61,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 4,
   "hora": "29/12 18:10"
  },
  {
@@ -61,21 +74,8 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 4,
-  "hora": "29/12 17:15"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "folhadesabara.com.br",
-  "titulo": "King Drive Sabará: aplicativo de transporte supera mil inscrições e abre novas oportunidades de trabalho",
-  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQM0RQMUhVTGVNazdtVEQ1eGRBdTZUay1fVlI2NFZVRnc0V3k4TmU3YTBEREx0NXIwaGhwVXVwWmNEc3d3TExkbG5iSm5XbklRaDJsNG5sYkRmUGFiU0ZQNUg3ZmpHYUVvMkJiT1BvZTBqSEVrdU40U1h4VXZ2cXpiU1Fxa2ZlVTJqUmRscHdJcFYzMVFJb2NQazFxT2dZdGVWdThBdHRsMkQzdE9mckhVaVQ4ZXF2ZGQtSUhMR2NCNWozaTJYZjRrakgyTVdQbEpvNWNTMDdjZl9zNGJVeW84?oc=5",
-  "ts": 1798567352,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
   "n": 5,
-  "hora": "29/12 15:02"
+  "hora": "29/12 17:15"
  },
  {
   "bloco": "rmbh",
@@ -118,19 +118,6 @@
  },
  {
   "bloco": "rmbh",
-  "fonte": "Sete Lagoas .com.br",
-  "titulo": "Super Sô do Santa Luzia divulga vagas em Sete Lagoas",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU3VYbTFJdGJmNmV6VWZNZDRydm5Td1VDSG44T0owdG4tY1pZZm9lY05yZUR1a1RodVpwRC0wc01adnk5NFdublM5SlpMSlc5MWt5QkRnRzZXdGxDd29oNXJLOG1HWEotRVlpR0xORW9INVBxWGVTV2h0Sm1aV1ZNanRhMGMzbWd6VG5naEZaUDhaTG1qcDNVY05qWm9Qa29ndkE5Nw?oc=5",
-  "ts": 1798547007,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 9,
-  "hora": "29/12 09:23"
- },
- {
-  "bloco": "rmbh",
   "fonte": "Espaço do Povo",
   "titulo": "Filipe Catira morre aos 35 anos após ser baleado na cabeça em Santa Luzia",
   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zaGJKXy1Vb0Y5czhwVF9mTjFRWGZLODlRWnI2Qnh6OHR5MzB6QmhBZ3ZvNjUwcWpyVDlUYmtxcUlWdm5lX3dLQjhBZW9TNXNXNmpFdS03cS05ZVpJR1RzZlZlQ1M1bFRjcXMxbQ?oc=5",
@@ -139,7 +126,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 10,
+  "n": 9,
   "hora": "28/12 22:41"
  }
 ]
