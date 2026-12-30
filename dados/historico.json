@@ -3464,5 +3464,47 @@
   "fonte": "TV Sim Brasil e Gran Concursos",
   "arte": "artes/2026-12-30/3012_ufmg.jpg",
   "media_id": "17953320099369256"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "06:19",
+  "id": "2912_capota",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Carro estacionado desce rua sozinho e capota na Av. das Indústrias, em Santa Luzia",
+  "titulo_orig": "Carro sem freio desce a rua, atravessa avenida e capota em Santa Luzia",
+  "link": "https://pordentrodetudo.com.br/carro-sem-freio-desce-a-rua-atravessa-avenida-e-capota-em-santa-luzia/",
+  "fonte": "Portal ONE News",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "06:19",
+  "id": "2912_hemoano",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "GRANDE BH",
+  "titulo": "Hemominas abre só de manhã na quinta (31) e fecha no dia 1º; veja os horários",
+  "titulo_orig": "Hemominas tem alteração de funcionamento no Ano-Novo",
+  "link": "https://www.agenciaminas.mg.gov.br/noticia/hemominas-tem-alteracao-de-funcionamento-no-ano-novo",
+  "fonte": "Agência Minas",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "06:19",
+  "id": "2912_contagem",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "CONTAGEM",
+  "titulo": "Passagem de ônibus em Contagem sobe para R$ 7,25 em 1º de janeiro; alta é de 7,41%",
+  "titulo_orig": "Passagens dos ônibus de Contagem ficam mais caras a partir de 1º de janeiro",
+  "link": "https://www.otempo.com.br/politica/2026/12/29/passagens-dos-onibus-de-contagem-ficam-mais-caras-a-partir-de-1-de-janeiro",
+  "fonte": "www.otempo.com.br",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
