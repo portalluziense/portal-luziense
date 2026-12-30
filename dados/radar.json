@@ -1,16 +1,29 @@
 [
  {
   "bloco": "rmbh",
-  "fonte": "Real News",
-  "titulo": "PRF fiscaliza ônibus na BR-381 em Sabará",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNVVQZGtDbVNIVEdIb3psUTRJU1NNeGdLU0czMURaWTc5YWJ0Qlg1Wk1LWmJBb3didU9iaXJfaEQzME9VbjNnZE40V2hCTURQaDJlZDB0cFNnVnh0MHNCeHViRldyMDBlUndRbnpXeUhLN0VBQmhERS1adFlORk5heDNnWlFRckFfVUpHc2lkd2sxeWctdEJZRlpOdHNudkRQNW0tTmpGbXNzNHFuMzlvZmlqZEc3Zw?oc=5",
-  "ts": 1798658325,
+  "fonte": "Jornal da Cidade Online",
+  "titulo": "Seis pessoas são presas suspeitas de tráfico de drogas em Sabará",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTEliUlhKdEo5U2wySUI5TGUweGY5NDV5X0phU2JqZ3cxNjlCb29QN2JWMWNuMGgxWWNCUlBQdXJaRkJJSGZ2VHZ4c1I1d2x5UE5IVEdYc1RvbDNqZndxVGVkc0tHZjdRTDJxdWZ5MENEc0hmdXlCemJEUUEzai03VVJBbWhiTklPSzBDNGtTTC14dkszZVY2Q1loRVprMmNrWGVmaV9pUGo5TzdFN1FwOVlBS0xYWklDQlFr0gHAAUFVX3lxTFByaElVS2JFU2xOaUctajR6aUJlTjE0VVZ1T01XNjM4dlBTY0lGWC1nVEc4eXBXSE5vNExad3JUeFZ1UmZJeWhSMDhxclBOc1o4c3h0R004cVVxTkYtVTQ1TWpPaXhYS0Z6a2NIUWZ5S0xJYmdGWklpVEhHRTJrTmVjb3I4QVRhOG5SMFhNWTBCbEJLcE9TamNDbVIxVk9KQjY1M1pKOFFYNG55WkMwanBXd2o3ZndIMV9tQ0tmMi1ySQ?oc=5",
+  "ts": 1798660800,
   "gnews": true,
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
   "n": 0,
-  "hora": "30/12 16:18"
+  "hora": "30/12 17:00"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Real News",
+  "titulo": "PRF fiscaliza ônibus na BR-381 em Sabará",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNVVQZGtDbVNIVEdIb3psUTRJU1NNeGdLU0czMURaWTc5YWJ0Qlg1Wk1LWmJBb3didU9iaXJfaEQzME9VbjNnZE40V2hCTURQaDJlZDB0cFNnVnh0MHNCeHViRldyMDBlUndRbnpXeUhLN0VBQmhERS1adFlORk5heDNnWlFRckFfVUpHc2lkd2sxeWctdEJZRlpOdHNudkRQNW0tTmpGbXNzNHFuMzlvZmlqZEc3Zw?oc=5",
+  "ts": 1798658610,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 1,
+  "hora": "30/12 16:23"
  },
  {
   "bloco": "rmbh",
@@ -22,7 +35,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 1,
+  "n": 2,
   "hora": "30/12 12:46"
  },
  {
@@ -35,7 +48,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 2,
+  "n": 3,
   "hora": "30/12 12:16"
  },
  {
@@ -48,7 +61,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 4,
   "hora": "30/12 12:15"
  },
  {
@@ -61,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 5,
   "hora": "30/12 12:08"
  },
  {
@@ -74,21 +87,8 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
-  "hora": "30/12 12:05"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Por Dentro de Minas",
-  "titulo": "Quem era Luciano Rodrigues Cordeiro, barbeiro morto por bala perdida no bairro Céu Azul, em BH",
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa1otU3J3b19JbFEtRnd6UVRUdUJzeExzWWlCZjZRYjNoZFVQWi1EQ3VqT1FRNXBwa3l2UDh0aVcwbFBVSElxWE9aSnpKeXpfWUdNR2xEMWhvM1BtTGZOYUMxaGhSNFNYOHFwUnZSMVhJMHdvUXVTM2NXaS1PSjlGek5GRWs4emxLd3VsbkZtVjlTNHdWWE9FZmVGclFMbGxUcVlmcC1lTkV6RDJ2OHh4b244bEdiX2xvLVA2NldIMmFHLUhPSURycEt3?oc=5",
-  "ts": 1798640787,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 3,
-  "ja_no_site": false,
   "n": 6,
-  "hora": "30/12 11:26"
+  "hora": "30/12 12:05"
  },
  {
   "bloco": "rmbh",
@@ -131,19 +131,6 @@
  },
  {
   "bloco": "rmbh",
-  "fonte": "Por Dentro de Tudo",
-  "titulo": "Uma semana sem água: moradores da Granja Werneck fazem vaquinha por caminhão-pipa em BH",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMFJOenRsV3V3X1pOc0dtQUIwUDJ4T3JfY1lPMzdKRjQ4elFXQkJhLWY5NGNfQzNXalRlT2tVaC1heXlnZFhuaXRVOTh4UWEzRlVxbUI3d1pibXp0dUU4aElVQWZXT05WcnMxUi1naVpHaEhrZW5WUGQxY21QdVA5UlZxdFVMS0tRTV9aVFNXY3dSelNMa0JHTGlRNzV5S0VhalowdU9TekUweWZ5YmRSbk1qRElwTWZvOUE?oc=5",
-  "ts": 1798633800,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 3,
-  "ja_no_site": false,
-  "n": 10,
-  "hora": "30/12 09:30"
- },
- {
-  "bloco": "rmbh",
   "fonte": "Manhuaçu News",
   "titulo": "Condenado é preso pela polícia no Santa Luzia; Motocicleta clonada é apreendida",
   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUUdNcnZFNHhPYjBsLXNvS0hOSjVxbW5sTDJ5X2ZzVjF0MzdTYnBlNWd1d1hiNnRpRTNjQmtRd3R0TzBjclFfSUJXU1BpRjVMY3pnOG4zOU44ZzdZU0JSY0ZyV0ViZzRFU2ZYZFR4QVI5SHFrM202NDhSdnhNR3RLM3lxMlNiM3Z0X0xmb1FvT04wMFQ4aUt5M0wySFpFNEVLUUpmUnJNb2l1TXpCTkNhZmwwRzdWR05aOEdHNExwUQ?oc=5",
@@ -152,7 +139,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 11,
+  "n": 10,
   "hora": "30/12 08:10"
  },
  {
@@ -165,33 +152,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 12,
+  "n": 11,
   "hora": "30/12 06:03"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Sete Lagoas .com.br",
-  "titulo": "Super Sô do Santa Luzia divulga vagas em Sete Lagoas",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU3VYbTFJdGJmNmV6VWZNZDRydm5Td1VDSG44T0owdG4tY1pZZm9lY05yZUR1a1RodVpwRC0wc01adnk5NFdublM5SlpMSlc5MWt5QkRnRzZXdGxDd29oNXJLOG1HWEotRVlpR0xORW9INVBxWGVTV2h0Sm1aV1ZNanRhMGMzbWd6VG5naEZaUDhaTG1qcDNVY05qWm9Qa29ndkE5Nw?oc=5",
-  "ts": 1798587582,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 13,
-  "hora": "29/12 20:39"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Conexão 424",
-  "titulo": "Carro perde freio e capota na Avenida das Indústrias em Santa Luzia",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUldzMDNLLVJfbHUycGRPZ2d4TVJaa3hqdzRORWpHb2NCQ0RDNGx2LUFrUWJ6RmxCSTc3U3ctem5Jbi1VQW5xWW9vd2RzWUdFdzNzZkZhZFNWNGN2eWVWR1BXeEpXcl95SUUzM2sxTElBOVo3YW1NMDI2WHdnWUlGc0lVbzU0NWFVWmsxRll1R1BPT2M4dkptMUNlSm4zOXg5d2lNU3pVTjg?oc=5",
-  "ts": 1798578639,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": true,
-  "n": 14,
-  "hora": "29/12 18:10"
  }
 ]
