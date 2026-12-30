@@ -3618,5 +3618,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "10:17",
+  "id": "3012_copasa",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "GRANDE BH",
+  "titulo": "Faltou água em casa? Veja os canais da Copasa e por que guardar o protocolo",
+  "titulo_orig": "Falta de água na Grande BH: como denunciar falha no abastecimento?",
+  "link": "https://www.otempo.com.br/cidades/2026/12/30/falta-de-agua-na-grande-bh-como-denunciar-falha-no-abastecimento",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-30/3012_copasa.jpg",
+  "media_id": "17916138711599248"
  }
 ]
