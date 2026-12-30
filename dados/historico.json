@@ -3702,5 +3702,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-30/3012_janeiro.jpg",
   "media_id": "18140683060577989"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "13:21",
+  "id": "3012_motofaixa",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "BH reserva R$ 400 mil para criar 20 km de motofaixa em 2027; piloto é na Via Expressa",
+  "titulo_orig": "PBH prevê R$ 400 mil para 20 km de motofaixas em 2027",
+  "link": "https://www.otempo.com.br/cidades/2026/12/30/pbh-preve-r-400-mil-para-20-km-de-motofaixas-em-2027",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-30/3012_motofaixa.jpg",
+  "media_id": "18133564948864478"
  }
 ]
