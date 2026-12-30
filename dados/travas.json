@@ -1,9 +1,4 @@
 {
- "noticia-3012_trilhas": {
-  "quem": "robo-15055-1223",
-  "desde": 1798654697.0488312,
-  "min": 180
- },
  "noticia-3012_pampulha": {
   "quem": "robo-18119-9908",
   "desde": 1798658218.7069347,
@@ -27,6 +22,11 @@
  "noticia-3012_consumo": {
   "quem": "robo-6830-4233",
   "desde": 1798665432.8537195,
+  "min": 180
+ },
+ "noticia-3012_upas": {
+  "quem": "robo-7287-8739",
+  "desde": 1798666092.472076,
   "min": 180
  }
 }
