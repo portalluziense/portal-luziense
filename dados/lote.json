@@ -1,29 +1,48 @@
 [
  {
-  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/30/motociclista-encontra-idosa-perdida-embaixo-de-viaduto-de-bh-e-interrompe-viagem-para-deixa-la-em-casa-video.ghtml",
-  "titulo": "Motociclista acha idosa perdida no Anel Rodoviário, em BH, e a leva para casa",
-  "fonte": "g1, Itatiaia e Metrópoles",
-  "bloco": "rmbh",
-  "concorrente": false,
-  "gnews": false,
-  "titulo_orig": "Motociclista encontra idosa perdida embaixo de viaduto de BH e interrompe viagem para deixá-la em casa",
-  "img": "https://images.metroimg.com/2026/12/gerador-de-mosaico-3x-1798663133766.jpg",
-  "credito_foto": "Reprodução / Redes sociais (Delzim)",
-  "id": "3012_idosa",
-  "foto": "fotos/3012_idosa.jpg",
+  "id": "3112_banho",
   "portal": "luziense",
-  "ed": "BELO HORIZONTE",
+  "bloco": "rmbh",
+  "ed": "MINAS GERAIS",
+  "titulo": "Boia de braço não é segura para crianças, alertam bombeiros; veja os cuidados",
+  "titulo_orig": "Em meio a onda de calor, Minas registra cerca de seis afogamentos por dia",
+  "link": "https://www.otempo.com.br/cidades/2026/12/30/em-meio-a-onda-de-calor-minas-registra-cerca-de-6-afogamentos-por-dia",
+  "fonte": "O Tempo e Corpo de Bombeiros",
+  "foto": "fotos/3112_banho.jpg",
   "assunto": [
-   0.48,
-   0.34,
-   0.99,
+   0.3,
+   0.42,
+   0.8,
    0.62
   ],
-  "legenda": "🏍️ Uma idosa estava perdida embaixo de um viaduto do Anel Rodoviário, em BH, e voltou para casa com a ajuda de um motociclista que ia para o trabalho.\n\nFoi na manhã desta quarta-feira (30), perto do acesso à Avenida Carlos Luz, na Região Noroeste. Délio Mota Bonfim, de 35 anos, conhecido como Delzim, contou que parou para tirar uma foto da moto e viu a senhora desorientada. Ela disse que tinha pegado o ônibus errado.\n\nComo estava sem capacete para a passageira, ele parou um motociclista de aplicativo, ofereceu pagar a corrida e pediu o capacete emprestado. Os dois seguiram juntos até o bairro Padre Eustáquio, onde a irmã da idosa a recebeu.\n\nO vídeo do resgate já passou de 22 milhões de visualizações, segundo a Itatiaia. A pedido da família, a identidade dela não é divulgada.\n\nEncontrou alguém perdido? Leve a pessoa para um lugar seguro, longe dos carros, e ligue 190 se precisar de ajuda.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #AnelRodoviário\n\nFonte da foto: Reprodução / Redes sociais (Delzim)\nFonte da matéria: g1, Itatiaia e Metrópoles",
-  "foco": "0.0px -582.6px",
+  "legenda": "🏊 Vai fugir do calor na piscina ou na cachoeira neste feriado? Os bombeiros fazem um alerta: boia de braço e boia redonda, com furo no meio, não são adequadas para criança.\n\nO motivo é que a criança pode virar e ficar com a cabeça embaixo da água, explica o tenente Elias Cristovam, do Corpo de Bombeiros de Minas. Entre 24 e 27 de dezembro, foram 23 chamados por afogamento no estado, segundo a corporação.\n\n✅ Deixe sempre 1 adulto só para olhar as crianças, perto da água e sem celular.\n✅ Depois de muito sol, descanse na sombra e beba água. Molhe primeiro as mãos, as pernas e a nuca. Nada de mergulhar de uma vez.\n✅ Em rio e cachoeira, procure lugar conhecido e com salva-vidas. A água calma por cima pode esconder correnteza.\n✅ Cuidado ao pular na água: a queda pode causar lesões e afogamento.\n\nEmergência: ligue 193. Em cachoeira pode não ter sinal de celular, e o socorro demora mais a chegar.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #OndaDeCalor #Bombeiros\n\nFonte da foto: Flavio Tavares / O Tempo\nFonte da matéria: O Tempo e Corpo de Bombeiros de Minas Gerais",
+  "foco": "-574.4px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-30/3012_idosa.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-30/3012_idosa.jpg"
+  "arte": "artes/2026-12-31/3112_banho.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-31/3112_banho.jpg"
+ },
+ {
+  "id": "3012_saude608",
+  "portal": "luziense",
+  "bloco": "minas",
+  "ed": "MINAS GERAIS",
+  "titulo": "Concurso da Saúde de Minas ganha mais 228 vagas; total de chamados chega a 608",
+  "titulo_orig": "Governo de Minas autoriza provimento de mais 228 vagas no concurso público da Secretaria de Saúde",
+  "link": "https://www.agenciaminas.mg.gov.br/noticia/governo-de-minas-autoriza-provimento-de-mais-228-vagas-no-concurso-publico-da-secretaria-de-saude",
+  "fonte": "Agência Minas e O Tempo",
+  "foto": "fotos/3012_saude608.jpg",
+  "legenda": "📋 O concurso da Secretaria de Estado de Saúde de Minas ganhou mais 228 vagas. Com isso, o total passa de 380 para 608.\n\nAs vagas são para o cargo de Especialista em Políticas e Gestão da Saúde. Não há inscrição nova: serão chamados candidatos já aprovados no concurso do Edital SES/MG nº 01/2026, pela ordem de classificação.\n\nAs nomeações serão aos poucos, conforme terminarem os contratos temporários. O concurso vale por um ano a partir da homologação e pode ser prorrogado por mais um. A divisão das vagas por unidade ainda será divulgada.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Concurso #Saúde\n\nFonte da foto: Carol Souza / ASCOM SES-MG\nFonte da matéria: Agência Minas e O Tempo",
+  "assunto": [
+   0.27,
+   0.22,
+   0.67,
+   0.6
+  ],
+  "foco": "-411.3px 0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-31/3012_saude608.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-31/3012_saude608.jpg"
  }
 ]
