@@ -1,9 +1,4 @@
 {
- "noticia-3112_troco": {
-  "quem": "robo-21792-4429",
-  "desde": 1798738561.2364438,
-  "min": 180
- },
  "noticia-3112_copasaobra": {
   "quem": "robo-5054-5679",
   "desde": 1798740999.2743974,
@@ -23,5 +18,10 @@
   "quem": "robo-20724-8856",
   "desde": 1798748402.8419425,
   "min": 180
+ },
+ "rodada-noticias": {
+  "quem": "robo-3226-7453",
+  "desde": 1798751623.0563278,
+  "min": 55
  }
 }
