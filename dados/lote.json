@@ -1,34 +1,5 @@
 [
  {
-  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/31/corpo-de-barbeiro-atingindo-por-bala-perdida-e-velado-na-grande-bh.ghtml",
-  "titulo": "Barbeiro morto por bala perdida no trabalho é velado nesta quinta em Santa Luzia",
-  "fonte": "g1 Minas",
-  "bloco": "rmbh",
-  "concorrente": false,
-  "gnews": false,
-  "titulo_orig": "Corpo de barbeiro atingindo por bala perdida é velado na Grande BH",
-  "img": "https://s2-g1.glbimg.com/n9rHDyHcPKIXEvz7u3ZJl32YUoU=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/h/llql09Qje9dQksKPrcRA/design-sem-nome-27-.png",
-  "texto": "Adicione o g1 aos Favoritos do Google\nAdicionar\nO corpo de Luciano Rodrigues Cordeiro, de 32 anos, começou a ser velado nesta manhã de quinta-feira (31) no Cemitério Belo Vale em Santa Luzia, na Região Metropolitana de Belo Horizonte. O enterro está previsto para às 15h.\nO barbeiro foi morto após ser atingido por uma bala perdida enquanto trabalhava no bairro Céu Azul, na Região da Pampulha, em Belo Horizonte nesta terça-feira (29). Segundo a Polícia Civil, um cliente do estabelecimento, que seria o alvo dos atiradores, também foi morto no local (leia mais abaixo sobre).\nLuciano era genro de Mazinho Loiola, assistente de audiovisual da Globo Minas. Ele era casado com Michele Fernandes Loiola, de 29 anos. Os dois estavam juntos havia mais de 13 anos e tinham oficializado a união há pouco mais de três.\nA TV Globo teve acesso a imagens de câmeras de segurança que mostram a movimentação dos dois suspeitos chegando de motocicleta à barbearia. Segundo a Polícia Militar, os homens passaram pelo local antes de retornar para cometer o ataque.\nLuciano Rodrigues Cordeiro, de 32 anos, sonhava em abrir a própria barbearia e ter filhos com a esposa. — Foto: Reprodução/Redes sociais\nO que se sabe sobre o crime\nSegundo a Polícia Militar, o ataque aconteceu na Rua Maria Gertrudes dos Santos, no bairro Céu Azul. A ocorrência foi registrada por volta das 12h58 desta terça-feira (29).\nDe acordo com o boletim de ocorrência, dois homens em uma motocicleta escura se aproximaram da barbearia e atiraram contra Marcos Túlio da Silva Santos, também de 32 anos, que estava em frente ao estabelecimento.\nMarcos Túlio, que era cliente antigo da barbearia, morreu no local. A perícia identificou 13 perfurações provocadas por disparos de arma de fogo no corpo dele. A Polícia Militar informou que Marcos Túlio seria o alvo dos criminosos. Luciano, que estava nas proximidades, acabou atingido pelos tiros.\nEm nota, a Polícia Civil de Minas Gerais informou que investiga as circunstâncias, a motivação e a autoria do crime.",
-  "credito_foto": "Foto: Reprodução / Redes sociais",
-  "id": "171426_html",
-  "foto": "fotos/171426_html.jpg",
-  "portal": "luziense",
-  "ed": "SANTA LUZIA",
-  "assunto": [
-   0.28,
-   0.01,
-   0.93,
-   0.55
-  ],
-  "legenda": "🕊️ Família e amigos se despedem em Santa Luzia do barbeiro Luciano Rodrigues Cordeiro, de 32 anos, morto enquanto trabalhava em Belo Horizonte.\n\nO velório começou na manhã desta quinta-feira (31), no Cemitério Belo Vale. O enterro está previsto para as 15h.\n\nLuciano foi baleado na terça-feira (29), em uma barbearia do bairro Céu Azul, em BH. Segundo a Polícia Militar, dois homens em uma moto atiraram contra um cliente que estava em frente ao salão e que seria o alvo. O cliente, também de 32 anos, morreu no local. Luciano estava perto, foi atingido, chegou a ser levado para o Hospital Risoleta Neves e não resistiu.\n\nSegundo a família, ele sonhava em abrir a própria barbearia. A Polícia Civil investiga a autoria e a motivação do crime. Até a publicação das reportagens consultadas, ninguém tinha sido preso.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #GrandeBH\n\nFonte da foto: Reprodução / Redes sociais\nFonte da matéria: g1 Minas e Itatiaia",
-  "foco": "0.0px -45.1px",
-  "linhas": 3,
-  "balao_ok": true,
-  "arte": "",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-31/171426_html.jpg",
-  "assunto_cortado": true
- },
- {
   "link": "https://www.otempo.com.br/carnaval/2027/2026/12/31/pbh-abre-12-mil-vagas-para-ambulantes-no-carnaval-2027-veja-como-se-cadastrar",
   "titulo": "Carnaval de BH tem 12 mil vagas para ambulantes; cadastro começa na terça (5)",
   "fonte": "Prefeitura de BH e O Tempo",
@@ -55,5 +26,33 @@
   "balao_ok": true,
   "arte": "artes/2026-12-31/171428_trar.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-31/171428_trar.jpg"
+ },
+ {
+  "id": "3112_troco",
+  "n": 0,
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "MINAS GERAIS",
+  "fonte": "ALMG",
+  "concorrente": false,
+  "prio": 3,
+  "link": "https://www.almg.gov.br/comunicacao/noticias/arquivos/Nova-lei-estabelece-que-comercios-deverao-divulgar-valores-arrecadados-com-campanhas-de-troco-solidario./",
+  "titulo_orig": "Nova lei estabelece que comércios deverão divulgar valores arrecadados com campanhas de troco solidário",
+  "titulo": "Doou o troco no caixa? Lojas de Minas terão de informar o valor e quem recebeu",
+  "foto": "fotos/3112_troco.jpg",
+  "credito_foto": "Foto: Valter Campanato / Agência Brasil",
+  "assunto": [
+   0.42,
+   0.12,
+   0.76,
+   0.56
+  ],
+  "texto": "O consumidor que doa o troco no caixa vai poder saber quanto foi arrecadado e quem recebeu o dinheiro. A regra está na Lei 26.128, publicada no Diário Oficial de Minas Gerais na quarta-feira (30).\n\nPela lei, os estabelecimentos comerciais do estado terão de informar o valor arrecadado a cada mês em campanhas como o \"troco solidário\" e identificar os beneficiários das doações.\n\nA informação deve ficar em local visível para os clientes ou aparecer no cupom fiscal ou documento parecido entregue na compra.\n\nA obrigação ainda não está valendo. A lei entra em vigor 90 dias após a publicação, ou seja, no fim de março de 2027. Ela vale para todo o estado, incluindo o comércio de Santa Luzia.\n\nQuem descumprir a norma fica sujeito às sanções previstas no Código de Defesa do Consumidor.\n\nA lei teve origem no Projeto de Lei 2.420/21, do deputado Sargento Rodrigues, segundo a Assembleia Legislativa.\n\nFonte da matéria: Assembleia Legislativa de Minas Gerais e Hoje em Dia\n",
+  "legenda": "🛒 Sabe aquela pergunta no caixa: \"quer doar o troco?\" Uma nova lei de Minas vai obrigar as lojas a mostrar para onde vai esse dinheiro.\n\nA Lei 26.128 foi publicada na quarta-feira (30). Os estabelecimentos terão de informar quanto foi arrecadado por mês nas campanhas de troco solidário e quem recebeu as doações.\n\n📌 A informação deve ficar em local visível na loja ou sair no cupom fiscal.\n\n📅 Ainda não está valendo: a lei entra em vigor 90 dias depois da publicação, no fim de março de 2027. A regra vale para todo o estado, incluindo o comércio de Santa Luzia. Quem descumprir fica sujeito às sanções do Código de Defesa do Consumidor.\n\nE você, costuma doar o troco? Conta pra gente.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #MinasGerais #Consumidor\n\nFonte da foto: Valter Campanato / Agência Brasil\nFonte da matéria: Assembleia Legislativa de Minas Gerais e Hoje em Dia",
+  "foco": "-1053.0px 0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-31/3112_troco.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-31/3112_troco.jpg"
  }
 ]
