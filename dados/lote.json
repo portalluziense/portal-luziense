@@ -26,5 +26,21 @@
   "balao_ok": true,
   "arte": "artes/2026-12-31/3112_mega.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-31/3112_mega.jpg"
+ },
+ {
+  "link": "https://news.copasa.com.br/copasa-coloca-novo-poco-em-operacao-e-reforca-o-abastecimento-em-matozinhos/",
+  "titulo": "Matozinhos ganha novo poço de água; Copasa desmente boato de corte no abastecimento",
+  "fonte": "Copasa",
+  "bloco": "rmbh",
+  "concorrente": false,
+  "gnews": false,
+  "titulo_orig": "Copasa coloca novo poço em operação e reforça o abastecimento em Matozinhos - Notícias Copasa",
+  "img": "https://news.copasa.com.br/wp-content/uploads/2026/12/2026_12_28_6reservatorio.jpg",
+  "texto": "O sistema de abastecimento de Matozinhos recebeu um importante reforço operacional nos últimos dias com a entrada em funcionamento de um novo poço de captação de água. Com vazão de 20 litros por segundo, a nova estrutura colocada em operação pela Copasa amplia a capacidade de produção do sistema e contribui para aumentar a segurança hídrica e a regularidade do fornecimento de água.\nEssa melhoria representa um avanço importante para o município que, mesmo diante do forte calor, está com o abastecimento ocorrendo de forma regular. Ainda assim, a equipe técnica da empresa segue acompanhando as condições operacionais do sistema e trabalhando para aprimorar continuamente os serviços prestados à população.\nA Companhia esclarece que é FALSO o boato que tem circulado nas redes sociais e em aplicativos de mensagens sobre uma suposta interrupção do fornecimento de água em Matozinhos em razão de serviços de manutenções em poços. Não há nenhuma paralisação programada para os próximos dias no município.\nA Copasa reforça seu compromisso com a transparência e orienta os clientes a buscarem informações nos canais oficiais da Companhia, evitando o compartilhamento de mensagens sem confirmação.\nEm caso de dúvidas, os clientes podem entrar em contato gratuitamente pelo Webchat, disponível no site www.copasa.com.br, ou pelo WhatsApp (31) 99770-7000. Os canais funcionam de segunda a sexta-feira, das 8h às 18h, e aos sábados, domingos e feriados (exceto nacionais), das 8h às 12h.",
+  "credito_foto": "Divulgação / Copasa",
+  "id": "3112_matozinhos",
+  "foto": "",
+  "portal": "luziense",
+  "ed": "MATOZINHOS"
  }
 ]

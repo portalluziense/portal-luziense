@@ -3940,5 +3940,33 @@
   "fonte": "Agência Minas e O Tempo",
   "arte": "artes/2026-12-31/3012_saude608.jpg",
   "media_id": "18676589182054578"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "07:16",
+  "id": "3112_mega",
+  "bloco": "brasil",
+  "portal": "luziense",
+  "ed": "BRASIL",
+  "titulo": "Mega da Virada: apostas vão até as 22h de hoje; sorteio de R$ 1 bi é na sexta (1º)",
+  "titulo_orig": "Mega da Virada de R$ 1 bilhão: sorteio só no dia 1º e apostas fecham às 22h de hoje; veja como jogar",
+  "link": "https://www.otempo.com.br/content/gruposada/sempreeditora/otempo/editorias/loterias/2026/12/31/mega-da-virada-de-r-1-bilhao-sorteio-so-no-dia-1-e-apostas-fecham-as-22h-de-hoje-veja-como-jogar.html",
+  "fonte": "O Tempo e Agência Brasil",
+  "arte": "artes/2026-12-31/3112_mega.jpg",
+  "media_id": "18420934090090931"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "07:16",
+  "id": "3112_matozinhos",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "MATOZINHOS",
+  "titulo": "Matozinhos ganha novo poço de água; Copasa desmente boato de corte no abastecimento",
+  "titulo_orig": "Copasa coloca novo poço em operação e reforça o abastecimento em Matozinhos - Notícias Copasa",
+  "link": "https://news.copasa.com.br/copasa-coloca-novo-poco-em-operacao-e-reforca-o-abastecimento-em-matozinhos/",
+  "fonte": "Copasa",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
