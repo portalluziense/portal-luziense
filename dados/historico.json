@@ -3982,5 +3982,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-31/3112_zoopreco.jpg",
   "media_id": "18116414747232344"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "08:18",
+  "id": "3112_viaexpressa",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Acidente com moto mata dois homens na Via Expressa, em BH, na manhã desta quinta (31)",
+  "titulo_orig": "Acidente com moto deixa dois mortos na Via Expressa, em BH | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/acidente-com-moto-deixa-dois-mortos-na-via-expressa-em-bh/",
+  "fonte": "Itatiaia",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
