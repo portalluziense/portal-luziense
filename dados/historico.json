@@ -4220,5 +4220,19 @@
   "fonte": "g1, O Tempo e Agência Minas",
   "arte": "artes/2026-12-31/3112_viradahoras.jpg",
   "media_id": "18091542452558093"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "16:33",
+  "id": "3112_capitao",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Homem é preso suspeito de agredir mulher e trancar criança em casa no Capitão Eduardo",
+  "titulo_orig": "Homem é preso após agredir a esposa e fazer a filha de 4 anos refém em BH",
+  "link": "https://www.otempo.com.br/cidades/2026/12/31/homem-e-preso-apos-agredir-a-esposa-e-fazer-a-filha-de-4-anos-refem-em-bh",
+  "fonte": "O Tempo, Rádio Itatiaia e g1",
+  "arte": "artes/2026-12-31/3112_capitao.jpg",
+  "media_id": "18111565046341209"
  }
 ]
