@@ -4248,5 +4248,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-31/3112_levar.jpg",
   "media_id": "18116459537100333"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "18:18",
+  "id": "3112_hippie",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Feira Hippie no Carnaval: feirante ganha prazo até 10/1 para garantir a barraca",
+  "titulo_orig": "Prazo para cadastro de expositores da Feira Hippie no Carnaval 2027 é prorrogado até 10 de janeiro",
+  "link": "https://prefeitura.pbh.gov.br/noticias/prazo-para-cadastro-de-expositores-da-feira-hippie-no-carnaval-2027-e-prorrogado-ate-10-de",
+  "fonte": "Prefeitura de Belo Horizonte",
+  "arte": "artes/2026-12-31/3112_hippie.jpg",
+  "media_id": "18119201534613665"
  }
 ]
