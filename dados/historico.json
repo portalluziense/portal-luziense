@@ -3884,5 +3884,19 @@
   "fonte": "g1, Itatiaia e Metrópoles",
   "arte": "artes/2026-12-30/3012_idosa.jpg",
   "media_id": "18123312431015689"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "06:17",
+  "id": "3112_banho",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "MINAS GERAIS",
+  "titulo": "Boia de braço não é segura para crianças, alertam bombeiros; veja os cuidados",
+  "titulo_orig": "Em meio a onda de calor, Minas registra cerca de seis afogamentos por dia",
+  "link": "https://www.otempo.com.br/cidades/2026/12/30/em-meio-a-onda-de-calor-minas-registra-cerca-de-6-afogamentos-por-dia",
+  "fonte": "O Tempo e Corpo de Bombeiros",
+  "arte": "artes/2026-12-31/3112_banho.jpg",
+  "media_id": "18172453819537870"
  }
 ]
