@@ -1,6 +1,19 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "Por Dentro de Tudo",
+  "titulo": "Consumo de água sobe 50% na Grande BH, e mesmo com reservatórios cheios falta água em Sabará, Neves e Santa Luzia",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdHAwM2Rhc3RZaEZJa0ZsRlR1TUNVeVVTMHhHcVAxaFN3ZkRPUHVFempZUld2dnNHVk02ZHhLRmZGVnNVcWtLLWFyREVhdzVOQWUtT2Q4cFY3MU94V0tjam43Nmw4RE1XRWZ0LWxCU0tlVGRMMy1zLUhnQjExaE82ejhxb3Z6LWFyUl84YTJ1NW5WOGEtY1B0dks5UXozUQ?oc=5",
+  "ts": 1798676700,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "30/12 21:25"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Estado de Minas",
   "titulo": "Santa Luzia aciona MPMG e pede o retorno integral do abastecimento de água",
   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcEs3Sm1xQVlJVUs5bXNTSzhWUEhhcVpISWVBa0JLc0ZMWHl4b3V0MERzSy1yZ0k1ZTNfUlBHYzVSMVNMaTlzVGtjZjZZWGNBa01ONUcteHRDMTJKbDNVd3dNY2trZ2RsN0p0elVkMDA1T3MwMnJVb19oaWRSeFZ4aTliSEFZVFl5eEZ3RUpqcmtYbXNOdU1HR0JwWGw3SW1IN19ndkN4eGlQR1VfbDZzMjgwZmg1WTBrRnljNVNORUgtZ9IBxwFBVV95cUxOUHpZRC0zcmxscmxtaXFXVkpIVTR4RFVvSFZIRDhOM0wycUdWcC11bUlSc1JPYnAxRWRXaUJDSVZDRWZSTGx2S0ZUS2pOU3I3X3hCVGplcXNXMmRmdno2Wm9vTmtoYmVuYlRLaGZnZ3dDZ0RwVHBjMGcwQU1oYUkyaUNsTWxNU09wYlB6cEdiMXBpM29wUUNaVW55QmpkdFBVTUJBVEJUMU1iTFlFVkZFRXVIcFIxeVViQ3JNeXhjd2V2NzVpMlpR?oc=5",
@@ -9,8 +22,21 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 0,
+  "n": 1,
   "hora": "30/12 19:41"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "G1",
+  "titulo": "Santa Luzia aciona MP contra Copasa",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbmNnU1VYcl9DUGFGOWhJRGxFMVlYMTdTUmdGRXNINXpZRmExeFQ2N1VIN2R2MjZqcnJ3bE1qeXhmOWlDMlpWUUp1R1JIbndvZ3JMTzdyanR1SlR5SS1EazkwZDhfUnFKT1RRb0ZWOXNyOUYtb0d6TFBUSzNWMlh4blVrbS03ZlBLdzNDbE1FMFdaM21BNHVvQlhsYXBzZ9IBrAFBVV95cUxNeGFBZUw4RTBGRUo0TVJrVWlMdzFoX0F1OVJyanZvVUVYbmxkTk9yQk5jc1pMZjVDVUU3THQ0cDFyYTlKMjJqbkItNUxWc2JUbUNCQTdXcWNjNnZfNjJkVHNXNUoyeUdhZ1RTTGxOWjYwSEpoTDlaZG9zSUpyWVhPcjU5R0x3bFVsMkFSck03cUQ4NHhOZ2RIbFFmbnBtTG9aLWRXMmR1M19odHJR?oc=5",
+  "ts": 1798670223,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 2,
+  "hora": "30/12 19:37"
  },
  {
   "bloco": "rmbh",
@@ -22,7 +48,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 1,
+  "n": 3,
   "hora": "30/12 17:00"
  },
  {
@@ -35,7 +61,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 2,
+  "n": 4,
   "hora": "30/12 16:23"
  },
  {
@@ -48,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 5,
   "hora": "30/12 12:08"
  },
  {
@@ -61,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 6,
   "hora": "30/12 12:05"
  },
  {
@@ -74,7 +100,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 7,
   "hora": "30/12 11:13"
  },
  {
@@ -87,21 +113,8 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 6,
+  "n": 8,
   "hora": "30/12 10:32"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Manhuaçu News",
-  "titulo": "Condenado é preso pela polícia no Santa Luzia; Motocicleta clonada é apreendida",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUUdNcnZFNHhPYjBsLXNvS0hOSjVxbW5sTDJ5X2ZzVjF0MzdTYnBlNWd1d1hiNnRpRTNjQmtRd3R0TzBjclFfSUJXU1BpRjVMY3pnOG4zOU44ZzdZU0JSY0ZyV0ViZzRFU2ZYZFR4QVI5SHFrM202NDhSdnhNR3RLM3lxMlNiM3Z0X0xmb1FvT04wMFQ4aUt5M0wySFpFNEVLUUpmUnJNb2l1TXpCTkNhZmwwRzdWR05aOEdHNExwUQ?oc=5",
-  "ts": 1798629044,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 7,
-  "hora": "30/12 08:10"
  },
  {
   "bloco": "rmbh",
@@ -113,7 +126,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 8,
+  "n": 9,
   "hora": "30/12 06:03"
  }
 ]

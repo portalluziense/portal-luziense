@@ -1,29 +1,29 @@
 [
  {
-  "link": "https://www.em.com.br/gerais/2026/12/7561555-passagem-de-onibus-sobe-na-grande-bh-veja-como-calcular-os-novos-gastos.html",
-  "titulo": "Crédito do cartão Ótimo comprado antes de 9/1 vale 30 dias pela tarifa antiga",
-  "fonte": "Estado de Minas e Consórcio Ótimo",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/30/motociclista-encontra-idosa-perdida-embaixo-de-viaduto-de-bh-e-interrompe-viagem-para-deixa-la-em-casa-video.ghtml",
+  "titulo": "Motociclista acha idosa perdida no Anel Rodoviário, em BH, e a leva para casa",
+  "fonte": "g1, Itatiaia e Metrópoles",
   "bloco": "rmbh",
   "concorrente": false,
   "gnews": false,
-  "titulo_orig": "Passagem de ônibus sobe na Grande BH: veja como calcular os novos gastos",
-  "img": "https://www.agenciaminas.mg.gov.br/api/files/legacy_galleries_11123_system/galleries/covers/000/003/723/original/yIMG_1214.jpg",
-  "credito_foto": "Gil Leonardi / Imprensa MG (arquivo)",
-  "id": "3012_otimo",
-  "foto": "fotos/3012_otimo.jpg",
+  "titulo_orig": "Motociclista encontra idosa perdida embaixo de viaduto de BH e interrompe viagem para deixá-la em casa",
+  "img": "https://images.metroimg.com/2026/12/gerador-de-mosaico-3x-1798663133766.jpg",
+  "credito_foto": "Reprodução / Redes sociais (Delzim)",
+  "id": "3012_idosa",
+  "foto": "fotos/3012_idosa.jpg",
   "portal": "luziense",
-  "ed": "SANTA LUZIA",
+  "ed": "BELO HORIZONTE",
   "assunto": [
-   0.28,
-   0,
-   0.8,
-   0.625
+   0.48,
+   0.34,
+   0.99,
+   0.62
   ],
-  "legenda": "🚌 Vai de ônibus metropolitano para BH? O crédito colocado no cartão Ótimo antes do reajuste continua sendo descontado pelo preço antigo por 30 dias.\n\nA regra está no termo de adesão do cartão e vale a partir do início da nova tarifa, em 9 de janeiro. O aumento é de 7,88%: a passagem mais comum, que também atende Santa Luzia, vai de R$ 8,95 para R$ 9,65.\n\nFaça a conta: são R$ 0,70 a mais por viagem. Quem vai e volta 22 dias no mês, com uma passagem em cada trecho, passa de R$ 393,80 para R$ 424,60, ou R$ 30,80 a mais.\n\nAtenção: os créditos do cartão têm validade de 180 dias. E quem tem carteira assinada pode ter descontado, no máximo, 6% do salário-base pelo vale-transporte. O que passar disso é pago pela empresa.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #CartãoÓtimo #Ônibus\n\nFonte da foto: Gil Leonardi / Imprensa MG (arquivo)\nFonte da matéria: Estado de Minas e Consórcio Ótimo",
-  "foco": "-553.8px 0.0px",
+  "legenda": "🏍️ Uma idosa estava perdida embaixo de um viaduto do Anel Rodoviário, em BH, e voltou para casa com a ajuda de um motociclista que ia para o trabalho.\n\nFoi na manhã desta quarta-feira (30), perto do acesso à Avenida Carlos Luz, na Região Noroeste. Délio Mota Bonfim, de 35 anos, conhecido como Delzim, contou que parou para tirar uma foto da moto e viu a senhora desorientada. Ela disse que tinha pegado o ônibus errado.\n\nComo estava sem capacete para a passageira, ele parou um motociclista de aplicativo, ofereceu pagar a corrida e pediu o capacete emprestado. Os dois seguiram juntos até o bairro Padre Eustáquio, onde a irmã da idosa a recebeu.\n\nO vídeo do resgate já passou de 22 milhões de visualizações, segundo a Itatiaia. A pedido da família, a identidade dela não é divulgada.\n\nEncontrou alguém perdido? Leve a pessoa para um lugar seguro, longe dos carros, e ligue 190 se precisar de ajuda.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #AnelRodoviário\n\nFonte da foto: Reprodução / Redes sociais (Delzim)\nFonte da matéria: g1, Itatiaia e Metrópoles",
+  "foco": "0.0px -582.6px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-30/3012_otimo.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-30/3012_otimo.jpg"
+  "arte": "artes/2026-12-30/3012_idosa.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-30/3012_idosa.jpg"
  }
 ]
