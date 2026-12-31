@@ -1,53 +1,26 @@
 [
  {
-  "id": "3112_fogos",
-  "link": "https://pordentrodetudo.com.br/faixa-alerta-fogos-com-barulho-sao-proibidos-em-lagoa-santa/",
-  "titulo": "Fogos com barulho são proibidos em BH e Contagem; multa pode chegar a R$ 20 mil",
-  "titulo_orig": "Faixa alerta: fogos com barulho são proibidos em Lagoa Santa",
-  "fonte": "Prefeitura de BH, Diário de Contagem e Por Dentro de Tudo",
+  "id": "3112_gasolina",
   "bloco": "rmbh",
   "portal": "luziense",
   "ed": "GRANDE BH",
-  "foto": "fotos/3112_fogos.jpg",
-  "credito_foto": "Foto: Glaucimara Castro / Divulgação",
+  "fonte": "O Tempo",
+  "link": "https://www.otempo.com.br/economia/2026/12/31/gasolina-perde-10-centavos-de-desconto-no-imposto-nesta-sexta-mas-a-alta-maior-pode-vir",
+  "titulo": "Gasolina volta a ter imposto na sexta (1º); alta pode ser de 7 centavos por litro",
+  "titulo_orig": "Gasolina perde 10 centavos de desconto no imposto nesta sexta, mas a alta maior pode vir",
+  "credito_foto": "Rovena Rosa/Agência Brasil",
+  "foto": "fotos/3112_gasolina.jpg",
   "assunto": [
-   0.23,
-   0.17,
-   0.86,
-   0.62
+   0.1,
+   0.1,
+   0.42,
+   0.6
   ],
-  "texto": "Os fogos de artifício com barulho estão proibidos em Belo Horizonte, Contagem e Lagoa Santa, inclusive na virada do ano.\n\nEm BH, a Lei 11.400/2022 proíbe o manuseio, a queima e a soltura de fogos com estampido. O decreto que regulamenta a lei prevê multa de R$ 100 pelo uso isolado, R$ 1 mil para mais de 10 unidades, R$ 10 mil quando a soltura é em conjunto e R$ 20 mil em eventos com cobrança de ingresso ou outra exploração econômica.\n\nEm Contagem, a regra é a Lei 5.331/2022. As multas também vão de R$ 100 a R$ 20 mil. Em Lagoa Santa, a proibição está na Lei Municipal 4.321/2019, segundo o portal Por Dentro de Tudo.\n\nO barulho afeta principalmente crianças, idosos, pessoas com autismo ou sensibilidade auditiva e animais. Os fogos de efeito visual, sem estampido, continuam permitidos em BH.\n\nAs regras são de cada cidade. O Portal Luziense não localizou, até esta publicação, uma lei de Santa Luzia sobre o tema.",
-  "legenda": "🎆 Os fogos de artifício com barulho estão proibidos em Belo Horizonte, Contagem e Lagoa Santa, inclusive na virada do ano.\n\nEm BH, a Lei 11.400/2022 proíbe o manuseio, a queima e a soltura de fogos com estampido. O decreto que regulamenta a lei prevê multa de R$ 100 pelo uso isolado, R$ 1 mil para mais de 10 unidades, R$ 10 mil quando a soltura é em conjunto e R$ 20 mil em eventos com cobrança de ingresso ou outra exploração econômica.\n\nEm Contagem, a regra é a Lei 5.331/2022. As multas também vão de R$ 100 a R$ 20 mil. Em Lagoa Santa, a proibição está na Lei Municipal 4.321/2019, segundo o portal Por Dentro de Tudo.\n\nO barulho afeta principalmente crianças, idosos, pessoas com autismo ou sensibilidade auditiva e animais. Os fogos de efeito visual, sem estampido, continuam permitidos em BH.\n\nAs regras são de cada cidade. O Portal Luziense não localizou, até esta publicação, uma lei de Santa Luzia sobre o tema.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #GrandeBH #AnoNovo\n\nFonte da foto: Glaucimara Castro / Divulgação\nFonte da matéria: Prefeitura de Belo Horizonte, Diário de Contagem e Por Dentro de Tudo",
-  "foco": "-195.8px 0.0px",
+  "legenda": "⛽ Vai abastecer? A partir desta sexta-feira (1º), a gasolina volta a pagar parte do imposto federal, e o litro pode ficar mais caro nos postos da Grande BH.\n\nO governo federal prorrogou o desconto nos tributos até 31 de janeiro, mas o benefício caiu de R$ 0,89 para R$ 0,79 por litro. A diferença é de 10 centavos na gasolina pura, que sai da refinaria.\n\nComo a gasolina do posto tem 32% de etanol na mistura, o jornal O Tempo calcula um peso de cerca de 7 centavos por litro na bomba. Num tanque de 50 litros, seriam cerca de R$ 3,40 a mais, se o repasse for integral. O aumento não é automático: cada posto define o próprio preço.\n\nPara o etanol comum, o PIS/Cofins continua zerado até o fim de janeiro. E em 1º de fevereiro o ICMS da gasolina também sobe 7 centavos por litro.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #GrandeBH #Gasolina\n\nFonte da foto: Rovena Rosa/Agência Brasil\nFonte da matéria: O Tempo e Exame",
+  "foco": "0.0px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-31/3112_fogos.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-31/3112_fogos.jpg"
- },
- {
-  "id": "3112_eventos",
-  "link": "https://prefeitura.pbh.gov.br/noticias/prefeitura-fortalece-calendario-turistico-de-2027-com-apoio-28-eventos",
-  "titulo": "Corrida de Ronaldinho e maratona estão entre 28 eventos com patrocínio da PBH",
-  "titulo_orig": "Prefeitura fortalece calendário turístico de 2027 com apoio a 28 eventos",
-  "fonte": "Prefeitura de Belo Horizonte",
-  "bloco": "rmbh",
-  "portal": "luziense",
-  "ed": "BELO HORIZONTE",
-  "foto": "fotos/3112_eventos.jpg",
-  "credito_foto": "Foto: Wander Faria / PBH",
-  "zoom": 118,
-  "assunto": [
-   0.5,
-   0.47,
-   0.7,
-   0.645
-  ],
-  "texto": "A Prefeitura de Belo Horizonte escolheu 28 eventos que vão receber, juntos, R$ 2,95 milhões em patrocínio. O resultado do edital Belo Horizonte – Cidade dos Eventos saiu no Diário Oficial do Município de quarta-feira (30).\n\nA lista tem a primeira edição da Ronaldinho Run, em 25 de abril de 2027, na Lagoa da Pampulha. A corrida terá percursos de 2 km, 5 km e 10 km e a presença de Ronaldinho Gaúcho. A 2ª Maratona Oficial de BH também foi escolhida e será de 13 a 16 de maio.\n\nEntre os outros eventos estão a Travel Next Minas, em 10 e 11 de agosto, a Expo Pão, de 7 a 9 de outubro, um encontro internacional de cidades da gastronomia ligado à Unesco, de 28 a 30 de outubro, e a Confut Brasil, de 7 a 9 de dezembro.\n\nForam 204 propostas inscritas. Os 3 projetos com maior nota recebem R$ 200 mil cada, os 10 seguintes, R$ 130 mil, e os outros 15, R$ 70 mil. Os contratos devem ser assinados entre janeiro e fevereiro, e os eventos vão de 28 de fevereiro de 2027 a 31 de janeiro de 2028.",
-  "legenda": "🏃 A Prefeitura de Belo Horizonte escolheu 28 eventos que vão receber, juntos, R$ 2,95 milhões em patrocínio. O resultado do edital Belo Horizonte – Cidade dos Eventos saiu no Diário Oficial do Município de quarta-feira (30).\n\nA lista tem a primeira edição da Ronaldinho Run, em 25 de abril de 2027, na Lagoa da Pampulha. A corrida terá percursos de 2 km, 5 km e 10 km e a presença de Ronaldinho Gaúcho. A 2ª Maratona Oficial de BH também foi escolhida e será de 13 a 16 de maio.\n\nEntre os outros eventos estão a Travel Next Minas, em 10 e 11 de agosto, a Expo Pão, de 7 a 9 de outubro, um encontro internacional de cidades da gastronomia ligado à Unesco, de 28 a 30 de outubro, e a Confut Brasil, de 7 a 9 de dezembro.\n\nForam 204 propostas inscritas. Os 3 projetos com maior nota recebem R$ 200 mil cada, os 10 seguintes, R$ 130 mil, e os outros 15, R$ 70 mil. Os contratos devem ser assinados entre janeiro e fevereiro, e os eventos vão de 28 de fevereiro de 2027 a 31 de janeiro de 2028.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #Pampulha\n\nFonte da foto: Wander Faria / Prefeitura de Belo Horizonte\nFonte da matéria: Prefeitura de Belo Horizonte",
-  "foco": "-893.7px -243.0px",
-  "linhas": 3,
-  "balao_ok": true,
-  "arte": "artes/2026-12-31/3112_eventos.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-31/3112_eventos.jpg"
+  "arte": "artes/2026-12-31/3112_gasolina.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-31/3112_gasolina.jpg"
  }
 ]

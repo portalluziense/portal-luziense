@@ -1,6 +1,32 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "Vertentes das Gerais",
+  "titulo": "Barbeiro morto por bala perdida é velado em Santa Luzia",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa2c5NVhnWEtWeVpLc0xIOGwyRXdwSm92Rzd6Zmp4UWJpdHhhT1ZYSUtDQlBLMlVSdTVPTW40dXFtNHozczM5NWE5cldtVlk3QlRMZDNSVDhTX0xBbHFiVVZKdUhFR2JVNDRkWkFqTmdnQkRWV1lQLS16UnZRdUw3WGdSVl9KTkxsTjE5NlJZS0hnR0tZanY1VnRTQWIwT2Y3QUFUa1pzUHNyV2s?oc=5",
+  "ts": 1798731194,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "31/12 12:33"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Conexão 424",
+  "titulo": "Fiscal denuncia buraco em Santa Luzia e pede tapa-buraco urgente",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYTJBSVVUd1VuSlR3UklKNFhUcEpyS3BJRVp0OVpCRVpHeDlRaWlzZHhLTUllMUF0VkZlMFRTckJ4aGJBRFF2UVpydktUUEc3U01HM0xVWHdMQXZTeURJUUpJTERVaHZXRl9OLUREMHBnek05c2V1MS1jTFpMLTk1dEdISU1HZ1pfWVZVOU1pWlJSUGVBTm4yQ3VPN1ZIMWZa?oc=5",
+  "ts": 1798730090,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 1,
+  "hora": "31/12 12:14"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Jornal Opinião :. Caeté MG",
   "titulo": "Câmara de Caeté empossa nova mesa diretora e corregedor amanhã, dia 1º de janeiro",
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR1IxdlNZbldGWFU2M05sLTY5dzYtYUNOT2dBenZOVG1LNVhwNG82RTRFaGF0UVliZmpYMjhCcm42dHB4OE5aeVFHRTBIVWRZempCWWFQZXJlU2xrNldJY095SWtDMlh0MGUzaENqTExGSEt4ZG5iZzJDMjFtbFJ2OWUxTHN3Q29veXZjeHZ1MlZ4dlZDYUtPWjNCNXAycUdUSGpFdWV5U2JnYjdPRmZxdDVYUQ?oc=5",
@@ -9,7 +35,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 0,
+  "n": 2,
   "hora": "31/12 10:50"
  },
  {
@@ -22,7 +48,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 1,
+  "n": 3,
   "hora": "31/12 10:22"
  },
  {
@@ -35,7 +61,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 2,
+  "n": 4,
   "hora": "31/12 09:40"
  },
  {
@@ -48,7 +74,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 3,
+  "n": 5,
   "hora": "31/12 09:31"
  },
  {
@@ -61,7 +87,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 4,
+  "n": 6,
   "hora": "31/12 09:20"
  },
  {
@@ -74,11 +100,11 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 7,
   "hora": "31/12 08:55"
  },
  {
-  "bloco": "rmbh",
+  "bloco": "comercio",
   "fonte": "Por Dentro de Tudo",
   "titulo": "Consumo de água sobe 50% na Grande BH, e mesmo com reservatórios cheios falta água em Sabará, Neves e Santa Luzia",
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdHAwM2Rhc3RZaEZJa0ZsRlR1TUNVeVVTMHhHcVAxaFN3ZkRPUHVFempZUld2dnNHVk02ZHhLRmZGVnNVcWtLLWFyREVhdzVOQWUtT2Q4cFY3MU94V0tjam43Nmw4RE1XRWZ0LWxCU0tlVGRMMy1zLUhnQjExaE82ejhxb3Z6LWFyUl84YTJ1NW5WOGEtY1B0dks5UXozUQ?oc=5",
@@ -87,7 +113,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 6,
+  "n": 8,
   "hora": "30/12 21:25"
  },
  {
@@ -100,7 +126,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 7,
+  "n": 9,
   "hora": "30/12 19:41"
  }
 ]
