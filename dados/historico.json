@@ -4122,5 +4122,19 @@
   "fonte": "Prefeitura de Belo Horizonte",
   "arte": "artes/2026-12-31/3112_eventos.jpg",
   "media_id": "17911735407673738"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "13:22",
+  "id": "3112_gasolina",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "GRANDE BH",
+  "titulo": "Gasolina volta a ter imposto na sexta (1º); alta pode ser de 7 centavos por litro",
+  "titulo_orig": "Gasolina perde 10 centavos de desconto no imposto nesta sexta, mas a alta maior pode vir",
+  "link": "https://www.otempo.com.br/economia/2026/12/31/gasolina-perde-10-centavos-de-desconto-no-imposto-nesta-sexta-mas-a-alta-maior-pode-vir",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-31/3112_gasolina.jpg",
+  "media_id": "18394755838234235"
  }
 ]
