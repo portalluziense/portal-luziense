@@ -259,5 +259,37 @@
   "fonte": "Copasa",
   "motivo": "Barrado como REPETIDO (parecido com 27/12), mas traz fato novo: a Copasa diz que a agua voltou ao normal em Santa Luzia em 30/12. E a versao da empresa; moradores e Prefeitura relataram falta de agua. Falta o OK do Israel, foto e arte.",
   "legenda": "💧 A Copasa informou que o abastecimento de água em Santa Luzia foi normalizado nesta quarta-feira (30). Segundo a companhia, equipes seguem monitorando situações pontuais.\n\nA empresa diz que opera no limite histórico de produção na Grande BH por causa da onda de calor.\n\nNa sua casa a água voltou? Conta pra gente, com o nome do bairro.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Copasa\n\nFonte da foto: <CRÉDITO>\nFonte da matéria: Copasa"
+ },
+ {
+  "id": "3112_betim",
+  "ed": "BETIM",
+  "fonte": "Corpo de Bombeiros, Itatiaia, Por Dentro de Tudo e Tecle Mídia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/incendio-atinge-casa-e-mobiliza-bombeiros-em-betim-na-grande-bh/",
+  "titulo_orig": "Incêndio atinge casa e mobiliza bombeiros em Betim, na Grande BH",
+  "titulo": "Incêndio atinge 3º andar de casa em Betim; morador inala fumaça e vai ao hospital",
+  "foto": "fotos/3112_betim.jpg",
+  "credito_foto": "Foto: CBMMG / Divulgação",
+  "assunto": [
+   0.57,
+   0.095,
+   0.775,
+   0.32
+  ],
+  "legenda": "🔥 Um incêndio atingiu o terceiro andar de uma casa no bairro Vila Imbirussu, em Betim, na tarde desta quinta-feira (31). Um morador inalou muita fumaça, passou mal e foi levado ao hospital pelo Samu.\n\nOs bombeiros foram chamados por volta das 13h45. Seis militares, em duas viaturas, controlaram o fogo.\n\nDepois que a fumaça baixou, a equipe encontrou trincas em uma parede. A casa foi isolada, e o morador não deve entrar até a avaliação da Defesa Civil.\n\nA Polícia Militar também foi acionada, porque há suspeita de que o incêndio tenha sido provocado. A causa não foi confirmada, e ninguém havia sido preso até a saída dos bombeiros.\n\n🚒 Em caso de incêndio, saia do imóvel e ligue para o 193.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Betim #GrandeBH\n\nFonte da foto: CBMMG / Divulgação\nFonte da matéria: Corpo de Bombeiros, Rádio Itatiaia, Por Dentro de Tudo e Tecle Mídia",
+  "texto": "Um incêndio atingiu o terceiro andar de uma casa no bairro Vila Imbirussu, em Betim, na Grande BH, na tarde desta quinta-feira (31). Um morador passou mal depois de inalar muita fumaça e foi levado ao hospital pelo Serviço de Atendimento Móvel de Urgência (Samu).\n\nO Corpo de Bombeiros foi chamado por volta das 13h45, na Rua Francelina Cândida de Jesus. Seis militares, em duas viaturas, controlaram as chamas.\n\nQuando a fumaça baixou, a equipe encontrou trincas em uma parede. Por causa do risco na estrutura, o local foi isolado e a Defesa Civil foi acionada. O morador recebeu a orientação de não entrar na casa até que o imóvel seja avaliado.\n\nOs bombeiros também chamaram a Polícia Militar, porque há suspeita de que o fogo tenha sido provocado. A causa não foi confirmada e, segundo a corporação, ninguém havia sido preso até a saída da equipe.\n\nO estado de saúde do morador não foi informado.\n\nEm caso de incêndio, saia do imóvel, não volte para buscar objetos e ligue para o 193. Se houver fumaça, mantenha-se abaixado, perto do chão, onde o ar costuma estar menos carregado.\n\nFonte da matéria: Corpo de Bombeiros, Rádio Itatiaia, Por Dentro de Tudo e Tecle Mídia",
+  "fina": "Bombeiros acharam trincas em uma parede e isolaram o imóvel, no bairro Vila Imbirussu; causa do fogo não foi confirmada.",
+  "edsite": "regiao-metropolitana",
+  "portal": "luziense",
+  "bloco": "rmbh",
+  "concorrente": false,
+  "prio": 3,
+  "n": 0,
+  "gnews": false,
+  "foco": "0.0px 0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-31/3112_betim.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-31/3112_betim.jpg",
+  "motivo_aguardando": "Barrado como REPETIDO por título parecido com o incêndio no galpão de pneus de Betim (26/12), mas é outro fato (casa na Vila Imbirussu, 31/12). Falta o OK do Israel."
  }
 ]
