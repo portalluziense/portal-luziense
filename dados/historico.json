@@ -3898,5 +3898,33 @@
   "fonte": "O Tempo e Corpo de Bombeiros",
   "arte": "artes/2026-12-31/3112_banho.jpg",
   "media_id": "18172453819537870"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "06:17",
+  "id": "3112_leitornoz",
+  "bloco": "minas",
+  "portal": "luziense",
+  "ed": "MINAS GERAIS",
+  "titulo": "Lei em Minas separa local de atendimento de vítimas e de agressores com tornozeleira",
+  "titulo_orig": "Minas terá locais separados para atender vítimas e agressores monitorados",
+  "link": "https://www.em.com.br/gerais/2026/12/7561658-minas-tera-locais-separados-para-atender-vitimas-e-agressores-monitorados.html",
+  "fonte": "Estado de Minas",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "06:17",
+  "id": "3112_guiaspbh",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Sistema de guias da Prefeitura de BH fica fora do ar nesta quinta (31); volta na sexta",
+  "titulo_orig": "Emissão de guias pelo sistema da PBH será suspensa nesta quinta-feira (31)",
+  "link": "https://prefeitura.pbh.gov.br/noticias/emissao-de-guias-pelo-portal-da-pbh-sera-interrompida-nesta-quinta-feira-31",
+  "fonte": "Prefeitura de BH",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
