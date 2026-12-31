@@ -35,5 +35,24 @@
   "foto": "fotos/3112_betimtarifa.jpg",
   "credito_foto": "Carolina Miranda / O Tempo Betim",
   "so_site": true
+ },
+ {
+  "id": "feliz_2027",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Feliz 2027, Santa Luzia! Mensagem de fim de ano da redação do Portal Luziense",
+  "titulo_orig": "Feliz 2027, Santa Luzia! Mensagem de fim de ano da redação do Portal Luziense",
+  "link": "",
+  "fonte": "Portal Luziense",
+  "arte": "artes/2026-12-31/feliz_2027.jpg",
+  "assunto": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "legenda": "✨ Feliz 2027, Santa Luzia!\n\nQue em cada casa da nossa cidade haja saúde, paz e gente querida à mesa.\n\nEm 2026, você esteve com a gente todos os dias: leu, comentou, compartilhou, mandou fotos, vídeos e denúncias do seu bairro. Cada mensagem ajudou a contar a história da nossa cidade. Muito obrigado pela confiança! 💙\n\nEm 2027, seguimos juntos: perto dos bairros, ouvindo quem mora aqui e levando informação de Santa Luzia para Santa Luzia.\n\nUm ano novo cheio de esperança para você e sua família.\n\nCom carinho,\nRedação do Portal Luziense\n\n👇 Qual é o seu desejo para Santa Luzia em 2027? Conte nos comentários!\n\n#PortalLuziense #SantaLuzia #Feliz2027 #AnoNovo",
+  "pedido_israel": true
  }
 ]
