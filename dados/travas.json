@@ -1,14 +1,4 @@
 {
- "noticia-3112_taberna": {
-  "quem": "robo-28209-8415",
-  "desde": 1798723126.0169241,
-  "min": 180
- },
- "noticia-3112_unificado": {
-  "quem": "robo-28612-7331",
-  "desde": 1798724051.3939478,
-  "min": 180
- },
  "noticia-3112_arturos": {
   "quem": "robo-25408-7904",
   "desde": 1798726623.9514277,
@@ -28,5 +18,10 @@
   "quem": "robo-17632-8676",
   "desde": 1798733780.8357399,
   "min": 180
+ },
+ "rodada-noticias": {
+  "quem": "robo-20473-3575",
+  "desde": 1798737204.0641541,
+  "min": 55
  }
 }
