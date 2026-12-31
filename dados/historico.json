@@ -4150,5 +4150,19 @@
   "fonte": "g1 Minas",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "14:20",
+  "id": "171428_trar",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Carnaval de BH tem 12 mil vagas para ambulantes; cadastro começa na terça (5)",
+  "titulo_orig": "PBH abre 12 mil vagas para ambulantes no Carnaval 2027; veja como se cadastrar",
+  "link": "https://www.otempo.com.br/carnaval/2027/2026/12/31/pbh-abre-12-mil-vagas-para-ambulantes-no-carnaval-2027-veja-como-se-cadastrar",
+  "fonte": "Prefeitura de BH e O Tempo",
+  "arte": "artes/2026-12-31/171428_trar.jpg",
+  "media_id": "18367378744218379"
  }
 ]
