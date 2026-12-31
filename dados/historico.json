@@ -4164,5 +4164,19 @@
   "fonte": "Prefeitura de BH e O Tempo",
   "arte": "artes/2026-12-31/171428_trar.jpg",
   "media_id": "18367378744218379"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "14:36",
+  "id": "3112_troco",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "MINAS GERAIS",
+  "titulo": "Doou o troco no caixa? Lojas de Minas terão de informar o valor e quem recebeu",
+  "titulo_orig": "Nova lei estabelece que comércios deverão divulgar valores arrecadados com campanhas de troco solidário",
+  "link": "https://www.almg.gov.br/comunicacao/noticias/arquivos/Nova-lei-estabelece-que-comercios-deverao-divulgar-valores-arrecadados-com-campanhas-de-troco-solidario./",
+  "fonte": "ALMG",
+  "arte": "artes/2026-12-31/3112_troco.jpg",
+  "media_id": "17895735354688609"
  }
 ]
