@@ -8,7 +8,7 @@
   "gnews": true,
   "concorrente": false,
   "prio": 1,
-  "ja_no_site": false,
+  "ja_no_site": true,
   "n": 0,
   "hora": "31/12 12:33"
  },
