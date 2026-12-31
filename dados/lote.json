@@ -1,30 +1,29 @@
 [
  {
-  "link": "https://www.otempo.com.br/cidades/2026/12/30/motorista-e-preso-apos-acidente-na-mg-010-que-deixou-um-morto-e-um-ferido-em-santa-luzia",
-  "titulo": "Motorista é preso em flagrante após acidente que matou reboquista na MG-010",
-  "fonte": "O Tempo",
+  "link": "https://www.em.com.br/gerais/2026/12/7561555-passagem-de-onibus-sobe-na-grande-bh-veja-como-calcular-os-novos-gastos.html",
+  "titulo": "Crédito do cartão Ótimo comprado antes de 9/1 vale 30 dias pela tarifa antiga",
+  "fonte": "Estado de Minas e Consórcio Ótimo",
   "bloco": "rmbh",
   "concorrente": false,
   "gnews": false,
-  "titulo_orig": "Motorista é preso após acidente na MG-010 que deixou um morto e um ferido em Santa Luzia",
-  "img": "https://www.agenciaminas.mg.gov.br/api/files/news_d069025827fd04a1c5b4c8f5b07a4439-desvio-mg-010-divulgacao-der-mg-3.png",
-  "texto": "O motorista de uma caminhonete foi preso em flagrante após se envolver em um acidente que matou um homem de 31 anos e deixou outro, de 27, ferido na madrugada desta quarta-feira (30/12), na MG-010, em Santa Luzia, na Região Metropolitana de Belo Horizonte.\nSegundo a Polícia Civil de Minas Gerais (PCMG), o condutor apresentava sinais de alteração da capacidade psicomotora e foi autuado por homicídio culposo e lesão corporal culposa na direção de veículo sob influência de álcool ou outra substância psicoativa.\nA batida envolveu três veículos. A vítima que morreu conduzia um caminhão-reboque. O homem de 27 anos era passageiro de um dos veículos transportados pelo reboque e precisou de atendimento do Serviço de Atendimento Móvel de Urgência (Samu). Ele foi encaminhado a um hospital.\n+Leia também: Em 24 horas, ataques a tiros em barbearias deixam três mortos na Grande BH\nA perícia da PCMG esteve no local para realizar os levantamentos. Depois dos trabalhos, os agentes removeram o corpo do motorista do reboque para o Instituto Médico-Legal (IML), em Belo Horizonte.\nO condutor da caminhonete, de 44 anos, foi levado à Coordenação Regional do Plantão Digital de BH, onde prestou depoimento na tarde desta quarta-feira.\nApós ouvi-lo, a autoridade policial ratificou a prisão em flagrante pelos crimes de homicídio culposo na direção de veículo automotor sob influência de álcool ou outra substância psicoativa e lesão corporal culposa nas mesmas circunstâncias.\nConcluídos os procedimentos policiais, o homem foi encaminhado ao sistema prisional, onde permanece à disposição da Justiça.\nComentários\nDenunciar comentário",
-  "credito_foto": "DER-MG / Divulgação (arquivo)",
-  "id": "3012_presomg010",
-  "foto": "fotos/3012_presomg010.jpg",
+  "titulo_orig": "Passagem de ônibus sobe na Grande BH: veja como calcular os novos gastos",
+  "img": "https://www.agenciaminas.mg.gov.br/api/files/legacy_galleries_11123_system/galleries/covers/000/003/723/original/yIMG_1214.jpg",
+  "credito_foto": "Gil Leonardi / Imprensa MG (arquivo)",
+  "id": "3012_otimo",
+  "foto": "fotos/3012_otimo.jpg",
   "portal": "luziense",
   "ed": "SANTA LUZIA",
   "assunto": [
-   0.12,
-   0.2,
-   0.6,
-   0.6
+   0.28,
+   0,
+   0.8,
+   0.625
   ],
-  "legenda": "🚔 Foi preso em flagrante o motorista da caminhonete envolvida no acidente que matou um reboquista de 31 anos na MG-010, em Santa Luzia, na madrugada desta quarta-feira (30).\n\nO condutor, de 44 anos, prestou depoimento à tarde, em Belo Horizonte. Segundo a Polícia Civil, ele apresentava sinais de alteração da capacidade psicomotora.\n\nA prisão foi confirmada por suspeita de homicídio culposo e lesão corporal culposa na direção, sob influência de álcool ou outra substância. O homem foi levado ao sistema prisional e está à disposição da Justiça.\n\nOutro homem, de 27 anos, ficou ferido no acidente e foi levado a um hospital pelo Samu.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #MG010 #Trânsito\n\nFonte da foto: DER-MG / Divulgação (foto de arquivo da MG-010)\nFonte da matéria: O Tempo e Polícia Civil",
-  "foco": "-207.7px 0.0px",
+  "legenda": "🚌 Vai de ônibus metropolitano para BH? O crédito colocado no cartão Ótimo antes do reajuste continua sendo descontado pelo preço antigo por 30 dias.\n\nA regra está no termo de adesão do cartão e vale a partir do início da nova tarifa, em 9 de janeiro. O aumento é de 7,88%: a passagem mais comum, que também atende Santa Luzia, vai de R$ 8,95 para R$ 9,65.\n\nFaça a conta: são R$ 0,70 a mais por viagem. Quem vai e volta 22 dias no mês, com uma passagem em cada trecho, passa de R$ 393,80 para R$ 424,60, ou R$ 30,80 a mais.\n\nAtenção: os créditos do cartão têm validade de 180 dias. E quem tem carteira assinada pode ter descontado, no máximo, 6% do salário-base pelo vale-transporte. O que passar disso é pago pela empresa.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #CartãoÓtimo #Ônibus\n\nFonte da foto: Gil Leonardi / Imprensa MG (arquivo)\nFonte da matéria: Estado de Minas e Consórcio Ótimo",
+  "foco": "-553.8px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-30/3012_presomg010.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-30/3012_presomg010.jpg"
+  "arte": "artes/2026-12-30/3012_otimo.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-30/3012_otimo.jpg"
  }
 ]
