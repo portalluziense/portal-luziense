@@ -4038,5 +4038,19 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "09:33",
+  "id": "3112_catraca",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "GRANDE BH",
+  "titulo": "Ônibus metropolitano de graça aos domingos vira lei em Minas; data ainda não saiu",
+  "titulo_orig": "MG decreta catraca livre aos domingos e feriados no transporte metropolitano",
+  "link": "https://www.otempo.com.br/cidades/2026/12/31/mg-decreta-catraca-livre-aos-domingos-e-feriados-no-transporte-metropolitano",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-31/3112_catraca.jpg",
+  "media_id": "18403388884162517"
  }
 ]
