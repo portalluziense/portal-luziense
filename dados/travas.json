@@ -1,9 +1,4 @@
 {
- "noticia-3112_capitao": {
-  "quem": "robo-22821-9604",
-  "desde": 1798745605.1194453,
-  "min": 180
- },
  "noticia-3112_levar": {
   "quem": "robo-20724-8856",
   "desde": 1798748402.8419425,
@@ -22,6 +17,11 @@
  "noticia-3112_catadores": {
   "quem": "robo-25104-5179",
   "desde": 1798755656.6470318,
+  "min": 180
+ },
+ "noticia-feliz_2027": {
+  "quem": "robo-12390-9111",
+  "desde": 1798758538.8950694,
   "min": 180
  }
 }
