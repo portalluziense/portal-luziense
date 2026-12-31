@@ -37,15 +37,15 @@
   "link": "https://www.otempo.com.br/cidades/2026/12/31/homem-e-preso-apos-agredir-a-esposa-e-fazer-a-filha-de-4-anos-refem-em-bh",
   "titulo_orig": "Homem é preso após agredir a esposa e fazer a filha de 4 anos refém em BH",
   "titulo": "Homem é preso suspeito de agredir mulher e trancar criança em casa no Capitão Eduardo",
-  "foto": "fotos/3112_capitao.jpg",
-  "credito_foto": "Foto: Dirceu Aurélio / Imprensa MG (arquivo)",
+  "foto": "fotos/2412_fiscal.jpg",
+  "credito_foto": "Foto: André Willis / O Tempo (arquivo)",
   "assunto": [
-   0.37,
-   0.38,
-   0.81,
-   0.62
+   0.385,
+   0.39,
+   0.725,
+   0.708
   ],
-  "legenda": "🚔 Um homem de 44 anos foi preso na manhã desta quinta-feira (31) no bairro Capitão Eduardo, na Região Nordeste de Belo Horizonte, suspeito de agredir a companheira com um pedaço de madeira e manter uma criança trancada em casa.\n\nSegundo o registro da ocorrência, a Polícia Militar chegou por volta das 8h37, e vizinhos contaram o que tinha acontecido. O Bope foi chamado para negociar. Depois de mais de duas horas, a criança foi liberada e o homem se entregou.\n\nA mulher, de 43 anos, foi levada para a UPA Norte. A criança foi atendida pelo Samu. As duas não correm risco, de acordo com O Tempo.\n\n📞 Violência contra a mulher: ligue 180 para denunciar e pedir orientação. Em emergência, ligue 190.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BH #Ligue180\n\nFonte da foto: Dirceu Aurélio / Imprensa MG (arquivo)\nFonte da matéria: O Tempo, Rádio Itatiaia e g1",
+  "legenda": "🚔 Um homem de 44 anos foi preso na manhã desta quinta-feira (31) no bairro Capitão Eduardo, na Região Nordeste de Belo Horizonte, suspeito de agredir a companheira com um pedaço de madeira e manter uma criança trancada em casa.\n\nSegundo o registro da ocorrência, a Polícia Militar chegou por volta das 8h37, e vizinhos contaram o que tinha acontecido. O Bope foi chamado para negociar. Depois de mais de duas horas, a criança foi liberada e o homem se entregou.\n\nA mulher, de 43 anos, foi levada para a UPA Norte. A criança foi atendida pelo Samu. As duas não correm risco, de acordo com O Tempo.\n\n📞 Violência contra a mulher: ligue 180 para denunciar e pedir orientação. Em emergência, ligue 190.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BH #Ligue180\n\nFonte da foto: André Willis / O Tempo (arquivo)\nFonte da matéria: O Tempo, Rádio Itatiaia e g1",
   "texto": "Um homem de 44 anos foi preso na manhã desta quinta-feira (31) no bairro Capitão Eduardo, na Região Nordeste de Belo Horizonte. Ele é suspeito de agredir a companheira com um pedaço de madeira e de manter uma criança trancada dentro de casa.\n\nSegundo o registro da ocorrência, a Polícia Militar chegou ao local por volta das 8h37. Vizinhos contaram aos militares que, depois da agressão, o homem se fechou na casa com a criança e passou a fazer ameaças.\n\nO Batalhão de Operações Policiais Especiais (Bope) foi acionado e negociou com o suspeito. Depois de mais de duas horas, a criança foi liberada e ele se entregou.\n\nA mulher, de 43 anos, foi socorrida e levada para a Unidade de Pronto Atendimento (UPA) Norte. A criança foi atendida pelo Serviço de Atendimento Móvel de Urgência (Samu). As duas não correm risco, de acordo com O Tempo.\n\nO homem foi preso em flagrante por lesão corporal e violência doméstica, ainda segundo o jornal, e o caso foi encaminhado à Polícia Civil.\n\nOnde pedir ajuda\n\nO Ligue 180 recebe denúncias de violência contra a mulher e orienta as vítimas, de graça, 24 horas por dia. Em caso de emergência, o número é o 190, da Polícia Militar.\n\nO Portal Luziense não divulga nomes nem o endereço para proteger as vítimas. A foto desta matéria é de arquivo.\n\nFonte da matéria: O Tempo, Rádio Itatiaia e g1",
   "fina": "Bope negociou por mais de duas horas no bairro da Região Nordeste de BH; mulher foi levada para a UPA Norte.",
   "edsite": "regiao-metropolitana",
@@ -55,10 +55,11 @@
   "prio": 3,
   "n": 0,
   "gnews": false,
-  "foco": "-876.0px 0.0px",
+  "foco": "-1049.7px -391.5px",
   "linhas": 3,
   "balao_ok": true,
   "arte": "artes/2026-12-31/3112_capitao.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-31/3112_capitao.jpg"
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-31/3112_capitao.jpg",
+  "zoom": 129
  }
 ]

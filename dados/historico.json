@@ -4206,5 +4206,19 @@
   "fonte": "Prefeitura de Belo Horizonte",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "16:18",
+  "id": "3112_viradahoras",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Virada da Pampulha começa às 18h de hoje; Exalta toca às 22h50. Confira os horários",
+  "titulo_orig": "Réveillon volta à Pampulha após seis anos; veja programação e como chegar",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/31/reveillon-volta-a-pampulha-apos-seis-anos-veja-programacao-e-como-chegar.ghtml",
+  "fonte": "g1, O Tempo e Agência Minas",
+  "arte": "artes/2026-12-31/3112_viradahoras.jpg",
+  "media_id": "18091542452558093"
  }
 ]
