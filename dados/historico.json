@@ -3926,5 +3926,19 @@
   "fonte": "Prefeitura de BH",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "06:31",
+  "id": "3012_saude608",
+  "bloco": "minas",
+  "portal": "luziense",
+  "ed": "MINAS GERAIS",
+  "titulo": "Concurso da Saúde de Minas ganha mais 228 vagas; total de chamados chega a 608",
+  "titulo_orig": "Governo de Minas autoriza provimento de mais 228 vagas no concurso público da Secretaria de Saúde",
+  "link": "https://www.agenciaminas.mg.gov.br/noticia/governo-de-minas-autoriza-provimento-de-mais-228-vagas-no-concurso-publico-da-secretaria-de-saude",
+  "fonte": "Agência Minas e O Tempo",
+  "arte": "artes/2026-12-31/3012_saude608.jpg",
+  "media_id": "18676589182054578"
  }
 ]
