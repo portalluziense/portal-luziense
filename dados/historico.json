@@ -4234,5 +4234,19 @@
   "fonte": "O Tempo, Rádio Itatiaia e g1",
   "arte": "artes/2026-12-31/3112_capitao.jpg",
   "media_id": "18111565046341209"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "17:20",
+  "id": "3112_levar",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Vai à Virada da Pampulha? Pode levar comida e bebida, mas garrafa de vidro não entra",
+  "titulo_orig": "Pode levar bebida e comida para o réveillon na Pampulha? Veja o que é proibido e o que é permitido",
+  "link": "https://www.otempo.com.br/entretenimento/2026/12/31/pode-levar-bebida-e-comida-para-o-reveillon-na-pampulha-veja-o-que-e-proibido-e-o-que-e-permitido",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-31/3112_levar.jpg",
+  "media_id": "18116459537100333"
  }
 ]
