@@ -33,13 +33,25 @@
   "gnews": false,
   "concorrente": false,
   "id": "3112_unificado",
-  "so_site": true,
-  "foto": "",
+  "foto": "fotos/3112_unificado.jpg",
   "ed": "MINAS GERAIS",
   "bloco": "minas",
   "fonte": "Direção Concursos",
   "link": "https://www.direcaoconcursos.com.br/noticias/edital-concurso-unificado-mg-publicado-2026",
   "titulo_orig": "Edital concurso Unificado MG publicado: 307 vagas em seis órgãos",
-  "titulo": "Minas abre 307 vagas em 6 órgãos ambientais e de regulação; prova é em 16 de maio"
+  "titulo": "Concurso em Minas tem 307 vagas na área ambiental e de regulação; prova é em maio",
+  "credito_foto": "Semad / Divulgação",
+  "assunto": [
+   0.5,
+   0.32,
+   0.89,
+   0.62
+  ],
+  "legenda": "📚 Saiu o edital do concurso unificado do Governo de Minas para as áreas de meio ambiente e regulação. São 307 vagas, para quem tem nível médio ou superior. O texto foi publicado no Diário Oficial do Estado desta quinta-feira (31).\n\nAs vagas estão divididas assim: IEF (140), Semad (69), Feam (42), Igam (25), Artemig (17) e Arsae-MG (14). O nível médio fica com 86 delas, para técnico ambiental.\n\nO salário-base vai de R$ 1.602,84 a R$ 4.551,10, para 40 horas por semana. Também há ajuda de custo por dia trabalhado e gratificações.\n\n🗓️ Anote as datas:\n• Inscrição: 1º a 30 de março de 2027, no site do IBGP\n• Pedido de isenção da taxa: 1º a 3 de março\n• Taxa: R$ 60 (médio) e R$ 90 (superior)\n• Provas: 16 de maio, à tarde\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Concurso #MinasGerais #Emprego\n\nFonte da foto: Semad / Divulgação\nFonte da matéria: Direção Concursos, Estratégia Concursos e Gran Cursos",
+  "foco": "-0.2px 0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2026-12-31/3112_unificado.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-31/3112_unificado.jpg"
  }
 ]
