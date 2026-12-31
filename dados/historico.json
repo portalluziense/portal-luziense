@@ -4304,5 +4304,19 @@
   "fonte": "O Tempo Betim",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "20:09",
+  "id": "feliz_2027",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Feliz 2027, Santa Luzia! Mensagem de fim de ano da redação do Portal Luziense",
+  "titulo_orig": "Feliz 2027, Santa Luzia! Mensagem de fim de ano da redação do Portal Luziense",
+  "link": "",
+  "fonte": "Portal Luziense",
+  "arte": "artes/2026-12-31/feliz_2027.jpg",
+  "media_id": "18216350995373603"
  }
 ]
