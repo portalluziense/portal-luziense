@@ -27,5 +27,16 @@
   "balao_ok": true,
   "arte": "artes/2026-12-31/3112_copasaobra.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-31/3112_copasaobra.jpg"
+ },
+ {
+  "id": "3112_somoscentro",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "fonte": "Prefeitura de Belo Horizonte",
+  "so_site": true,
+  "titulo": "Centro de BH: decreto define regras para reformar prédios e criar até 12 mil moradias",
+  "titulo_orig": "Decreto regulamenta incentivos para atrair moradores e negócios para o Centro de BH",
+  "link": "https://prefeitura.pbh.gov.br/noticias/decreto-regulamenta-incentivos-para-atrair-moradores-e-negocios-para-o-centro-de-bh"
  }
 ]
