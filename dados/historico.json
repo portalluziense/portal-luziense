@@ -4094,5 +4094,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-31/3112_arturos.jpg",
   "media_id": "18665924305006195"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "12:18",
+  "id": "3112_fogos",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "GRANDE BH",
+  "titulo": "Fogos com barulho são proibidos em BH e Contagem; multa pode chegar a R$ 20 mil",
+  "titulo_orig": "Faixa alerta: fogos com barulho são proibidos em Lagoa Santa",
+  "link": "https://pordentrodetudo.com.br/faixa-alerta-fogos-com-barulho-sao-proibidos-em-lagoa-santa/",
+  "fonte": "Prefeitura de BH, Diário de Contagem e Por Dentro de Tudo",
+  "arte": "artes/2026-12-31/3112_fogos.jpg",
+  "media_id": "18174070312483548"
  }
 ]
