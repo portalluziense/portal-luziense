@@ -4276,5 +4276,33 @@
   "fonte": "Prefeitura de Belo Horizonte",
   "arte": "artes/2026-12-31/3112_nomeados.jpg",
   "media_id": "17972502966249530"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "19:21",
+  "id": "3112_catadores",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "MINAS GERAIS",
+  "titulo": "Catadores de Minas começam a receber bônus de fim de ano; total é de R$ 1,15 milhão",
+  "titulo_orig": "Bolsa Reciclagem repassa R$ 5,7 milhões e beneficia mais de 2 mil catadores em Minas Gerais em 2026",
+  "link": "https://www.agenciaminas.mg.gov.br/noticia/bolsa-reciclagem-repassa-r-57-milhoes-e-beneficia-mais-de-2-mil-catadores-em-minas-gerais-em-2026",
+  "fonte": "Agência Minas",
+  "arte": "artes/2026-12-31/3112_catadores.jpg",
+  "media_id": "17982638040171460"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "19:21",
+  "id": "3112_betimtarifa",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BETIM",
+  "titulo": "Passagem de ônibus em Betim sobe para R$ 6,75 nesta sexta (1º); alta é de 50 centavos",
+  "titulo_orig": "Tarifa do transporte coletivo em Betim sobe para R$ 6,75 a partir desta sexta",
+  "link": "https://www.otempobetim.com.br/cidades/2026/12/31/tarifa-do-transporte-coletivo-em-betim-sobe-para-r-6-75-a-partir-desta-sexta",
+  "fonte": "O Tempo Betim",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
