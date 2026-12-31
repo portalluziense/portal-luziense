@@ -66,32 +66,6 @@
  },
  {
   "bloco": "rmbh",
-  "fonte": "Jornal Opinião :. Caeté MG",
-  "titulo": "Passagens de ônibus entre Caeté e Belo Horizonte terão reajuste de 7,88% em janeiro",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeDFYeXREb2lOckNNblhZVXdrX0lZTlJVT0dUU0F2bndFZXphdGFzQW9uTWQ0X2ZQaFV6T2c4d1EwR1pyMFIzZWxuSzJaSm14ZTgxQld3cG1BbExSU0FTV0pMTGxlcVNOWXBuSWRZSWd5Y21PMDdsRlRhOFZNV1U5czBpTjU0ekVtdUFlbXRPSmZaZHk1eWY0MTBwS20yZGVGU2lia3JxbERwdmxTMFZzcGRVX1E?oc=5",
-  "ts": 1798720281,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 5,
-  "hora": "31/12 09:31"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Jornal Opinião :. Caeté MG",
-  "titulo": "Orçamento de Caeté para 2027 ultrapassa R$ 301 milhões e define prioridades da Prefeitura",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMlJzMTZQWVlmMVlKcUhsYXRGTFQ5ZGNJY2hNRHpJUi1FbW9oVlBzS0E2bjczR1FFRk9iYmZFWTFDUnhFbWp2VFlOV2dIUkRkV3RJaGZQQ0dtN0E0ZWFNbEJxU2FVUEVGR21OMXZxX09BeHlJbmVVMHhyWFlWZkxXMEpWbDhVYkN5Q05wYWF1a1dRcVFQcC12aVFPemtPbDZjcDhwUUJLQmRKR2JTbjM0Z2haWkdmUlBPeU0yT1B3?oc=5",
-  "ts": 1798719635,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 6,
-  "hora": "31/12 09:20"
- },
- {
-  "bloco": "rmbh",
   "fonte": "G1",
   "titulo": "Santa Luzia aciona Ministério Público contra Copasa",
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa3RJalVnRjZPbFNrVTFZOEdSM3hzeEplaGNOWGNoS2xzN21rVXMwN1licFkzbVpjd1dVNVl5NmlGMEcwMlU2TEJhc3AtUnhhY1F5amxYVFctSHhOM3B1TkE0ZUJ3MnYwd255dXJlOWM0RWlzUHNkR1JHMDlicGdBMmZRQzRTOS0xd1pXTWk3YTN1bmVjVFUzYWZMY0ptZjIxUXB2T0lUdldTbnpQeHpZTl9kSTFGR1BWaXY2Vzg5MlrSAc8BQVVfeXFMTjRwcHJnQVozZDMtQ3hhN3FyWmN6Ykc4aDFKQmVzYnp4NEYxMFpiZEk0bGN1WU1HOWZkMG9rcVRVUjBrYTJnS05BYU5QZ1dnMThKdHhycEMwb3E4dVZ0X0ZTRk1IUFo3a1hYbk1LNExvWk1PaWpUZHJnZW5fVDNyTGpNS1F2eU9JMXpCcFlSYzZiOGRscWlJN0hzMU5jS2ZHSVNTbU9PaGVsSWh6ME1uTlJCbW1yRndhOU9sWl9NR2Zva09LSHJZQWl3c3M4dGM0?oc=5",
@@ -100,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 7,
+  "n": 5,
   "hora": "31/12 08:55"
  },
  {
@@ -113,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 8,
+  "n": 6,
   "hora": "30/12 21:25"
  },
  {
@@ -126,7 +100,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 9,
+  "n": 7,
   "hora": "30/12 19:41"
  }
 ]
