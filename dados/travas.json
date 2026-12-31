@@ -1,9 +1,4 @@
 {
- "noticia-3112_catraca": {
-  "quem": "robo-23776-8934",
-  "desde": 1798720375.1970005,
-  "min": 180
- },
  "noticia-3112_taberna": {
   "quem": "robo-28209-8415",
   "desde": 1798723126.0169241,
@@ -27,6 +22,11 @@
  "noticia-3112_fogos": {
   "quem": "robo-13053-5793",
   "desde": 1798730309.3566568,
+  "min": 180
+ },
+ "noticia-3112_eventos": {
+  "quem": "robo-13293-7087",
+  "desde": 1798731266.2770793,
   "min": 180
  }
 }
