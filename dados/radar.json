@@ -27,32 +27,6 @@
  },
  {
   "bloco": "rmbh",
-  "fonte": "Jornal Opinião :. Caeté MG",
-  "titulo": "Câmara de Caeté empossa nova mesa diretora e corregedor amanhã, dia 1º de janeiro",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR1IxdlNZbldGWFU2M05sLTY5dzYtYUNOT2dBenZOVG1LNVhwNG82RTRFaGF0UVliZmpYMjhCcm42dHB4OE5aeVFHRTBIVWRZempCWWFQZXJlU2xrNldJY095SWtDMlh0MGUzaENqTExGSEt4ZG5iZzJDMjFtbFJ2OWUxTHN3Q29veXZjeHZ1MlZ4dlZDYUtPWjNCNXAycUdUSGpFdWV5U2JnYjdPRmZxdDVYUQ?oc=5",
-  "ts": 1798725011,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 2,
-  "hora": "31/12 10:50"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Jornal Opinião :. Caeté MG",
-  "titulo": "Caeté está consumindo mais que o dobro da média de água e SAAE pede conscientização",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQblBIcmJzbnBSUnVuNndCTlBZeFNqS0lZbkNPejFiVDNzMFhNVHBRZGZaT3hmTndIZlFNa1FUVWZSUndxeFF4bklrMzJvc3U5V0J6OEprZzJ2RXd2VmNEc3NRX2kyVVhCYnctX18zcXFta1Z5V1FQb0I0WFBGaWVNUjlZNG5BdktpaWJJd0hrYXBoMDhyNUgwSFRod0lMSFFGZ3RsZDRNdVpaZS11ai1iOWVyM1lPWHc?oc=5",
-  "ts": 1798723349,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 3,
-  "hora": "31/12 10:22"
- },
- {
-  "bloco": "rmbh",
   "fonte": "Por Dentro de Tudo",
   "titulo": "Cinco dias sem luz no calor: moradores do Bom Destino protestam em Santa Luzia",
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd3Z0al9LTDdWVmpIS3Vramlic25oQWt2dDlrQ2MwcXBBRklldng4VFFyU1FWYkpzN09adDRzSmZsdHh0REdQRlFkd3U2WDJxQW8yVmIwMXZGRXN4TXowcnJuMVZFYVRfM0dMRUNSa3hNNk8xa0NyUHFwTERkWjBkTHlqV3JrYWgtS0hmT2tKV2pQdVJVV25uS212REl3TGpPc0JnSlhtQTluM0lNbHc?oc=5",
@@ -61,7 +35,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 2,
   "hora": "31/12 09:40"
  },
  {
@@ -74,7 +48,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 3,
   "hora": "31/12 08:55"
  },
  {
@@ -87,7 +61,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 6,
+  "n": 4,
   "hora": "30/12 21:25"
  },
  {
@@ -100,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 7,
+  "n": 5,
   "hora": "30/12 19:41"
  }
 ]
