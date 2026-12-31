@@ -3856,5 +3856,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-30/3012_presomg010.jpg",
   "media_id": "18365786644218505"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "21:17",
+  "id": "3012_otimo",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Crédito do cartão Ótimo comprado antes de 9/1 vale 30 dias pela tarifa antiga",
+  "titulo_orig": "Passagem de ônibus sobe na Grande BH: veja como calcular os novos gastos",
+  "link": "https://www.em.com.br/gerais/2026/12/7561555-passagem-de-onibus-sobe-na-grande-bh-veja-como-calcular-os-novos-gastos.html",
+  "fonte": "Estado de Minas e Consórcio Ótimo",
+  "arte": "artes/2026-12-30/3012_otimo.jpg",
+  "media_id": "18124783249981651"
  }
 ]

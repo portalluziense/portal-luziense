@@ -1,33 +1,5 @@
 [
  {
-  "link": "https://www.em.com.br/gerais/2026/12/7561555-passagem-de-onibus-sobe-na-grande-bh-veja-como-calcular-os-novos-gastos.html",
-  "titulo": "Crédito do cartão Ótimo comprado antes de 9/1 vale 30 dias pela tarifa antiga",
-  "fonte": "Estado de Minas",
-  "bloco": "rmbh",
-  "concorrente": false,
-  "gnews": false,
-  "titulo_orig": "Passagem de ônibus sobe na Grande BH: veja como calcular os novos gastos",
-  "img": "https://midias.em.com.br/_midias/jpg/2026/12/30/7561555-9e5c39be1f9e414d9847b52f132539b0-68527320.jpg",
-  "credito_foto": "Divulgação / Consórcio Ótimo",
-  "id": "3012_otimo",
-  "foto": "fotos/3012_otimo.jpg",
-  "portal": "luziense",
-  "ed": "SANTA LUZIA",
-  "assunto": [
-   0.46,
-   0,
-   0.6,
-   0.68
-  ],
-  "legenda": "🚌 Vai de ônibus metropolitano para BH? O crédito colocado no cartão Ótimo antes do reajuste continua sendo descontado pelo preço antigo por 30 dias, segundo o Estado de Minas.\n\nO aumento de 7,88% começa em 9 de janeiro. A tarifa mais comum, que também atende Santa Luzia, passa de R$ 8,95 para R$ 9,65. O prazo de 30 dias conta a partir dessa data.\n\nFaça a conta: são R$ 0,70 a mais por viagem. Quem vai e volta 22 dias no mês, com uma passagem em cada trecho, passa de R$ 393,80 para R$ 424,60, ou R$ 30,80 a mais.\n\nQuem tem carteira assinada pode ter descontado, no máximo, 6% do salário-base pelo vale-transporte. O que passar disso é pago pela empresa.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #CartãoÓtimo #Ônibus\n\nFonte da foto: Divulgação / Consórcio Ótimo (arquivo)\nFonte da matéria: Estado de Minas",
-  "foco": "-827.2px 0.0px",
-  "linhas": 3,
-  "balao_ok": true,
-  "arte": "artes/2026-12-30/3012_otimo.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-30/3012_otimo.jpg",
-  "motivo": "A arte ficou com o balao em cima do canto do validador (ASSUNTO CORTADO). Falta foto que caiba: onibus metropolitano ou cartao Otimo. A regra dos 30 dias so aparece no Estado de Minas; se der, confirmar com a Seinfra ou o Consorcio Otimo."
- },
- {
   "id": "3012_saude608",
   "portal": "luziense",
   "bloco": "minas",
