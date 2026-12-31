@@ -1,22 +1,7 @@
 {
- "noticia-3012_neves": {
-  "quem": "robo-18486-1056",
-  "desde": 1798669001.2285273,
-  "min": 180
- },
- "noticia-3012_presomg010": {
-  "quem": "robo-17818-2352",
-  "desde": 1798672573.884003,
-  "min": 180
- },
- "noticia-3012_otimo": {
-  "quem": "robo-32411-9350",
-  "desde": 1798676221.4132004,
-  "min": 180
- },
- "noticia-3012_idosa": {
-  "quem": "robo-5587-8189",
-  "desde": 1798679693.107236,
-  "min": 180
+ "rodada-noticias": {
+  "quem": "robo-19221-2312",
+  "desde": 1798708392.1793644,
+  "min": 55
  }
 }
