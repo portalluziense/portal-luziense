@@ -4108,5 +4108,19 @@
   "fonte": "Prefeitura de BH, Diário de Contagem e Por Dentro de Tudo",
   "arte": "artes/2026-12-31/3112_fogos.jpg",
   "media_id": "18174070312483548"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "12:34",
+  "id": "3112_eventos",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Corrida de Ronaldinho e maratona estão entre 28 eventos com patrocínio da PBH",
+  "titulo_orig": "Prefeitura fortalece calendário turístico de 2027 com apoio a 28 eventos",
+  "link": "https://prefeitura.pbh.gov.br/noticias/prefeitura-fortalece-calendario-turistico-de-2027-com-apoio-28-eventos",
+  "fonte": "Prefeitura de Belo Horizonte",
+  "arte": "artes/2026-12-31/3112_eventos.jpg",
+  "media_id": "17911735407673738"
  }
 ]
