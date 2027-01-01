@@ -1,9 +1,4 @@
 {
- "noticia-0101_parques": {
-  "quem": "robo-9947-8144",
-  "desde": 1798824797.0876799,
-  "min": 180
- },
  "noticia-0101_buritis": {
   "quem": "robo-3341-4652",
   "desde": 1798827372.640532,
@@ -23,5 +18,10 @@
   "quem": "robo-4776-9792",
   "desde": 1798835572.4794776,
   "min": 180
+ },
+ "rodada-noticias": {
+  "quem": "robo-23819-1870",
+  "desde": 1798838053.7528446,
+  "min": 55
  }
 }
