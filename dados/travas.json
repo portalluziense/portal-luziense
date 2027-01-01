@@ -1,9 +1,4 @@
 {
- "noticia-0101_icmscultural": {
-  "quem": "robo-9664-3397",
-  "desde": 1798823883.6091251,
-  "min": 180
- },
  "noticia-0101_parques": {
   "quem": "robo-9947-8144",
   "desde": 1798824797.0876799,
@@ -27,6 +22,11 @@
  "noticia-0101_cmbh": {
   "quem": "robo-4473-3519",
   "desde": 1798834649.2855253,
+  "min": 180
+ },
+ "noticia-0101_brics": {
+  "quem": "robo-4776-9792",
+  "desde": 1798835572.4794776,
   "min": 180
  }
 }
