@@ -35,5 +35,30 @@
   "titulo_orig": "Polícia procura suspeitos de roubarem armas e joias da casa de capitão da PM na Pampulha, em BH",
   "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/policia-procura-suspeitos-de-roubarem-armas-e-joias-da-casa-de-capitao-da-pm-na-pampulha-em-bh/",
   "credito_foto": "Divulgação / PMMG (arquivo)"
+ },
+ {
+  "id": "0101_cartorio2",
+  "bloco": "mg",
+  "portal": "luziense",
+  "ed": "MINAS GERAIS",
+  "fonte": "Metrópoles e Gazeta de Varginha",
+  "prio": 3,
+  "titulo": "Cartórios de Minas ficam 4,63% mais caros hoje; reconhecer firma vai a R$ 11,73",
+  "titulo_orig": "Virada do ano chega com aumento nos cartórios de Minas; veja os novos preços",
+  "link": "https://www.metropoles.com/minas-gerais/o-que-fica-mais-caro-para-os-mineiros-a-partir-de-janeiro-de-2027",
+  "foto": "fotos/0101_cartorio2.jpg",
+  "credito_foto": "Luiz Silveira / Agência CNJ (arquivo)",
+  "assunto": [
+   0.24,
+   0.12,
+   0.72,
+   0.62
+  ],
+  "legenda": "📄 Vai precisar de cartório em janeiro? Os serviços ficaram 4,63% mais caros em todo o estado de Minas Gerais nesta sexta-feira (1º), inclusive em Santa Luzia.\n\nVeja como ficaram alguns preços:\n• Reconhecer firma: de R$ 11,21 para R$ 11,73 por assinatura\n• Autenticar cópia: R$ 11,73 por folha\n• Procuração genérica: de R$ 68,94 para R$ 72,13 por pessoa que assina\n• Certidão de imóvel: de R$ 159,15 para R$ 166,51\n• Habilitação para casamento: de R$ 360,69 para R$ 377,39\n\nO valor final pode mudar de uma cidade para outra, porque o ISS, imposto municipal, é cobrado à parte. O reajuste segue a Ufemg, índice usado pelo governo do estado, que também corrigiu as taxas de trânsito.\n\nA primeira via das certidões de nascimento e de óbito continua gratuita.\n\nSalve este post e mande para quem está com a papelada para resolver.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #MinasGerais #Cartório\n\nFonte da foto: Luiz Silveira / Agência CNJ (arquivo)\nFonte da matéria: Metrópoles e Gazeta de Varginha",
+  "foco": "-365.2px 0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2027-01-01/0101_cartorio2.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-01/0101_cartorio2.jpg"
  }
 ]
