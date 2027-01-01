@@ -4738,5 +4738,19 @@
   "fonte": "Notícias Copasa",
   "arte": "artes/2027-01-01/0101_falhaeletrica.jpg",
   "media_id": "18111618698371319"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "20:32",
+  "id": "0101_cnhtaxa",
+  "bloco": "mg",
+  "portal": "luziense",
+  "ed": "MINAS GERAIS",
+  "titulo": "Tirar a CNH fica mais caro em Minas: cada prova do Detran sobe para R$ 121,16",
+  "titulo_orig": "Impostos, taxas e tarifas: saiba o que sobe em BH no início deste ano",
+  "link": "https://www.otempo.com.br/economia/2027/1/1/impostos-taxas-e-tarifas-saiba-o-que-sobe-em-bh-no-inicio-deste-ano",
+  "fonte": "O Tempo",
+  "arte": "artes/2027-01-01/0101_cnhtaxa.jpg",
+  "media_id": "18239732536336356"
  }
 ]
