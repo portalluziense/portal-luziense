@@ -1,47 +1,50 @@
 [
  {
-  "id": "0101_tijuca",
-  "link": "https://www.otempo.com.br/cidades/2027/1/1/corpo-em-chamas-e-encontrado-apos-pm-encontrar-sangue-em-contagem",
-  "titulo": "PM acha corpo em chamas após chamado por tiros no bairro Tijuca, em Contagem",
-  "titulo_orig": "Corpo em chamas é encontrado perto de mancha de sangue em Contagem",
-  "fonte": "O Tempo",
-  "ed": "CONTAGEM",
-  "foto": "fotos/0101_tijuca.jpg",
-  "credito_foto": "Brandon Santos (arquivo)",
+  "id": "0101_quina",
+  "link": "https://www.itatiaia.com.br/brasil/brasil-geral/resultado-mega-da-virada-veja-as-apostas-de-mg-premiadas/",
+  "titulo": "Mega da Virada: 3 apostas de Sabará e 1 de Vespasiano acertam a quina; veja valores",
+  "titulo_orig": "Resultado Mega da Virada: veja as apostas de MG premiadas",
+  "fonte": "Rádio Itatiaia",
+  "ed": "GRANDE BH",
   "assunto": [
-   0.29,
-   0.33,
-   0.49,
-   0.58
+   0.22,
+   0.13,
+   0.64,
+   0.42
   ],
-  "legenda": "🚔 Um corpo em chamas foi encontrado na manhã desta sexta-feira (1º) no bairro Tijuca, em Contagem, na Grande BH.\n\nA Polícia Militar foi chamada depois de relatos de tiros na Rua Laudelina Castorino. No endereço, os policiais não acharam vítimas, só marcas de sangue.\n\nDurante as buscas na região, o corpo foi localizado a poucos metros dali, na Rua Jacarandá. Cápsulas de munição também foram encontradas por perto.\n\nPor volta das 11h15, a perícia ainda era aguardada. Até a última atualização, a vítima não tinha sido identificada publicamente e não havia informação sobre suspeitos.\n\nTem alguma informação que ajude a polícia? Ligue 181, o Disque Denúncia. Não precisa se identificar.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Contagem #GrandeBH\n\nFonte da foto: Brandon Santos (arquivo)\nFonte da matéria: O Tempo",
   "bloco": "rmbh",
   "portal": "luziense",
   "concorrente": false,
   "gnews": false,
-  "foco": "-249.8px 0.0px",
+  "foto": "fotos/0101_quina.jpg",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2027-01-01/0101_tijuca.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-01/0101_tijuca.jpg"
+  "arte": "artes/2027-01-01/0101_quina.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-01/0101_quina.jpg",
+  "foco": "-330.8px 0.0px"
  },
  {
-  "id": "0101_idosos",
-  "link": "https://viva.com.br/saude-e-bem-estar/o-que-fazer-no-calor-extremo-cuidados-sinais-de-alerta-e-quando-ligar-192.html",
-  "titulo": "Calorão: governo manda alerta por WhatsApp a quem tem 60 anos ou mais",
-  "titulo_orig": "O que fazer no calor extremo: cuidados, sinais de alerta e quando ligar 192",
-  "fonte": "Viva",
-  "ed": "BRASIL",
-  "bloco": "brasil",
+  "id": "0101_afoga40",
+  "link": "https://www.otempo.com.br/cidades/2027/1/1/em-27-dias-bombeiros-registram-40-mortes-por-afogamento-em-minas-gerais",
+  "titulo": "Minas tem 40 mortes por afogamento em 27 dias; veja os cuidados em rios e lagoas",
+  "titulo_orig": "Em 27 dias, bombeiros registram 40 mortes por afogamento em Minas Gerais",
+  "fonte": "O Tempo",
+  "ed": "MINAS GERAIS",
+  "assunto": [
+   0.52,
+   0.1,
+   0.8,
+   0.6
+  ],
+  "bloco": "rmbh",
   "portal": "luziense",
   "concorrente": false,
   "gnews": false,
-  "foto": "fotos/0101_idosos.jpg",
-  "assunto": [
-   0.38,
-   0.14,
-   0.67,
-   1.0
-  ]
+  "foto": "fotos/0101_afoga40.jpg",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2027-01-01/0101_afoga40.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-01/0101_afoga40.jpg",
+  "foco": "-1369.3px 0.0px"
  }
 ]
