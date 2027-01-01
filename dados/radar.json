@@ -1,6 +1,45 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "Tecle Mídia",
+  "titulo": "Alistamento militar começa hoje; Lagoa Santa e Vespasiano têm inscrição feminina",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOHR5VUdfamhVR2NpM0piUWIzeUpXbzB5RlFjYlJmZTZZNmdGZGxGR1NZdVVNb1JlN29lVlQtS1M2ektjelFsaEdLNkw0WmJUZjVaby1KT0xpYjlOLVNieFRGZUVhZjF2eWpQS2k2TnBHcjY1Z2xFYW83ZnV3bF9ibGtDYXNjaGZPWjdKcl9ydy1fclpyWmlKdnc0b1h0Rkg1Z0R4eUV6ejFMUWNxUUZTNDktclk?oc=5",
+  "ts": 1798803011,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "01/01 08:30"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "ClickPB",
+  "titulo": "Carreta tomba na Serra de Santa Luzia",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jQ2NVRkFuVjU5NTVDekR4aEY4NHlLb3FTUTZUZ3liN0E4WnZ5MzdaNlM3ckNwREU0SXRVVGUwRlF4OWZxMFFaNHkweEhndmhWN2RsVWMtZUl1ZnJJWE9zYTg5cktGTkVITmlsMkZPQkpnaG1HSUE?oc=5",
+  "ts": 1798802798,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 1,
+  "hora": "01/01 08:26"
+ },
+ {
+  "bloco": "rmbh",
+  "fonte": "Visão Agro",
+  "titulo": "Usina Caeté inaugura terceiro posto para venda direta de etanol",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMUc1bDBMTGxIeGVQNGZpYXRLS1JraThVYXgxc3dERkZSSkttR3laZXZueDVEbVpBeHlOeFNQSHVPN1dHVGpZbjQ0UXNaQnVpWXJjbjJuV1hPMUtNMHVnNEFIX1cwTzNWdnBlYmpCMDh4ZzYzVTBxZnd0UzZXUWRkT0VQT3Z3bHU5d2dZYnhLcjVrTmM?oc=5",
+  "ts": 1798801200,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 2,
+  "hora": "01/01 08:00"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Conexão 424",
   "titulo": "Quebra-mola inacabado gera riscos no bairro Santa Rita, em Santa Luzia",
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdFQzZDZOb3JxRGFOM3p5WEpiWWhUZ2ZsVkxmTnNqYW41aThMWklRcmNvSjVSaDBHWkJjOVBOdmZLYUVvNlVsMDlXRlF4d0JqVzRDYVlBNGRMeEFMSlllbXRGUUdqMTNnVWFpRjJVWVhSdGFkX05ZVW1FVEF5a0hCaFNkelpQM2ppZ1F2VVhrUS1ra2ZQUHJUMHZDbw?oc=5",
@@ -9,7 +48,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 0,
+  "n": 3,
   "hora": "01/01 06:03"
  },
  {
@@ -22,7 +61,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 1,
+  "n": 4,
   "hora": "01/01 01:45"
  },
  {
@@ -35,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 2,
+  "n": 5,
   "hora": "01/01 00:23"
  },
  {
@@ -48,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": true,
-  "n": 3,
+  "n": 6,
   "hora": "31/12 12:33"
  },
  {
@@ -61,21 +100,8 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 7,
   "hora": "31/12 12:14"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Fala Você Notícias",
-  "titulo": "Guanambi: motocicleta com licenciamento atrasado é removida no bairro Santa Luzia",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMEpEeTVhYS14QXZWR3VzV08xaEdiR0FDb1M2Z2JjVFhzSnBISjF4ZmpXVHhZWi1Sb2tJajYzWFd6MTJWZjZBUFNabUZmazkyenZVZWpTY1BwNVFSWHlMMDREbWd1NUQzYzhMUnZIUzhXTjNHS05GYjVJMFRJZk1jNmVWUGlwVlZsbXBQd2lUVDNleTRhTll6WUtoOTBaZWdCSVhMTU50Z2lxak1iOWNKdEVfbjBqb0lhaE1iVzU3b3QtNFR1LVdSODRsc2IwSDQ?oc=5",
-  "ts": 1798721820,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 5,
-  "hora": "31/12 09:57"
  },
  {
   "bloco": "rmbh",
@@ -87,20 +113,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 6,
+  "n": 8,
   "hora": "31/12 09:40"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "G1",
-  "titulo": "Santa Luzia aciona Ministério Público contra Copasa",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa3RJalVnRjZPbFNrVTFZOEdSM3hzeEplaGNOWGNoS2xzN21rVXMwN1licFkzbVpjd1dVNVl5NmlGMEcwMlU2TEJhc3AtUnhhY1F5amxYVFctSHhOM3B1TkE0ZUJ3MnYwd255dXJlOWM0RWlzUHNkR1JHMDlicGdBMmZRQzRTOS0xd1pXTWk3YTN1bmVjVFUzYWZMY0ptZjIxUXB2T0lUdldTbnpQeHpZTl9kSTFGR1BWaXY2Vzg5MlrSAc8BQVVfeXFMTjRwcHJnQVozZDMtQ3hhN3FyWmN6Ykc4aDFKQmVzYnp4NEYxMFpiZEk0bGN1WU1HOWZkMG9rcVRVUjBrYTJnS05BYU5QZ1dnMThKdHhycEMwb3E4dVZ0X0ZTRk1IUFo3a1hYbk1LNExvWk1PaWpUZHJnZW5fVDNyTGpNS1F2eU9JMXpCcFlSYzZiOGRscWlJN0hzMU5jS2ZHSVNTbU9PaGVsSWh6ME1uTlJCbW1yRndhOU9sWl9NR2Zva09LSHJZQWl3c3M4dGM0?oc=5",
-  "ts": 1798718142,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 7,
-  "hora": "31/12 08:55"
  }
 ]
