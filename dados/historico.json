@@ -4318,5 +4318,19 @@
   "fonte": "Portal Luziense",
   "arte": "artes/2026-12-31/feliz_2027.jpg",
   "media_id": "18216350995373603"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "21:17",
+  "id": "3112_onibus",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "CONTAGEM",
+  "titulo": "Motorista passa mal e ônibus bate em caminhão parado em Contagem; 3 são atendidos",
+  "titulo_orig": "Motorista passa mal, perde controle de ônibus e bate em caminhão estacionado em Contagem",
+  "link": "https://www.otempo.com.br/cidades/2026/12/31/motorista-passa-mal-perde-controle-de-onibus-e-bate-em-caminhao-estacionado-em-contagem",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-31/3112_onibus.jpg",
+  "media_id": "18086994155341095"
  }
 ]
