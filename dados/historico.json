@@ -4528,5 +4528,19 @@
   "fonte": "Rede 98",
   "arte": "artes/2027-01-01/0101_sofia.jpg",
   "media_id": "17927227908527066"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "11:35",
+  "id": "0101_refem",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "CONTAGEM",
+  "titulo": "Família é rendida a caminho do Réveillon em Contagem; PM prende 2 e recupera carro",
+  "titulo_orig": "Dois homens são presos após série de roubos em Contagem; família foi feita refém",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/dois-homens-sao-presos-apos-serie-de-roubos-em-contagem-familia-foi-feita-refem/",
+  "fonte": "Itatiaia",
+  "arte": "artes/2027-01-01/0101_refem.jpg",
+  "media_id": "18123578533792604"
  }
 ]
