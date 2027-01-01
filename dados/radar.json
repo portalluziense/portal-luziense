@@ -27,6 +27,19 @@
  },
  {
   "bloco": "rmbh",
+  "fonte": "Fala Você Notícias",
+  "titulo": "Guanambi: motocicleta com licenciamento atrasado é removida no bairro Santa Luzia",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMEpEeTVhYS14QXZWR3VzV08xaEdiR0FDb1M2Z2JjVFhzSnBISjF4ZmpXVHhZWi1Sb2tJajYzWFd6MTJWZjZBUFNabUZmazkyenZVZWpTY1BwNVFSWHlMMDREbWd1NUQzYzhMUnZIUzhXTjNHS05GYjVJMFRJZk1jNmVWUGlwVlZsbXBQd2lUVDNleTRhTll6WUtoOTBaZWdCSVhMTU50Z2lxak1iOWNKdEVfbjBqb0lhaE1iVzU3b3QtNFR1LVdSODRsc2IwSDQ?oc=5",
+  "ts": 1798721820,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 2,
+  "hora": "31/12 09:57"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Por Dentro de Tudo",
   "titulo": "Cinco dias sem luz no calor: moradores do Bom Destino protestam em Santa Luzia",
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd3Z0al9LTDdWVmpIS3Vramlic25oQWt2dDlrQ2MwcXBBRklldng4VFFyU1FWYkpzN09adDRzSmZsdHh0REdQRlFkd3U2WDJxQW8yVmIwMXZGRXN4TXowcnJuMVZFYVRfM0dMRUNSa3hNNk8xa0NyUHFwTERkWjBkTHlqV3JrYWgtS0hmT2tKV2pQdVJVV25uS212REl3TGpPc0JnSlhtQTluM0lNbHc?oc=5",
@@ -35,7 +48,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 2,
+  "n": 3,
   "hora": "31/12 09:40"
  },
  {
@@ -48,20 +61,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
-  "hora": "31/12 08:55"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Por Dentro de Tudo",
-  "titulo": "Consumo de água sobe 50% na Grande BH, e mesmo com reservatórios cheios falta água em Sabará, Neves e Santa Luzia",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdHAwM2Rhc3RZaEZJa0ZsRlR1TUNVeVVTMHhHcVAxaFN3ZkRPUHVFempZUld2dnNHVk02ZHhLRmZGVnNVcWtLLWFyREVhdzVOQWUtT2Q4cFY3MU94V0tjam43Nmw4RE1XRWZ0LWxCU0tlVGRMMy1zLUhnQjExaE82ejhxb3Z6LWFyUl84YTJ1NW5WOGEtY1B0dks5UXozUQ?oc=5",
-  "ts": 1798676700,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
   "n": 4,
-  "hora": "30/12 21:25"
+  "hora": "31/12 08:55"
  }
 ]
