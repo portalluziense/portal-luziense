@@ -13,5 +13,10 @@
   "quem": "robo-16060-7041",
   "desde": 1798798659.4426527,
   "min": 180
+ },
+ "rodada-noticias": {
+  "quem": "rodada-0101-8h",
+  "desde": 1798802051.795565,
+  "min": 55
  }
 }
