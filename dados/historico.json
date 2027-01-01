@@ -4626,5 +4626,19 @@
   "fonte": "Iepha-MG e Agência Minas",
   "arte": "artes/2027-01-01/0101_icmscultural.jpg",
   "media_id": "18207050917381480"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "14:33",
+  "id": "0101_parques",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Férias de graça: 19 parques de BH terão trilhas, música e oficinas a partir do dia 5",
+  "titulo_orig": "Programação de Férias nos Parques vai oferecer atividades gratuitas em 19 áreas verdes de BH",
+  "link": "https://prefeitura.pbh.gov.br/noticias/programacao-de-ferias-nos-parques-vai-oferecer-atividades-gratuitas-em-19-areas-verdes-de",
+  "fonte": "Prefeitura de Belo Horizonte",
+  "arte": "artes/2027-01-01/0101_parques.jpg",
+  "media_id": "18142263016710358"
  }
 ]
