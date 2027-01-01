@@ -18,5 +18,10 @@
   "quem": "rodada-0101-8h",
   "desde": 1798802051.795565,
   "min": 55
+ },
+ "noticia-0101_chuvadomingo": {
+  "quem": "rodada-0101-8h",
+  "desde": 1798802240.2302177,
+  "min": 180
  }
 }
