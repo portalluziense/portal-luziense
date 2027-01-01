@@ -291,5 +291,15 @@
   "arte": "artes/2026-12-31/3112_betim.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-31/3112_betim.jpg",
   "motivo_aguardando": "Barrado como REPETIDO por título parecido com o incêndio no galpão de pneus de Betim (26/12), mas é outro fato (casa na Vila Imbirussu, 31/12). Falta o OK do Israel."
+ },
+ {
+  "id": "0101_esmeraldasprotesto",
+  "titulo": "Sem água há quase 3 semanas, moradores fecham a MG-432 na entrada de Esmeraldas",
+  "ed": "ESMERALDAS",
+  "portal": "luziense",
+  "bloco": "rmbh",
+  "fonte": "O Tempo",
+  "link": "https://www.otempo.com.br/cidades/2027/1/1/sem-agua-ha-quase-tres-semanas-moradores-de-esmeraldas-fecham-rodovia-e-queimam-pneus-em-protesto",
+  "motivo": "01/01 19h: protesto que cobra a Copasa (item 13): falta o OK do Israel. Cerca de 20 pessoas, segundo a PM; até por volta das 19h a liberação da pista não estava confirmada. Falta conferir se a pista foi liberada, gerar a arte e escrever a legenda."
  }
 ]

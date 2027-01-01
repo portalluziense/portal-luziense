@@ -4710,5 +4710,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2027-01-01/0101_copasaadmite.jpg",
   "media_id": "17897437476688951"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "19:18",
+  "id": "0101_ipva2007",
+  "bloco": "mg",
+  "portal": "luziense",
+  "ed": "MINAS GERAIS",
+  "titulo": "Seu carro é de 2007? Ele já está livre do IPVA em Minas, mas ainda paga licenciamento",
+  "titulo_orig": "IPVA 2027: 5 carros de 2007 que ficaram isentos do imposto",
+  "link": "https://www.otempo.com.br/autotempo/2027/1/1/ipva-2027-5-carros-de-2007-que-ficaram-isentos-do-imposto",
+  "fonte": "SEF-MG, O Tempo e JM Online",
+  "arte": "artes/2027-01-01/0101_ipva2007.jpg",
+  "media_id": "18205576933394840"
  }
 ]
