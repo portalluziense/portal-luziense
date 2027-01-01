@@ -4416,5 +4416,33 @@
   "fonte": "Metrópoles e Gazeta de Varginha",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "08:16",
+  "id": "0101_capitao",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "PAMPULHA",
+  "titulo": "Dupla invade casa de capitão da PM no Santa Amélia, em BH, e leva cofre com armas",
+  "titulo_orig": "Polícia procura suspeitos de roubarem armas e joias da casa de capitão da PM na Pampulha, em BH",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/policia-procura-suspeitos-de-roubarem-armas-e-joias-da-casa-de-capitao-da-pm-na-pampulha-em-bh/",
+  "fonte": "Itatiaia",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "08:17",
+  "id": "0101_chuvadomingo",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "GRANDE BH",
+  "titulo": "Chuva pode voltar à Grande BH no domingo (3), com raios e até granizo, diz Inmet",
+  "titulo_orig": "Chuva deve voltar hoje em MG; veja previsão do tempo para esta sexta",
+  "link": "https://www.otempo.com.br/cidades/2027/1/1/chuva-deve-voltar-hoje-em-mg-veja-previsao-do-tempo-para-esta-sexta",
+  "fonte": "O Tempo e Inmet",
+  "arte": "artes/2027-01-01/0101_chuvadomingo.jpg",
+  "media_id": "17918398992583763"
  }
 ]
