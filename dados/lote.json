@@ -37,7 +37,7 @@
   "credito_foto": "Divulgação / PMMG (arquivo)"
  },
  {
-  "id": "0101_cartorio2",
+  "id": "0101_cartorio",
   "bloco": "mg",
   "portal": "luziense",
   "ed": "MINAS GERAIS",
@@ -46,7 +46,7 @@
   "titulo": "Cartórios de Minas ficam 4,63% mais caros hoje; reconhecer firma vai a R$ 11,73",
   "titulo_orig": "Virada do ano chega com aumento nos cartórios de Minas; veja os novos preços",
   "link": "https://www.metropoles.com/minas-gerais/o-que-fica-mais-caro-para-os-mineiros-a-partir-de-janeiro-de-2027",
-  "foto": "fotos/0101_cartorio2.jpg",
+  "foto": "fotos/0101_cartorio.jpg",
   "credito_foto": "Luiz Silveira / Agência CNJ (arquivo)",
   "assunto": [
    0.24,
@@ -58,7 +58,7 @@
   "foco": "-365.2px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2027-01-01/0101_cartorio2.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-01/0101_cartorio2.jpg"
+  "arte": "artes/2027-01-01/0101_cartorio.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-01/0101_cartorio.jpg"
  }
 ]
