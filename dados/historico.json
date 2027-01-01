@@ -4542,5 +4542,19 @@
   "fonte": "Itatiaia",
   "arte": "artes/2027-01-01/0101_refem.jpg",
   "media_id": "18123578533792604"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "12:16",
+  "id": "0101_megabolao",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "NOVA LIMA",
+  "titulo": "Bolão de Nova Lima acerta a Mega da Virada; cada cota deve levar R$ 1,29 milhão",
+  "titulo_orig": "Bolão de 100 cotas em Nova Lima fatura a Mega da Virada 2026",
+  "link": "https://www.otempo.com.br/cidades/2027/1/1/bolao-de-100-cotas-em-nova-lima-fatura-a-mega-da-virada-2026",
+  "fonte": "O Tempo",
+  "arte": "artes/2027-01-01/0101_megabolao.jpg",
+  "media_id": "18083758388763449"
  }
 ]
