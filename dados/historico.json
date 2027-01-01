@@ -4332,5 +4332,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-31/3112_onibus.jpg",
   "media_id": "18086994155341095"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "22:15",
+  "id": "3112_iemanja",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "PAMPULHA",
+  "titulo": "Virada da Pampulha volta após 6 anos e começa com flores e homenagem a Iemanjá",
+  "titulo_orig": "'Água que move': Réveillon na Pampulha começa com homenagem a Iemanjá\n",
+  "link": "https://www.otempo.com.br/cidades/2026/12/31/agua-que-move-reveillon-na-pampulha-comeca-com-homenagem-a-iemanja",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-31/3112_iemanja.jpg",
+  "media_id": "18041846774911412"
  }
 ]
