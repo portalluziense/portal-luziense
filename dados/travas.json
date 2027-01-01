@@ -1,9 +1,4 @@
 {
- "noticia-0101_chuvadomingo": {
-  "quem": "rodada-0101-8h",
-  "desde": 1798802240.2302177,
-  "min": 180
- },
  "noticia-0101_cartorio": {
   "quem": "rodada-0101-8h",
   "desde": 1798803219.008067,
@@ -23,5 +18,10 @@
   "quem": "robo-30459-8185",
   "desde": 1798812783.7490652,
   "min": 55
+ },
+ "noticia-0101_sofia": {
+  "quem": "robo-30992-3656",
+  "desde": 1798813154.2631452,
+  "min": 180
  }
 }
