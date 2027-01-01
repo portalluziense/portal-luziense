@@ -1,6 +1,19 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "Notícias Copasa",
+  "titulo": "Falha elétrica no Sistema Produtor Rio das Velhas afeta abastecimento de água em Belo Horizonte, Santa Luzia e Sabará",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQW54YlJob3p1LVFOX0xIY25NeUVZY0FPT2JVTFpIMjVWeWdvMWF2U3hnaTFlMUJnYVc3WFZOZHAzQzBHVjNuc2ZNX0h1cEp1YnZFOFhlOEtYV2xsOE1wSlM1bnRlaVNMTzNBUENlWTl0OUFTYllnT3p0emVySHV4Z2hkaXY3LVBjcFR4eEVWeDdOYl9GWmtuWTdiX2liNHlQMUdycFZwVHI5cFR5Y21uYnhZRktKenhNZGcwLVFsdkhMRlBxaC1fZ24zMVB3TktLYUozb3FlcjBHVElX?oc=5",
+  "ts": 1798844801,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "01/01 20:06"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Conexão 424",
   "titulo": "Moradores solicitam sinalização na Avenida Ásia em Santa Luzia",
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPelpwY2hZbHRWMHNfbHFUbFc0RXRTbUo2Y1hwMHlqODRnQTdBdnBhcHNnTGdhVU9qdm9hZUtOSGxzZzVGTzVqQUN4Y2k3NFprMUdUVmZpVE5NTTZ3LWVlNzFOWnlvcUVHWG10T2dJOEowV183Mk5vN3lJSzhCUUZQaHFVVTA0amtLamtuYU1NLU95QjR3V0ZrR1d3VzY?oc=5",
@@ -9,7 +22,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 0,
+  "n": 1,
   "hora": "01/01 18:10"
  },
  {
@@ -22,7 +35,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 1,
+  "n": 2,
   "hora": "01/01 15:49"
  },
  {
@@ -35,7 +48,7 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 2,
+  "n": 3,
   "hora": "01/01 14:50"
  },
  {
@@ -48,7 +61,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 4,
   "hora": "01/01 14:02"
  },
  {
@@ -61,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 5,
   "hora": "01/01 13:57"
  },
  {
@@ -74,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 6,
   "hora": "01/01 13:18"
  },
  {
@@ -87,7 +100,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 6,
+  "n": 7,
   "hora": "01/01 12:51"
  },
  {
@@ -100,7 +113,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 7,
+  "n": 8,
   "hora": "01/01 11:18"
  },
  {
@@ -113,7 +126,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 8,
+  "n": 9,
   "hora": "01/01 06:03"
  },
  {
@@ -126,7 +139,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 9,
+  "n": 10,
   "hora": "01/01 00:23"
  }
 ]
