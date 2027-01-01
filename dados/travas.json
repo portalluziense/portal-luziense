@@ -1,9 +1,4 @@
 {
- "noticia-0101_biometria": {
-  "quem": "robo-16060-7041",
-  "desde": 1798798659.4426527,
-  "min": 180
- },
  "noticia-0101_chuvadomingo": {
   "quem": "rodada-0101-8h",
   "desde": 1798802240.2302177,
@@ -23,5 +18,10 @@
   "quem": "robo-32174-4834",
   "desde": 1798809341.2606597,
   "min": 180
+ },
+ "rodada-noticias": {
+  "quem": "robo-30459-8185",
+  "desde": 1798812783.7490652,
+  "min": 55
  }
 }
