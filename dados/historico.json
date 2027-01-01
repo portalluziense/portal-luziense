@@ -4486,5 +4486,33 @@
   "fonte": "Ministério da Defesa e Tecle Mídia",
   "arte": "artes/2027-01-01/0101_alistamento.jpg",
   "media_id": "18093908987300678"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "10:16",
+  "id": "0101_gaviao",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SABARÁ",
+  "titulo": "Gavião preso em linha chilena a 10 metros de altura é salvo por bombeiros em Sabará",
+  "titulo_orig": "Bombeiros descem de rapel e salvam gavião preso em linha chilena em Sabará",
+  "link": "https://pordentrodetudo.com.br/bombeiros-descem-de-rapel-e-salvam-gaviao-preso-em-linha-chilena-em-sabara/",
+  "fonte": "Corpo de Bombeiros, via Por Dentro de Tudo",
+  "arte": "artes/2027-01-01/0101_gaviao.jpg",
+  "media_id": "18164497708513016"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "10:16",
+  "id": "0101_esmeraldas",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "ESMERALDAS",
+  "titulo": "Fogo atinge vegetação em Esmeraldas na virada; suspeita é de fogos de artifício",
+  "titulo_orig": "Fogos de artifício provocam incêndio em vegetação em Esmeraldas na madrugada de Ano Novo",
+  "link": "https://pordentrodetudo.com.br/fogos-artificio-incendio-vegetacao-esmeraldas/",
+  "fonte": "Corpo de Bombeiros, via Por Dentro de Tudo",
+  "arte": "artes/2027-01-01/0101_esmeraldas.jpg",
+  "media_id": "SITE"
  }
 ]
