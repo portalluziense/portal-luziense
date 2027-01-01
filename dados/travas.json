@@ -23,5 +23,10 @@
   "quem": "rodada-0101-8h",
   "desde": 1798803219.008067,
   "min": 180
+ },
+ "rodada-noticias": {
+  "quem": "robo-8150-3098",
+  "desde": 1798805592.9547331,
+  "min": 55
  }
 }
