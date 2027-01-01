@@ -40,6 +40,19 @@
  },
  {
   "bloco": "rmbh",
+  "fonte": "BH 24 Horas",
+  "titulo": "Amigos e colegas se despedem de reboquista morto em acidente na MG-010, na Grande BH",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRTJHTUFIdXZ4czNxVHB3QkF1b1ZWaTRFQmZhMGdrN2d0Z3ZqekVwakxmaWwwLXVQUWpVSDQ4NDBrNk1VeGZ1bkZqTkduRUFFRnBiUmNsN3A0ZXFfWnBjbGlJQUJsQ21ONXNNbElTTzhFbUd4WTdQNEF5YXgyUm9lZGxMT2VuZmxGNF9BTGc2RnpqWVhFWnJkWTJRY3JCZFMwT3hEeGtpakdLQ0FGZUhUV0pEQVk2WHJjZ0FmekFxZjA1UXBjUzJqTHRQc09KV2s?oc=5",
+  "ts": 1798821000,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 3,
+  "hora": "01/01 13:30"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Diário do Transporte",
   "titulo": "Tarifas de ônibus em Betim e Santa Luzia, na Região Metropolitana de Belo Horizonte (MG), têm reajustes a partir desta quinta-feira, 1º de janeiro de 2027",
   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPS3E0dnUxamlSei1GMHowTGV6T3VUQ2tVTVZ5eTFpQWc1bzE5VHEwX1lPSlo0T01uWFhHbFZnR0ozMldkejZxM1gtSGNQdTJIeGZLZkdZTW1POUtpcGp0dnFtSmhxcXhUeHFnYjRZUlFCbk5iNHZqYVBGVXRoMHVJZ2ZrblZsSEhJYnZlM25MckZmYXh1dnNidG4taWltN05IdnBKZ0MycEQ2YkFnUUNmYnVRUkZOeXVkVDNCMDhHZGI0RnZnS0MtUDRpREdLMWZmVDFCeEhBTGNtSHF2c0ROdFI5UXgxOEZzQzgtbTFZRGhZVGlXM001OVl5ZXBPOWFLaXhIX0doQWlleVFZSkNXS0V1azFvaHViQ19rMFp3WGvSAaYCQVVfeXFMT21aZ1JIQW9oOUVRQmhxUDdWVG9wWXFveGRqanBoNVVqM1NyMF9PajY4QWJleDV3RkNRWklYV3ZMU2Z6VWhHaS1ic0tEemdPMUZZd1FWeXNQME1OXzNyUGh4NjV0MVY4dUprNURreTNTejZvdjRZMHlxSVRSX09paXRyemJ4Ymx5MEJBOEx5d01QQ1U5UXJxd0VlbFNLamgyYzNuNTBnenFsX2dod0tHci1nLUJ0VHl3THEySlYtUmNvclRuUmVhOXlxVEl1dGNYQW1aQlQyUUswTk9LTE5keU50OFVIaHdpYTk4R3RWZUlINnpOYXpReXFBUTZfcUFJT0REOXYxOVh2NktUWlF4NGY5cE5XMmQxbEZ4bUxwX2Q3aHpZc3pn?oc=5",
@@ -48,7 +61,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 3,
+  "n": 4,
   "hora": "01/01 13:18"
  },
  {
@@ -61,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 4,
+  "n": 5,
   "hora": "01/01 12:51"
  },
  {
@@ -74,21 +87,8 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
-  "hora": "01/01 11:18"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "BH 24 Horas",
-  "titulo": "Amigos e colegas se despedem de reboquista morto em acidente na MG-010, na Grande BH",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRTJHTUFIdXZ4czNxVHB3QkF1b1ZWaTRFQmZhMGdrN2d0Z3ZqekVwakxmaWwwLXVQUWpVSDQ4NDBrNk1VeGZ1bkZqTkduRUFFRnBiUmNsN3A0ZXFfWnBjbGlJQUJsQ21ONXNNbElTTzhFbUd4WTdQNEF5YXgyUm9lZGxMT2VuZmxGNF9BTGc2RnpqWVhFWnJkWTJRY3JCZFMwT3hEeGtpakdLQ0FGZUhUV0pEQVk2WHJjZ0FmekFxZjA1UXBjUzJqTHRQc09KV2s?oc=5",
-  "ts": 1798809133,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
   "n": 6,
-  "hora": "01/01 10:12"
+  "hora": "01/01 11:18"
  },
  {
   "bloco": "rmbh",
@@ -105,19 +105,6 @@
  },
  {
   "bloco": "rmbh",
-  "fonte": "Visão Agro",
-  "titulo": "Usina Caeté inaugura terceiro posto para venda direta de etanol",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMUc1bDBMTGxIeGVQNGZpYXRLS1JraThVYXgxc3dERkZSSkttR3laZXZueDVEbVpBeHlOeFNQSHVPN1dHVGpZbjQ0UXNaQnVpWXJjbjJuV1hPMUtNMHVnNEFIX1cwTzNWdnBlYmpCMDh4ZzYzVTBxZnd0UzZXUWRkT0VQT3Z3bHU5d2dZYnhLcjVrTmM?oc=5",
-  "ts": 1798801200,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 8,
-  "hora": "01/01 08:00"
- },
- {
-  "bloco": "rmbh",
   "fonte": "Conexão 424",
   "titulo": "Quebra-mola inacabado gera riscos no bairro Santa Rita, em Santa Luzia",
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdFQzZDZOb3JxRGFOM3p5WEpiWWhUZ2ZsVkxmTnNqYW41aThMWklRcmNvSjVSaDBHWkJjOVBOdmZLYUVvNlVsMDlXRlF4d0JqVzRDYVlBNGRMeEFMSlllbXRGUUdqMTNnVWFpRjJVWVhSdGFkX05ZVW1FVEF5a0hCaFNkelpQM2ppZ1F2VVhrUS1ra2ZQUHJUMHZDbw?oc=5",
@@ -126,7 +113,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 9,
+  "n": 8,
   "hora": "01/01 06:03"
  },
  {
@@ -139,7 +126,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 10,
+  "n": 9,
   "hora": "01/01 00:23"
  }
 ]

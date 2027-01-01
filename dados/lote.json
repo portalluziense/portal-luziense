@@ -1,29 +1,30 @@
 [
  {
-  "id": "0101_buritis",
-  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/moradores-da-grande-bh-relatam-falta-de-agua-nesta-sexta-feira-1o-apos-festas-de-fim-de-ano/",
-  "titulo": "Falta água no Buritis, em BH, no 1º dia do ano; Copasa prevê volta até as 21h de hoje",
-  "titulo_orig": "Moradores relatam falta de água em BH e em cidades da região metropolitana em plena onda de calor",
-  "fonte": "Itatiaia",
-  "ed": "BELO HORIZONTE",
-  "assunto": [
-   0.44,
-   0.27,
-   0.65,
-   0.625
-  ],
+  "link": "https://www.otempo.com.br/cidades/2027/1/1/bombeiros-combatem-incendio-em-area-de-mata-em-bh",
+  "titulo": "Fogo em área de mata chega perto de imóveis no bairro Serra, em BH; bombeiros atuam",
+  "fonte": "O Tempo",
   "bloco": "rmbh",
-  "portal": "luziense",
   "concorrente": false,
   "gnews": false,
-  "prio": 3,
-  "foto": "fotos/0101_buritis.jpg",
-  "legenda": "🚰 Ano novo com torneira seca: moradores do Buritis, na Região Oeste de BH, relatam falta de água nesta sexta-feira (1º).\n\nO problema começou pela manhã, depois das festas de réveillon e em plena onda de calor. A Copasa informou que faz uma manutenção na rede que atende a região e que a água deve voltar até as 21h de hoje.\n\nTambém há relatos em Contagem (Eldorado e Nova Contagem) e em bairros de Esmeraldas, como São Pedro, Santa Cecília, São Francisco de Assis e Alexandria. Nesses lugares, moradores dizem que a falta de água já dura dias. Sobre essas cidades, a Itatiaia procurou a Copasa e aguardava resposta quando publicou a reportagem.\n\nSanta Luzia não aparece na lista. Se faltar água na sua casa, registre o pedido na Copasa: telefone 0800 0300 115, WhatsApp (31) 99770-7000 ou aplicativo Copasa Digital. Guarde o protocolo.\n\nE no seu bairro, a água está chegando? Conta nos comentários.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #GrandeBH #Copasa\n\nFonte da foto: Reprodução/O Tempo (arquivo)\nFonte da matéria: Rádio Itatiaia, com informações da Copasa",
+  "titulo_orig": "Bombeiros combatem incêndio em área de mata em BH",
+  "img": "https://www.otempo.com.br/content/dam/otempo/editorias/cidades/2027/1/1/cidades-incêndio-bairro_serra-belo_horizonte-1798829226.jpg",
+  "texto": "Um incêndio atinge uma área de mata no bairro Serra, na região Centro-Sul de Belo Horizonte, na tarde desta sexta-feira (1º/1). A ocorrência foi registrada na rua da Passagem. Imagens enviadas à reportagem de O TEMPO, mostram uma grande quantidade de fumaça saindo do local.\n   Um incêndio atinge uma área de mata no bairro Serra, na região Centro-Sul de Belo Horizonte, na tarde desta sexta-feira (1º/1). A ocorrência foi registrada na rua da Passagem. Imagens enviadas à reportagem de O TEMPO, mostram uma grande quantidade de fumaça saindo do local. De acordo com o Corpo de Bombeiros, as chamas estão próximas a alguns imóveis. Por isso, a atuação das equipes está focada em controlar a propagação do fogo.\nSiga O TEMPO no Google e receba as principais notíciasSeguir no Google — O TEMPO (@otempo) January 1, 2027\nLeia também: Acidente entre caminhonete e carro deixa três mortos e interdita trecho da BR-040 em Minas\nDe acordo com o Corpo de Bombeiros, as chamas estão próximas a alguns imóveis. Por isso, a atuação das equipes está focada em controlar a propagação do fogo.\nAté o momento, não há informações de feridos. A ocorrência ainda está em andamento.\nLeia também: Homem mata a esposa, vai até a casa da ex, não a encontra e ateia fogo no imóvel\nMatéria em atualização\nComentários\nDenunciar comentário",
+  "credito_foto": "Reprodução / O Tempo",
+  "id": "0101_mataserra",
+  "foto": "fotos/0101_mataserra.jpg",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "assunto": [
+   0.28,
+   0.19,
+   0.8,
+   0.45
+  ],
+  "legenda": "🔥 Fogo perto de casas no primeiro dia do ano! Um incêndio atinge uma área de mata no bairro Serra, na região Centro-Sul de BH, na tarde desta sexta-feira (1º).\n\nO chamado é na rua da Passagem. Segundo o Corpo de Bombeiros, há imóveis próximos das chamas, e por isso o trabalho dos militares é para impedir que o fogo se espalhe.\n\nA fumaça pôde ser vista de longe, como mostra a imagem. Até a última atualização, não havia registro de feridos, e a ocorrência seguia em andamento. A causa não foi informada.\n\nViu fogo em mata ou lote vago perto de casa? Não tente apagar sozinho: ligue 193.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #Bombeiros\n\nFonte da foto: Reprodução / O Tempo\nFonte da matéria: O Tempo, com informações do Corpo de Bombeiros",
+  "foco": "-101.3px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2027-01-01/0101_buritis.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-01/0101_buritis.jpg",
-  "zoom": 104,
-  "foco": "-610.6px -54.0px"
+  "arte": "artes/2027-01-01/0101_mataserra.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-01/0101_mataserra.jpg"
  }
 ]
