@@ -4374,5 +4374,19 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "06:32",
+  "id": "0101_fogos",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Fogos iluminam a Pampulha por quase 9 minutos e abrem 2027 com a orla lotada em BH",
+  "titulo_orig": "Fogos marcam chegada de 2027 na Pampulha",
+  "link": "https://www.otempo.com.br/cidades/2027/1/1/fogos-marcam-chegada-de-2027-na-pampulha",
+  "fonte": "O Tempo",
+  "arte": "artes/2027-01-01/0101_fogos.jpg",
+  "media_id": "17960184831343531"
  }
 ]
