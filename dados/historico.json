@@ -4556,5 +4556,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2027-01-01/0101_megabolao.jpg",
   "media_id": "18083758388763449"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "12:18",
+  "id": "0101_idosos",
+  "bloco": "brasil",
+  "portal": "luziense",
+  "ed": "BRASIL",
+  "titulo": "Calorão: governo manda alerta por WhatsApp a quem tem 60 anos ou mais",
+  "titulo_orig": "O que fazer no calor extremo: cuidados, sinais de alerta e quando ligar 192",
+  "link": "https://viva.com.br/saude-e-bem-estar/o-que-fazer-no-calor-extremo-cuidados-sinais-de-alerta-e-quando-ligar-192.html",
+  "fonte": "Viva",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
