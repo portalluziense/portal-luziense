@@ -1,58 +1,30 @@
 [
  {
-  "id": "3112_catadores",
-  "link": "https://www.agenciaminas.mg.gov.br/noticia/bolsa-reciclagem-repassa-r-57-milhoes-e-beneficia-mais-de-2-mil-catadores-em-minas-gerais-em-2026",
-  "titulo": "Catadores de Minas começam a receber bônus de fim de ano; total é de R$ 1,15 milhão",
-  "titulo_orig": "Bolsa Reciclagem repassa R$ 5,7 milhões e beneficia mais de 2 mil catadores em Minas Gerais em 2026",
-  "fonte": "Agência Minas",
+  "link": "https://www.otempo.com.br/cidades/2026/12/31/motorista-passa-mal-perde-controle-de-onibus-e-bate-em-caminhao-estacionado-em-contagem",
+  "titulo": "Motorista passa mal e ônibus bate em caminhão parado em Contagem; 3 são atendidos",
+  "fonte": "O Tempo",
   "bloco": "rmbh",
+  "concorrente": false,
+  "gnews": false,
+  "titulo_orig": "Motorista passa mal, perde controle de ônibus e bate em caminhão estacionado em Contagem",
+  "img": "https://www.otempo.com.br/content/dam/otempo/editorias/cidades/2026/12/31/cidades-acidente-onibus-1798758190.jpg",
+  "texto": "Um ônibus do transporte coletivo de Contagem, na Região Metropolitana de Belo Horizonte, bateu na traseira de um caminhão estacionado na manhã desta quinta-feira (31/12), no bairro Kennedy. Três pessoas precisaram de atendimento médico após a colisão.\nO acidente ocorreu na avenida das Américas, na altura do número 653. Segundo a Autarquia Municipal de Trânsito e Transportes de Contagem (Transcon), testemunhas relataram que o motorista do coletivo passou mal enquanto dirigia e perdeu o controle da direção.\nCom isso, o ônibus atingiu a traseira do caminhão, que estava parado na via. O Serviço de Atendimento Móvel de Urgência (Samu) foi acionado para socorrer três pessoas.\nAté o momento, não há informações sobre o estado de saúde das vítimas.\n   Um ônibus do transporte coletivo de Contagem, na Região Metropolitana de Belo Horizonte, bateu na traseira de um caminhão estacionado na manhã desta quinta-feira (31/12), no bairro Kennedy. Três pessoas precisaram de atendimento médico após a colisão. https://t.co/dY3drUecpV\n— O TEMPO (@otempo) December 31, 2026\nComentários\nDenunciar comentário",
+  "credito_foto": "Foto: Reprodução / O Tempo",
+  "id": "3112_onibus",
+  "foto": "fotos/3112_onibus_crop.jpg",
   "portal": "luziense",
-  "ed": "MINAS GERAIS",
-  "foto": "fotos/3112_catadores.jpg",
-  "credito_foto": "Semad-MG / Divulgação",
+  "ed": "CONTAGEM",
+  "legenda": "🚌 Um ônibus do transporte coletivo de Contagem bateu na traseira de um caminhão que estava estacionado na manhã desta quinta-feira (31), e três pessoas precisaram de atendimento médico.\n\nA batida foi na Avenida das Américas, na altura do número 653, no bairro Kennedy.\n\nSegundo a Transcon, que cuida do trânsito na cidade, testemunhas contaram que o motorista passou mal enquanto dirigia e perdeu o controle do ônibus. O Samu foi chamado para o socorro.\n\nAté a publicação da reportagem, não havia informação sobre o estado de saúde das três pessoas.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Contagem #Trânsito\n\nFonte da foto: Reprodução / O Tempo\nFonte da matéria: O Tempo e Transcon",
   "assunto": [
-   0.6,
-   0.09,
-   0.93,
-   0.45
+   0,
+   0.2,
+   0.68,
+   0.58
   ],
-  "legenda": "♻️ Dinheiro extra na virada para quem vive da reciclagem: catadores de Minas começaram a receber um bônus de fim de ano.\n\nO pagamento teve início na segunda-feira (28) e soma R$ 1.154.345,91. Ele vai para as associações e cooperativas que participam do Bolsa Reciclagem, programa do Governo de Minas.\n\nEm 2026, foram R$ 5,7 milhões repassados a 99 associações e cooperativas, com mais de 2 mil catadores beneficiados. O valor depende da quantidade e do tipo de material vendido: papel, plástico, vidro e metal.\n\nNeli Medeiros, da Coopersoli Barreiro, em BH, compara o bônus a um 13º salário para a categoria.\n\nNo ano, o trabalho apoiado pelo programa reciclou 56,5 mil toneladas de materiais.\n\nVocê separa o lixo reciclável na sua casa? Conta aqui nos comentários.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Reciclagem #MinasGerais\n\nFonte da foto: Semad-MG / Divulgação (arquivo)\nFonte da matéria: Agência Minas",
-  "foco": "-1296.0px 0.0px",
+  "foco": "0.0px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2026-12-31/3112_catadores.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-31/3112_catadores.jpg"
- },
- {
-  "id": "3112_betimtarifa",
-  "link": "https://www.otempobetim.com.br/cidades/2026/12/31/tarifa-do-transporte-coletivo-em-betim-sobe-para-r-6-75-a-partir-desta-sexta",
-  "titulo": "Passagem de ônibus em Betim sobe para R$ 6,75 nesta sexta (1º); alta é de 50 centavos",
-  "titulo_orig": "Tarifa do transporte coletivo em Betim sobe para R$ 6,75 a partir desta sexta",
-  "fonte": "O Tempo Betim",
-  "bloco": "rmbh",
-  "portal": "luziense",
-  "ed": "BETIM",
-  "foto": "fotos/3112_betimtarifa.jpg",
-  "credito_foto": "Carolina Miranda / O Tempo Betim",
-  "so_site": true
- },
- {
-  "id": "feliz_2027",
-  "bloco": "rmbh",
-  "portal": "luziense",
-  "ed": "SANTA LUZIA",
-  "titulo": "Feliz 2027, Santa Luzia! Mensagem de fim de ano da redação do Portal Luziense",
-  "titulo_orig": "Feliz 2027, Santa Luzia! Mensagem de fim de ano da redação do Portal Luziense",
-  "link": "",
-  "fonte": "Portal Luziense",
-  "arte": "artes/2026-12-31/feliz_2027.jpg",
-  "assunto": [
-   0,
-   0,
-   1,
-   1
-  ],
-  "legenda": "✨ Feliz 2027, Santa Luzia!\n\nQue em cada casa da nossa cidade haja saúde, paz e gente querida à mesa.\n\nEm 2026, você esteve com a gente todos os dias: leu, comentou, compartilhou, mandou fotos, vídeos e denúncias do seu bairro. Cada mensagem ajudou a contar a história da nossa cidade. Muito obrigado pela confiança! 💙\n\nEm 2027, seguimos juntos: perto dos bairros, ouvindo quem mora aqui e levando informação de Santa Luzia para Santa Luzia.\n\nUm ano novo cheio de esperança para você e sua família.\n\nCom carinho,\nRedação do Portal Luziense\n\n👇 Qual é o seu desejo para Santa Luzia em 2027? Conte nos comentários!\n\n#PortalLuziense #SantaLuzia #Feliz2027 #AnoNovo",
-  "pedido_israel": true
+  "arte": "artes/2026-12-31/3112_onibus.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2026-12-31/3112_onibus.jpg"
  }
 ]
