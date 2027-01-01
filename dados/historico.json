@@ -4724,5 +4724,19 @@
   "fonte": "SEF-MG, O Tempo e JM Online",
   "arte": "artes/2027-01-01/0101_ipva2007.jpg",
   "media_id": "18205576933394840"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "20:19",
+  "id": "0101_falhaeletrica",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Falha elétrica pode deixar 67 bairros de Santa Luzia sem água; confira a lista",
+  "titulo_orig": "Falha elétrica no Sistema Produtor Rio das Velhas afeta abastecimento de água em Belo Horizonte, Santa Luzia e Sabará - Notícias Copasa",
+  "link": "https://news.copasa.com.br/falha-eletrica-no-sistema-produtor-rio-das-velhas-afeta-abastecimento-de-agua-em-belo-horizonte-santa-luzia-e-sabara/",
+  "fonte": "Notícias Copasa",
+  "arte": "artes/2027-01-01/0101_falhaeletrica.jpg",
+  "media_id": "18111618698371319"
  }
 ]
