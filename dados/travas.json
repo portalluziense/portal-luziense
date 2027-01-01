@@ -1,9 +1,4 @@
 {
- "noticia-0101_quina": {
-  "quem": "robo-3868-7222",
-  "desde": 1798820135.8834395,
-  "min": 180
- },
  "noticia-0101_icmscultural": {
   "quem": "robo-9664-3397",
   "desde": 1798823883.6091251,
@@ -23,5 +18,10 @@
   "quem": "rodada16h",
   "desde": 1798830901.7270088,
   "min": 180
+ },
+ "rodada-noticias": {
+  "quem": "robo-4014-1540",
+  "desde": 1798834413.5867243,
+  "min": 55
  }
 }
