@@ -4696,5 +4696,19 @@
   "fonte": "Diário do Transporte",
   "arte": "artes/2027-01-01/0101_brics.jpg",
   "media_id": "18141760471662060"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "18:16",
+  "id": "0101_copasaadmite",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Copasa diz que Santa Luzia ainda tem dificuldade na água e pede que todos economizem",
+  "titulo_orig": "Copasa admite falhas no abastecimento na Grande BH e pede economia de água",
+  "link": "https://www.otempo.com.br/cidades/2027/1/1/copasa-admite-falhas-no-abastecimento-na-grande-bh-e-pede-economia-de-agua",
+  "fonte": "O Tempo",
+  "arte": "artes/2027-01-01/0101_copasaadmite.jpg",
+  "media_id": "17897437476688951"
  }
 ]
