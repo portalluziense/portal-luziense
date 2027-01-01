@@ -4682,5 +4682,19 @@
   "fonte": "Itatiaia",
   "arte": "artes/2027-01-01/0101_cmbh.jpg",
   "media_id": "18089961257713830"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "17:33",
+  "id": "0101_brics",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "BH tem aval para buscar US$ 76 milhões do Banco dos Brics para obras de mobilidade",
+  "titulo_orig": "Governo Federal autoriza preparação de empréstimo de US$ 76,2 milhões do Banco dos Brics para mobilidade e obras em Belo Horizonte (MG)",
+  "link": "https://diariodotransporte.com.br/2027/01/01/governo-federal-autoriza-preparacao-de-emprestimo-de-us-762-milhoes-do-banco-dos-brics-para-mobilidade-e-obras-em-belo-horizonte-mg/",
+  "fonte": "Diário do Transporte",
+  "arte": "artes/2027-01-01/0101_brics.jpg",
+  "media_id": "18141760471662060"
  }
 ]
