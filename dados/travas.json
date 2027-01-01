@@ -1,9 +1,4 @@
 {
- "noticia-0101_alistamento": {
-  "quem": "robo-8687-1010",
-  "desde": 1798805841.5228708,
-  "min": 180
- },
  "noticia-0101_gaviao": {
   "quem": "robo-32174-4834",
   "desde": 1798809341.2606597,
@@ -27,6 +22,11 @@
  "noticia-0101_megabolao": {
   "quem": "robo-19435-4856",
   "desde": 1798816569.3269784,
+  "min": 180
+ },
+ "noticia-0101_idosos": {
+  "quem": "robo-19857-3294",
+  "desde": 1798816672.6000214,
   "min": 180
  }
 }
