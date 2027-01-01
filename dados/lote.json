@@ -1,50 +1,54 @@
 [
  {
-  "id": "0101_quina",
-  "link": "https://www.itatiaia.com.br/brasil/brasil-geral/resultado-mega-da-virada-veja-as-apostas-de-mg-premiadas/",
-  "titulo": "Mega da Virada: 3 apostas de Sabará e 1 de Vespasiano acertam a quina; veja valores",
-  "titulo_orig": "Resultado Mega da Virada: veja as apostas de MG premiadas",
-  "fonte": "Rádio Itatiaia",
-  "ed": "GRANDE BH",
+  "id": "0101_icmscultural",
+  "link": "https://www.agenciaminas.mg.gov.br/noticia/governo-de-minas-repassa-r-619-milhoes-aos-municipios-e-fortalece-a-preservacao-do-patrimonio-cultural-e-das-tradicoes-do-estado",
+  "titulo": "Santa Luzia sobe para o 4º lugar da Grande BH no ranking do patrimônio cultural",
+  "titulo_orig": "Governo de Minas repassa R$ 619 milhões aos municípios e fortalece a preservação do patrimônio cultural",
+  "fonte": "Iepha-MG e Agência Minas",
+  "ed": "CENTRO HISTÓRICO",
   "assunto": [
-   0.22,
-   0.13,
-   0.64,
-   0.42
+   0.25,
+   0.32,
+   0.74,
+   0.61
   ],
   "bloco": "rmbh",
   "portal": "luziense",
   "concorrente": false,
   "gnews": false,
-  "foto": "fotos/0101_quina.jpg",
+  "prio": 1,
+  "foto": "fotos/0101_icmscultural.jpg",
+  "legenda": "⛪ O centro histórico rende pontos para Santa Luzia, e a cidade subiu no ranking do patrimônio.\n\nSanta Luzia fechou a pontuação final do ICMS Patrimônio Cultural de 2027 com 23,89 pontos. Na tabela de 2026, eram 20,61. Com isso, passou do 5º para o 4º lugar entre as 34 cidades da Grande BH, atrás de Sabará (28,59), Caeté (27,52) e Nova Lima (25,46). No estado, foi da 64ª para a 33ª posição. O ranking foi montado pelo Portal Luziense com as tabelas do Iepha-MG.\n\nPor que isso importa? A pontuação define a parte do ICMS que o Estado repassa a cada município pelo cuidado com o patrimônio. O valor que Santa Luzia vai receber em 2027 não está na tabela.\n\nO que mais pesou foi a nota dos tombamentos: 11,33 pontos. O centro histórico é tombado pelo Estado desde 1998. Já as notas de política cultural e de inventário caíram em relação ao ano anterior.\n\nNesta sexta (1º), o governo de Minas informou que o programa repassou mais de R$ 619 milhões às cidades mineiras entre 2023 e 2026.\n\nQual lugar do centro histórico você mais gosta? Conta nos comentários.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #PatrimonioCultural #CentroHistorico\n\nFonte da foto: Acervo Iepha-MG (arquivo)\nFonte da matéria: Iepha-MG e Agência Minas",
+  "foco": "-465.0px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2027-01-01/0101_quina.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-01/0101_quina.jpg",
-  "foco": "-330.8px 0.0px"
+  "arte": "artes/2027-01-01/0101_icmscultural.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-01/0101_icmscultural.jpg"
  },
  {
-  "id": "0101_afoga40",
-  "link": "https://www.otempo.com.br/cidades/2027/1/1/em-27-dias-bombeiros-registram-40-mortes-por-afogamento-em-minas-gerais",
-  "titulo": "Minas tem 40 mortes por afogamento em 27 dias; veja os cuidados em rios e lagoas",
-  "titulo_orig": "Em 27 dias, bombeiros registram 40 mortes por afogamento em Minas Gerais",
-  "fonte": "O Tempo",
-  "ed": "MINAS GERAIS",
+  "id": "0101_parques",
+  "link": "https://prefeitura.pbh.gov.br/noticias/programacao-de-ferias-nos-parques-vai-oferecer-atividades-gratuitas-em-19-areas-verdes-de",
+  "titulo": "Férias de graça: 19 parques de BH terão trilhas, música e oficinas a partir do dia 5",
+  "titulo_orig": "Programação de Férias nos Parques vai oferecer atividades gratuitas em 19 áreas verdes de BH",
+  "fonte": "Prefeitura de Belo Horizonte",
+  "ed": "BELO HORIZONTE",
   "assunto": [
-   0.52,
-   0.1,
-   0.8,
-   0.6
+   0.15,
+   0.3,
+   0.66,
+   0.58
   ],
   "bloco": "rmbh",
   "portal": "luziense",
   "concorrente": false,
   "gnews": false,
-  "foto": "fotos/0101_afoga40.jpg",
+  "prio": 3,
+  "foto": "fotos/0101_parques.jpg",
+  "legenda": "🌳 Férias sem gastar: 19 parques de BH terão atrações gratuitas em janeiro.\n\nA programação da Prefeitura de BH começa na terça (5) e vai até o dia 31, com trilhas guiadas, gincanas, oficinas esportivas, música e exposições. Tudo é aberto ao público, mas algumas atividades pedem inscrição.\n\nPara quem sai de Santa Luzia, veja opções nas regiões Norte, Nordeste e Pampulha:\n\n📍 12/1, das 9h às 11h: gincana no Parque Lagoa do Nado (Itapoã)\n📍 12/1, das 14h às 16h: gincana no Parque do Brejinho (São Francisco)\n📍 16/1, das 9h às 12h: Projeto Cativeiro no Parque Ecológico da Pampulha\n📍 23/1, das 8h às 12h: oficina sobre abelhas no Parque Primeiro de Maio (com inscrição)\n📍 30/1, das 10h às 13h: Projeto Ambientar no Parque Nossa Senhora da Piedade (Aarão Reis)\n\nSe chover, as atividades podem ser canceladas. Confira a agenda no site da Prefeitura de BH antes de sair de casa.\n\nMarque quem vai com você e leia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #Ferias\n\nFonte da foto: Divulgação / PBH (arquivo)\nFonte da matéria: Prefeitura de Belo Horizonte",
+  "foco": "-189.0px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2027-01-01/0101_afoga40.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-01/0101_afoga40.jpg",
-  "foco": "-1369.3px 0.0px"
+  "arte": "artes/2027-01-01/0101_parques.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-01/0101_parques.jpg"
  }
 ]
