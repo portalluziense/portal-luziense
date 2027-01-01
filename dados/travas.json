@@ -1,22 +1,7 @@
 {
- "noticia-3112_catadores": {
-  "quem": "robo-25104-5179",
-  "desde": 1798755656.6470318,
-  "min": 180
- },
- "noticia-feliz_2027": {
-  "quem": "robo-12390-9111",
-  "desde": 1798758538.8950694,
-  "min": 180
- },
- "noticia-3112_onibus": {
-  "quem": "robo-29515-4881",
-  "desde": 1798762499.6268096,
-  "min": 180
- },
- "noticia-3112_iemanja": {
-  "quem": "robo-16102-2830",
-  "desde": 1798766115.404707,
-  "min": 180
+ "rodada-noticias": {
+  "quem": "robo-18200-2937",
+  "desde": 1798794867.8423364,
+  "min": 55
  }
 }
