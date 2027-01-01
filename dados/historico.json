@@ -4514,5 +4514,19 @@
   "fonte": "Corpo de Bombeiros, via Por Dentro de Tudo",
   "arte": "artes/2027-01-01/0101_esmeraldas.jpg",
   "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "11:19",
+  "id": "0101_sofia",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Primeiro bebê de 2027 no Sofia Feldman, em BH, nasce 23 minutos depois da virada",
+  "titulo_orig": "Primeiro bebê do ano em BH nasce 23 minutos após a virada, no Sofia Feldman",
+  "link": "https://rede98.com.br/noticias/bh-regiao/primeiro-bebe-do-ano-em-bh-nasce-23-minutos-apos-a-virada-no-sofia-feldman/",
+  "fonte": "Rede 98",
+  "arte": "artes/2027-01-01/0101_sofia.jpg",
+  "media_id": "17927227908527066"
  }
 ]
