@@ -4654,5 +4654,19 @@
   "fonte": "Itatiaia",
   "arte": "artes/2027-01-01/0101_buritis.jpg",
   "media_id": "17965187730296905"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "16:15",
+  "id": "0101_mataserra",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Fogo em área de mata chega perto de imóveis no bairro Serra, em BH; bombeiros atuam",
+  "titulo_orig": "Bombeiros combatem incêndio em área de mata em BH",
+  "link": "https://www.otempo.com.br/cidades/2027/1/1/bombeiros-combatem-incendio-em-area-de-mata-em-bh",
+  "fonte": "O Tempo",
+  "arte": "artes/2027-01-01/0101_mataserra.jpg",
+  "media_id": "18670119067058714"
  }
 ]
