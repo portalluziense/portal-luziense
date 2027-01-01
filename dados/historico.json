@@ -4668,5 +4668,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2027-01-01/0101_mataserra.jpg",
   "media_id": "18670119067058714"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "17:17",
+  "id": "0101_cmbh",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Diego Sanches toma posse na Câmara de BH e quer foco em projetos para a cidade",
+  "titulo_orig": "Diego Sanches toma posse como presidente da Câmara Municipal de Belo Horizonte",
+  "link": "https://www.itatiaia.com.br/politica/diego-sanches-toma-posse-como-presidente-da-camara-municipal-de-belo-horizonte/",
+  "fonte": "Itatiaia",
+  "arte": "artes/2027-01-01/0101_cmbh.jpg",
+  "media_id": "18089961257713830"
  }
 ]
