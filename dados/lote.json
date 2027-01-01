@@ -1,30 +1,54 @@
 [
  {
-  "link": "https://www.otempo.com.br/cidades/2027/1/1/bombeiros-combatem-incendio-em-area-de-mata-em-bh",
-  "titulo": "Fogo em área de mata chega perto de imóveis no bairro Serra, em BH; bombeiros atuam",
-  "fonte": "O Tempo",
+  "id": "0101_cmbh",
   "bloco": "rmbh",
-  "concorrente": false,
-  "gnews": false,
-  "titulo_orig": "Bombeiros combatem incêndio em área de mata em BH",
-  "img": "https://www.otempo.com.br/content/dam/otempo/editorias/cidades/2027/1/1/cidades-incêndio-bairro_serra-belo_horizonte-1798829226.jpg",
-  "texto": "Um incêndio atinge uma área de mata no bairro Serra, na região Centro-Sul de Belo Horizonte, na tarde desta sexta-feira (1º/1). A ocorrência foi registrada na rua da Passagem. Imagens enviadas à reportagem de O TEMPO, mostram uma grande quantidade de fumaça saindo do local.\n   Um incêndio atinge uma área de mata no bairro Serra, na região Centro-Sul de Belo Horizonte, na tarde desta sexta-feira (1º/1). A ocorrência foi registrada na rua da Passagem. Imagens enviadas à reportagem de O TEMPO, mostram uma grande quantidade de fumaça saindo do local. De acordo com o Corpo de Bombeiros, as chamas estão próximas a alguns imóveis. Por isso, a atuação das equipes está focada em controlar a propagação do fogo.\nSiga O TEMPO no Google e receba as principais notíciasSeguir no Google — O TEMPO (@otempo) January 1, 2027\nLeia também: Acidente entre caminhonete e carro deixa três mortos e interdita trecho da BR-040 em Minas\nDe acordo com o Corpo de Bombeiros, as chamas estão próximas a alguns imóveis. Por isso, a atuação das equipes está focada em controlar a propagação do fogo.\nAté o momento, não há informações de feridos. A ocorrência ainda está em andamento.\nLeia também: Homem mata a esposa, vai até a casa da ex, não a encontra e ateia fogo no imóvel\nMatéria em atualização\nComentários\nDenunciar comentário",
-  "credito_foto": "Reprodução / O Tempo",
-  "id": "0101_mataserra",
-  "foto": "fotos/0101_mataserra.jpg",
+  "fonte": "Itatiaia",
   "portal": "luziense",
   "ed": "BELO HORIZONTE",
+  "titulo": "Diego Sanches toma posse na Câmara de BH e quer foco em projetos para a cidade",
+  "titulo_orig": "Diego Sanches toma posse como presidente da Câmara Municipal de Belo Horizonte",
+  "link": "https://www.itatiaia.com.br/politica/diego-sanches-toma-posse-como-presidente-da-camara-municipal-de-belo-horizonte/",
+  "img": "https://www.otempo.com.br/content/dam/otempo/editorias/política/2027/1/política-diego-sanches--solidariedade--1798827787.jpeg",
+  "foto": "fotos/0101_cmbh.jpg",
+  "credito_foto": "Flavio Tavares/O Tempo",
   "assunto": [
-   0.28,
-   0.19,
-   0.8,
-   0.45
+   0.3,
+   0.18,
+   0.6,
+   0.58
   ],
-  "legenda": "🔥 Fogo perto de casas no primeiro dia do ano! Um incêndio atinge uma área de mata no bairro Serra, na região Centro-Sul de BH, na tarde desta sexta-feira (1º).\n\nO chamado é na rua da Passagem. Segundo o Corpo de Bombeiros, há imóveis próximos das chamas, e por isso o trabalho dos militares é para impedir que o fogo se espalhe.\n\nA fumaça pôde ser vista de longe, como mostra a imagem. Até a última atualização, não havia registro de feridos, e a ocorrência seguia em andamento. A causa não foi informada.\n\nViu fogo em mata ou lote vago perto de casa? Não tente apagar sozinho: ligue 193.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #Bombeiros\n\nFonte da foto: Reprodução / O Tempo\nFonte da matéria: O Tempo, com informações do Corpo de Bombeiros",
-  "foco": "-101.3px 0.0px",
+  "hora": "01/01 15:36",
+  "legenda": "🏛️ A Câmara Municipal de Belo Horizonte começa 2027 com novo comando. O vereador Diego Sanches (Solidariedade) tomou posse nesta sexta-feira (1º) como presidente da Casa, para o biênio 2027-2028, no lugar de Juliano Lopes (Podemos).\n\nEm entrevista depois da posse, ele disse que quer concentrar os debates em projetos com efeito direto na vida da população e diminuir o espaço da polarização política.\n\nTambém assumiram Helinho da Farmácia (PSD) e Janaína Cardoso (União Brasil), nas vice-presidências, Loíde Gonçalves (MDB), na secretaria-geral, e os secretários Cláudio do Mundo Novo (PL) e Edmar Branco (PCdoB). A chapa foi eleita em 12 de dezembro, com 25 votos a 16.\n\nOs trabalhos dos vereadores voltam em fevereiro.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #CâmaraBH\n\nFonte da foto: Flavio Tavares/O Tempo\nFonte da matéria: Itatiaia e O Tempo",
+  "foco": "-370.8px -0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2027-01-01/0101_mataserra.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-01/0101_mataserra.jpg"
+  "arte": "artes/2027-01-01/0101_cmbh.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-01/0101_cmbh.jpg"
+ },
+ {
+  "id": "0101_brics",
+  "bloco": "rmbh",
+  "fonte": "Diário do Transporte",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "BH tem aval para buscar US$ 76 milhões do Banco dos Brics para obras de mobilidade",
+  "titulo_orig": "Governo Federal autoriza preparação de empréstimo de US$ 76,2 milhões do Banco dos Brics para mobilidade e obras em Belo Horizonte (MG)",
+  "link": "https://diariodotransporte.com.br/2027/01/01/governo-federal-autoriza-preparacao-de-emprestimo-de-us-762-milhoes-do-banco-dos-brics-para-mobilidade-e-obras-em-belo-horizonte-mg/",
+  "img": "https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/novoanel_1.jpg",
+  "foto": "fotos/0101_brics.jpg",
+  "credito_foto": "Divulgação / PBH (arquivo)",
+  "assunto": [
+   0.38,
+   0.04,
+   0.74,
+   0.52
+  ],
+  "hora": "01/01 15:07",
+  "legenda": "🚧 Belo Horizonte recebeu autorização federal para preparar um empréstimo de até US$ 76,2 milhões com o Banco dos Brics. O dinheiro é para obras de infraestrutura e mobilidade na capital, por onde passa todo dia muita gente de Santa Luzia.\n\nO aval é da Cofiex, comissão ligada ao Ministério do Planejamento, e saiu no Diário Oficial da União de quinta-feira (31). A Prefeitura terá de bancar pelo menos 20% do total do projeto.\n\nAtenção: o dinheiro ainda não está liberado. Faltam a análise do Ministério da Fazenda, o aval do Senado e a assinatura do contrato. A autorização vale por 18 meses e não traz data para começar obra.\n\nQual ponto do trânsito de BH mais precisa de obra? Conta pra gente.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #Mobilidade\n\nFonte da foto: Divulgação / PBH (arquivo)\nFonte da matéria: Diário do Transporte e Espaço do Povo",
+  "foco": "-804.0px 0.0px",
+  "linhas": 3,
+  "balao_ok": true,
+  "arte": "artes/2027-01-01/0101_brics.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-01/0101_brics.jpg"
  }
 ]
