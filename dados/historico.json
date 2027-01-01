@@ -4584,5 +4584,33 @@
   "fonte": "O Tempo",
   "arte": "artes/2027-01-01/0101_tijuca.jpg",
   "media_id": "17997817470074137"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "13:16",
+  "id": "0101_quina",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "GRANDE BH",
+  "titulo": "Mega da Virada: 3 apostas de Sabará e 1 de Vespasiano acertam a quina; veja valores",
+  "titulo_orig": "Resultado Mega da Virada: veja as apostas de MG premiadas",
+  "link": "https://www.itatiaia.com.br/brasil/brasil-geral/resultado-mega-da-virada-veja-as-apostas-de-mg-premiadas/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2027-01-01/0101_quina.jpg",
+  "media_id": "17954041830380122"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "13:16",
+  "id": "0101_afoga40",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "MINAS GERAIS",
+  "titulo": "Minas tem 40 mortes por afogamento em 27 dias; veja os cuidados em rios e lagoas",
+  "titulo_orig": "Em 27 dias, bombeiros registram 40 mortes por afogamento em Minas Gerais",
+  "link": "https://www.otempo.com.br/cidades/2027/1/1/em-27-dias-bombeiros-registram-40-mortes-por-afogamento-em-minas-gerais",
+  "fonte": "O Tempo",
+  "arte": "artes/2027-01-01/0101_afoga40.jpg",
+  "media_id": "SITE"
  }
 ]
