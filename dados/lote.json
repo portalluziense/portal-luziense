@@ -1,54 +1,29 @@
 [
  {
-  "id": "0101_icmscultural",
-  "link": "https://www.agenciaminas.mg.gov.br/noticia/governo-de-minas-repassa-r-619-milhoes-aos-municipios-e-fortalece-a-preservacao-do-patrimonio-cultural-e-das-tradicoes-do-estado",
-  "titulo": "Santa Luzia sobe para o 4º lugar da Grande BH no ranking do patrimônio cultural",
-  "titulo_orig": "Governo de Minas repassa R$ 619 milhões aos municípios e fortalece a preservação do patrimônio cultural",
-  "fonte": "Iepha-MG e Agência Minas",
-  "ed": "CENTRO HISTÓRICO",
-  "assunto": [
-   0.25,
-   0.32,
-   0.74,
-   0.61
-  ],
-  "bloco": "rmbh",
-  "portal": "luziense",
-  "concorrente": false,
-  "gnews": false,
-  "prio": 1,
-  "foto": "fotos/0101_icmscultural.jpg",
-  "legenda": "⛪ O centro histórico rende pontos para Santa Luzia, e a cidade subiu no ranking do patrimônio.\n\nSanta Luzia fechou a pontuação final do ICMS Patrimônio Cultural de 2027 com 23,89 pontos. Na tabela de 2026, eram 20,61. Com isso, passou do 5º para o 4º lugar entre as 34 cidades da Grande BH, atrás de Sabará (28,59), Caeté (27,52) e Nova Lima (25,46). No estado, foi da 64ª para a 33ª posição. O ranking foi montado pelo Portal Luziense com as tabelas do Iepha-MG.\n\nPor que isso importa? A pontuação define a parte do ICMS que o Estado repassa a cada município pelo cuidado com o patrimônio. O valor que Santa Luzia vai receber em 2027 não está na tabela.\n\nO que mais pesou foi a nota dos tombamentos: 11,33 pontos. O centro histórico é tombado pelo Estado desde 1998. Já as notas de política cultural e de inventário caíram em relação ao ano anterior.\n\nNesta sexta (1º), o governo de Minas informou que o programa repassou mais de R$ 619 milhões às cidades mineiras entre 2023 e 2026.\n\nQual lugar do centro histórico você mais gosta? Conta nos comentários.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #PatrimonioCultural #CentroHistorico\n\nFonte da foto: Acervo Iepha-MG (arquivo)\nFonte da matéria: Iepha-MG e Agência Minas",
-  "foco": "-465.0px 0.0px",
-  "linhas": 3,
-  "balao_ok": true,
-  "arte": "artes/2027-01-01/0101_icmscultural.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-01/0101_icmscultural.jpg"
- },
- {
-  "id": "0101_parques",
-  "link": "https://prefeitura.pbh.gov.br/noticias/programacao-de-ferias-nos-parques-vai-oferecer-atividades-gratuitas-em-19-areas-verdes-de",
-  "titulo": "Férias de graça: 19 parques de BH terão trilhas, música e oficinas a partir do dia 5",
-  "titulo_orig": "Programação de Férias nos Parques vai oferecer atividades gratuitas em 19 áreas verdes de BH",
-  "fonte": "Prefeitura de Belo Horizonte",
+  "id": "0101_buritis",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/moradores-da-grande-bh-relatam-falta-de-agua-nesta-sexta-feira-1o-apos-festas-de-fim-de-ano/",
+  "titulo": "Falta água no Buritis, em BH, no 1º dia do ano; Copasa prevê volta até as 21h de hoje",
+  "titulo_orig": "Moradores relatam falta de água em BH e em cidades da região metropolitana em plena onda de calor",
+  "fonte": "Itatiaia",
   "ed": "BELO HORIZONTE",
   "assunto": [
-   0.15,
-   0.3,
-   0.66,
-   0.58
+   0.44,
+   0.27,
+   0.65,
+   0.625
   ],
   "bloco": "rmbh",
   "portal": "luziense",
   "concorrente": false,
   "gnews": false,
   "prio": 3,
-  "foto": "fotos/0101_parques.jpg",
-  "legenda": "🌳 Férias sem gastar: 19 parques de BH terão atrações gratuitas em janeiro.\n\nA programação da Prefeitura de BH começa na terça (5) e vai até o dia 31, com trilhas guiadas, gincanas, oficinas esportivas, música e exposições. Tudo é aberto ao público, mas algumas atividades pedem inscrição.\n\nPara quem sai de Santa Luzia, veja opções nas regiões Norte, Nordeste e Pampulha:\n\n📍 12/1, das 9h às 11h: gincana no Parque Lagoa do Nado (Itapoã)\n📍 12/1, das 14h às 16h: gincana no Parque do Brejinho (São Francisco)\n📍 16/1, das 9h às 12h: Projeto Cativeiro no Parque Ecológico da Pampulha\n📍 23/1, das 8h às 12h: oficina sobre abelhas no Parque Primeiro de Maio (com inscrição)\n📍 30/1, das 10h às 13h: Projeto Ambientar no Parque Nossa Senhora da Piedade (Aarão Reis)\n\nSe chover, as atividades podem ser canceladas. Confira a agenda no site da Prefeitura de BH antes de sair de casa.\n\nMarque quem vai com você e leia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BeloHorizonte #Ferias\n\nFonte da foto: Divulgação / PBH (arquivo)\nFonte da matéria: Prefeitura de Belo Horizonte",
-  "foco": "-189.0px 0.0px",
+  "foto": "fotos/0101_buritis.jpg",
+  "legenda": "🚰 Ano novo com torneira seca: moradores do Buritis, na Região Oeste de BH, relatam falta de água nesta sexta-feira (1º).\n\nO problema começou pela manhã, depois das festas de réveillon e em plena onda de calor. A Copasa informou que faz uma manutenção na rede que atende a região e que a água deve voltar até as 21h de hoje.\n\nTambém há relatos em Contagem (Eldorado e Nova Contagem) e em bairros de Esmeraldas, como São Pedro, Santa Cecília, São Francisco de Assis e Alexandria. Nesses lugares, moradores dizem que a falta de água já dura dias. Sobre essas cidades, a Itatiaia procurou a Copasa e aguardava resposta quando publicou a reportagem.\n\nSanta Luzia não aparece na lista. Se faltar água na sua casa, registre o pedido na Copasa: telefone 0800 0300 115, WhatsApp (31) 99770-7000 ou aplicativo Copasa Digital. Guarde o protocolo.\n\nE no seu bairro, a água está chegando? Conta nos comentários.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #GrandeBH #Copasa\n\nFonte da foto: Reprodução/O Tempo (arquivo)\nFonte da matéria: Rádio Itatiaia, com informações da Copasa",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2027-01-01/0101_parques.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-01/0101_parques.jpg"
+  "arte": "artes/2027-01-01/0101_buritis.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-01/0101_buritis.jpg",
+  "zoom": 104,
+  "foco": "-610.6px -54.0px"
  }
 ]
