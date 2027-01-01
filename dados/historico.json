@@ -4346,5 +4346,33 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-31/3112_iemanja.jpg",
   "media_id": "18041846774911412"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "06:17",
+  "id": "0101_calor",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Santa Luzia começa 2027 em alerta máximo de calor; aviso do Inmet vai até sábado (2)",
+  "titulo_orig": "Calor continua em MG? Veja previsão do tempo para esta sexta, 1° dia do ano | Rádio Itatiaia",
+  "link": "https://www.otempo.com.br/cidades/2026/12/31/onda-de-calor-em-mg-mantem-aviso-de-grande-perigo-ate-sabado-veja-cidades-afetadas",
+  "fonte": "O Tempo",
+  "arte": "artes/2027-01-01/0101_calor.jpg",
+  "media_id": "18141206617769707"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "06:17",
+  "id": "0101_salario",
+  "bloco": "brasil",
+  "portal": "luziense",
+  "ed": "BRASIL",
+  "titulo": "Salário mínimo de R$ 1.743 já vale; na carteira, novo valor cai até 5 de fevereiro",
+  "titulo_orig": "Quando cai o novo salário mínimo? Piso vai a R$ 1.743",
+  "link": "https://www.otempo.com.br/economia/2027/1/1/quando-cai-o-novo-salario-minimo-piso-vai-a-r-1-743",
+  "fonte": "O Tempo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
