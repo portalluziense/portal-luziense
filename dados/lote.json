@@ -50,5 +50,18 @@
   "balao_ok": true,
   "arte": "artes/2027-01-01/0101_refem.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-01/0101_refem.jpg"
+ },
+ {
+  "id": "0101_armas",
+  "so_site": true,
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "PM recupera no Taquaril armas furtadas da casa de capitão no Santa Amélia, em BH",
+  "titulo_orig": "Armas furtadas em casa de capitão da PM na Pampulha são recuperadas no Taquaril",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/armas-furtadas-em-casa-de-capitao-da-pm-na-pampulha-sao-recuperadas-no-taquaril/",
+  "fonte": "Itatiaia",
+  "foto": "fotos/0101_armas.jpg",
+  "credito_foto": "PMMG"
  }
 ]
