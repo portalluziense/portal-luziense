@@ -4612,5 +4612,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2027-01-01/0101_afoga40.jpg",
   "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "14:18",
+  "id": "0101_icmscultural",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "CENTRO HISTÓRICO",
+  "titulo": "Santa Luzia sobe para o 4º lugar da Grande BH no ranking do patrimônio cultural",
+  "titulo_orig": "Governo de Minas repassa R$ 619 milhões aos municípios e fortalece a preservação do patrimônio cultural",
+  "link": "https://www.agenciaminas.mg.gov.br/noticia/governo-de-minas-repassa-r-619-milhoes-aos-municipios-e-fortalece-a-preservacao-do-patrimonio-cultural-e-das-tradicoes-do-estado",
+  "fonte": "Iepha-MG e Agência Minas",
+  "arte": "artes/2027-01-01/0101_icmscultural.jpg",
+  "media_id": "18207050917381480"
  }
 ]
