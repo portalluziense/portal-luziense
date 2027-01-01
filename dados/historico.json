@@ -4640,5 +4640,19 @@
   "fonte": "Prefeitura de Belo Horizonte",
   "arte": "artes/2027-01-01/0101_parques.jpg",
   "media_id": "18142263016710358"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "15:16",
+  "id": "0101_buritis",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Falta água no Buritis, em BH, no 1º dia do ano; Copasa prevê volta até as 21h de hoje",
+  "titulo_orig": "Moradores relatam falta de água em BH e em cidades da região metropolitana em plena onda de calor",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/moradores-da-grande-bh-relatam-falta-de-agua-nesta-sexta-feira-1o-apos-festas-de-fim-de-ano/",
+  "fonte": "Itatiaia",
+  "arte": "artes/2027-01-01/0101_buritis.jpg",
+  "media_id": "17965187730296905"
  }
 ]
