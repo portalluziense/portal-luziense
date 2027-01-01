@@ -4458,5 +4458,33 @@
   "fonte": "Metrópoles e Gazeta de Varginha",
   "arte": "artes/2027-01-01/0101_cartorio.jpg",
   "media_id": "17879038593639906"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "09:17",
+  "id": "0101_caiaque",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "NOVA LIMA",
+  "titulo": "Bombeiros procuram homem que caiu de caiaque em lagoa de Nova Lima",
+  "titulo_orig": "Homem que não sabia nadar desaparece após cair de caiaque na Grande BH",
+  "link": "https://www.otempo.com.br/cidades/2027/1/1/homem-que-nao-sabia-nadar-desaparece-apos-cair-de-caiaque-na-grande-bh",
+  "fonte": "O Tempo e Estado de Minas",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "09:17",
+  "id": "0101_alistamento",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Alistamento militar começa hoje; mulheres de Santa Luzia ainda não podem se inscrever",
+  "titulo_orig": "Alistamento militar começa hoje; Lagoa Santa e Vespasiano têm inscrição feminina",
+  "link": "https://teclemidia.com/2027/01/01/alistamento-militar-comeca-hoje-lagoa-santa-e-vespasiano-tem-inscricao-feminina/",
+  "fonte": "Ministério da Defesa e Tecle Mídia",
+  "arte": "artes/2027-01-01/0101_alistamento.jpg",
+  "media_id": "18093908987300678"
  }
 ]
