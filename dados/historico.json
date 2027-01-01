@@ -4570,5 +4570,19 @@
   "fonte": "Viva",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "12:32",
+  "id": "0101_tijuca",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "CONTAGEM",
+  "titulo": "PM acha corpo em chamas após chamado por tiros no bairro Tijuca, em Contagem",
+  "titulo_orig": "Corpo em chamas é encontrado perto de mancha de sangue em Contagem",
+  "link": "https://www.otempo.com.br/cidades/2027/1/1/corpo-em-chamas-e-encontrado-apos-pm-encontrar-sangue-em-contagem",
+  "fonte": "O Tempo",
+  "arte": "artes/2027-01-01/0101_tijuca.jpg",
+  "media_id": "17997817470074137"
  }
 ]
