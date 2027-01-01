@@ -1,9 +1,4 @@
 {
- "noticia-0101_sofia": {
-  "quem": "robo-30992-3656",
-  "desde": 1798813154.2631452,
-  "min": 180
- },
  "noticia-0101_refem": {
   "quem": "robo-31578-8742",
   "desde": 1798814102.5405889,
@@ -37,6 +32,11 @@
  "noticia-0101_icmscultural": {
   "quem": "robo-9664-3397",
   "desde": 1798823883.6091251,
+  "min": 180
+ },
+ "noticia-0101_parques": {
+  "quem": "robo-9947-8144",
+  "desde": 1798824797.0876799,
   "min": 180
  }
 }
