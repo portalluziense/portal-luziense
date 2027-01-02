@@ -4766,5 +4766,19 @@
   "fonte": "g1, Metrópoles e ItabiraNet",
   "arte": "artes/2027-01-01/0101_novauniao.jpg",
   "media_id": "18057864215603537"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "22:17",
+  "id": "0101_taquaril",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Homem é preso suspeito de matar a tiros o cachorro do vizinho no Taquaril, em BH",
+  "titulo_orig": "Cachorro é morto a tiros por homem que achava animal de vizinho 'folgado' em BH",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/cachorro-e-morto-a-tiros-por-homem-que-achava-animal-de-vizinho-folgado-em-bh/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2027-01-01/0101_taquaril.jpg",
+  "media_id": "18383034550245423"
  }
 ]
