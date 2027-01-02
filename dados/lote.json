@@ -1,38 +1,26 @@
 [
  {
-  "id": "0201_aaraoreis",
+  "id": "0201_caete381",
   "portal": "luziense",
-  "ed": "NOVO AARÃO REIS",
+  "ed": "CAETÉ",
   "bloco": "rmbh",
-  "titulo": "Mulher é morta a tiros no Novo Aarão Reis, em BH; família diz que ela era ameaçada",
-  "titulo_orig": "Mulher que estava jurada de morte é assassinada na região Norte de BH",
-  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/mulher-que-estava-jurada-de-morte-e-assassinada-na-regiao-norte-de-bh/",
+  "titulo": "Acidente com carreta mata 1 pessoa e fecha a BR-381 em Caeté, no sentido BH",
+  "titulo_orig": "Motorista de carreta morre em acidente na BR-381, em Caeté, na Grande BH",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/motorista-de-carreta-morre-em-acidente-na-br-381-em-caete-na-grande-bh/",
   "fonte": "Rádio Itatiaia",
-  "foto": "fotos/0201_aaraoreis.jpg",
-  "credito_foto": "Divulgação / PMMG (arquivo)",
+  "foto": "fotos/0201_caete381.jpg",
+  "credito_foto": "Reprodução / Redes sociais",
   "assunto": [
-   0.46,
-   0.25,
-   0.82,
-   0.625
+   0.23,
+   0.36,
+   0.8,
+   0.6
   ],
-  "legenda": "🚔 Uma mulher de 32 anos foi morta a tiros na noite de sexta-feira (1º) no bairro Novo Aarão Reis, na região Norte de Belo Horizonte.\n\nO corpo foi encontrado na área da Ponte Dom Aquino. Segundo a Polícia Militar, moradores ouviram os disparos, mas não souberam dizer quem atirou.\n\nParentes contaram à PM que ela vinha recebendo ameaças de morte havia cerca de 3 meses, depois de um desentendimento, e que teria sido obrigada a deixar a região.\n\nA perícia recolheu um celular, 6 estojos de munição 9 milímetros e 2 projéteis. O caso vai ser investigado pelo departamento de homicídios da Polícia Civil (DHPP). Até a última atualização, ninguém havia sido preso.\n\nTem alguma informação? A denúncia é anônima pelo telefone 181.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BH #RegiãoNorte\n\nFonte da foto: Divulgação / PMMG (imagem de arquivo)\nFonte da matéria: Rádio Itatiaia\n",
-  "foco": "-900.0px 0.0px",
+  "legenda": "🚨 Uma carreta bateu na manhã deste sábado (2) na BR-381, em Caeté, na Grande BH. Uma pessoa morreu e a pista no sentido Belo Horizonte foi totalmente interditada.\n\nSegundo a Polícia Rodoviária Federal (PRF), a carreta saiu de controle, atingiu a defensa metálica e ficou atravessada na rodovia, em formato de \"L\". A PRF informou o km 411 como ponto da interdição.\n\nA vítima foi encontrada em parada cardiorrespiratória. Os bombeiros tentaram a reanimação, mas a morte foi constatada no local pelo médico da concessionária. As primeiras informações divergem: parte da imprensa diz que era o motorista, outra parte, que era uma passageira.\n\nÀs 10h, o congestionamento passava de 3 km e não havia previsão de liberação. Vai passar por ali? Confira a situação da rodovia antes de sair.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Caeté #BR381 #Trânsito\n\nFonte da foto: Reprodução / Redes sociais\nFonte da matéria: Rádio Itatiaia, Por Dentro de Minas e Metrópoles\n",
+  "foco": "0.0px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2027-01-02/0201_aaraoreis.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-02/0201_aaraoreis.jpg"
- },
- {
-  "id": "0201_betimbar",
-  "portal": "luziense",
-  "ed": "BETIM",
-  "bloco": "rmbh",
-  "so_site": true,
-  "titulo": "Adolescente de 17 anos é morto a tiros em bar no Jardim Nazareno, em Betim",
-  "titulo_orig": "Adolescente de 17 anos é morto a tiros em bar em Betim",
-  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/adolescente-de-17-anos-e-morto-a-tiros-em-bar-em-betim/",
-  "fonte": "Rádio Itatiaia",
-  "foto": "fotos/0201_betimbar.jpg"
+  "arte": "artes/2027-01-02/0201_caete381.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-02/0201_caete381.jpg"
  }
 ]
