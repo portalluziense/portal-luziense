@@ -1,9 +1,4 @@
 {
- "noticia-0201_fhemig": {
-  "quem": "robo-15191-4574",
-  "desde": 1798888715.2356322,
-  "min": 180
- },
  "noticia-0201_aaraoreis": {
   "quem": "robo-25515-3467",
   "desde": 1798892201.3410113,
@@ -18,5 +13,10 @@
   "quem": "robo-30666-7265",
   "desde": 1798899418.7194781,
   "min": 180
+ },
+ "rodada-noticias": {
+  "quem": "robo-5148-4162",
+  "desde": 1798902807.9698708,
+  "min": 55
  }
 }
