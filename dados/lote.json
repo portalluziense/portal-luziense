@@ -22,5 +22,17 @@
   "balao_ok": true,
   "arte": "artes/2027-01-02/0201_aaraoreis.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-02/0201_aaraoreis.jpg"
+ },
+ {
+  "id": "0201_betimbar",
+  "portal": "luziense",
+  "ed": "BETIM",
+  "bloco": "rmbh",
+  "so_site": true,
+  "titulo": "Adolescente de 17 anos é morto a tiros em bar no Jardim Nazareno, em Betim",
+  "titulo_orig": "Adolescente de 17 anos é morto a tiros em bar em Betim",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/adolescente-de-17-anos-e-morto-a-tiros-em-bar-em-betim/",
+  "fonte": "Rádio Itatiaia",
+  "foto": "fotos/0201_betimbar.jpg"
  }
 ]

@@ -4836,5 +4836,33 @@
   "fonte": "Diário de Contagem e PBH",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-02",
+  "hora": "09:17",
+  "id": "0201_aaraoreis",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "NOVO AARÃO REIS",
+  "titulo": "Mulher é morta a tiros no Novo Aarão Reis, em BH; família diz que ela era ameaçada",
+  "titulo_orig": "Mulher que estava jurada de morte é assassinada na região Norte de BH",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/mulher-que-estava-jurada-de-morte-e-assassinada-na-regiao-norte-de-bh/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2027-01-02/0201_aaraoreis.jpg",
+  "media_id": "18022607510988896"
+ },
+ {
+  "data": "2027-01-02",
+  "hora": "09:17",
+  "id": "0201_betimbar",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BETIM",
+  "titulo": "Adolescente de 17 anos é morto a tiros em bar no Jardim Nazareno, em Betim",
+  "titulo_orig": "Adolescente de 17 anos é morto a tiros em bar em Betim",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/adolescente-de-17-anos-e-morto-a-tiros-em-bar-em-betim/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
