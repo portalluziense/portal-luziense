@@ -1,6 +1,19 @@
 [
  {
   "bloco": "rmbh",
+  "fonte": "Teixeira em Foco",
+  "titulo": "Mãe de menino morto na Serra de Santa Luzia relata que carreta ficou sem freio antes de tombar",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVk9nRXBodXlxeUhQdnBOcW5vSEFXVk5rVlhmU1BGVnQ4aDJHVDNFbTFBS09TbnNZOVNsaEhOcEZ0UHBFM0VlWjd6c0VmdllxcWMwSEtpMUNnZHV0WUw3b1pQQTFhMWF0a1cyYzNScmJfbnkwYjFvWGVnN2J2S0N0V0pfTy00LVhNQWNKd05qRjNCbDRpLUFTXzRoUlZ5MHlYRmI5SmVPNUFuWHZ1WEdBU3FpTGptemRwYXpsdjIxcnk2QkNtUjAzbGU3SXhzRHV4?oc=5",
+  "ts": 1798878235,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 0,
+  "hora": "02/01 05:23"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "BigPB",
   "titulo": "Criança de 5 anos morre após tombamento de caminhão na BR-230, em Santa Luzia",
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZUNqYk5MRkpNaDFiaUxNMk15ajFCeVQtYS1FTkhNVHNaek8ySXJFT1V2QVoycGtPd2Z4T0tMVlZwUjhrQkJqaC1YMU5POHlzcUVuV0pTVkZUNUtpcS1fUGRmbk5SaGtacXJoUHFKeFA0VFJUSDd2eGFYU1EzV3U3QTQ3VTh5a1pENHM4SFo2NEp0VVJERGxHZ0pIaFo5U28?oc=5",
@@ -9,21 +22,21 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 0,
+  "n": 1,
   "hora": "01/01 21:02"
  },
  {
   "bloco": "rmbh",
-  "fonte": "Crusoé",
-  "titulo": "Em Minas Gerais, Jaboticatubas esconde cânion raro com pedalada e descida a pé após limite do ICMBio",
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UbnF6SExKRmp0WTFneGRtLW1BVU5tYjFTb1E4by1rdGZrZVU2c0cwby1NZkg4SHRja2RDZTBMMG9BWXNVOUFWVUtXU0pxdW9sNld5UTJncnJVOUd5NWV4R213Wm8xdW84X2RWdmE1TWhGcmZGeHlF?oc=5",
-  "ts": 1798844340,
+  "fonte": "Viana TV",
+  "titulo": "Santa Luzia FC procura começar 2027 com uma vitória na Maia",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc2Y5UlltUG5mdDhzVThSUDRHMEZZNlVYSGYxenJIai1qc24yOWJXYUcwNEVHNDduRXdHSDY0Ri1aLTdqS2taenhnMFJFeG9jSFhFQk1rOFB2SzdUTE5waV9YbGQtOUFpM3BkVEJsX0p2OUJScFdZYkdnV1NOWjZBOWlCNk1UUQ?oc=5",
+  "ts": 1798846620,
   "gnews": true,
   "concorrente": false,
-  "prio": 2,
+  "prio": 1,
   "ja_no_site": false,
-  "n": 1,
-  "hora": "01/01 19:59"
+  "n": 2,
+  "hora": "01/01 20:37"
  },
  {
   "bloco": "rmbh",
@@ -35,34 +48,8 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 2,
-  "hora": "01/01 18:10"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "BH 24 Horas",
-  "titulo": "Amigos e colegas se despedem de reboquista morto em acidente na MG-010, na Grande BH",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRTJHTUFIdXZ4czNxVHB3QkF1b1ZWaTRFQmZhMGdrN2d0Z3ZqekVwakxmaWwwLXVQUWpVSDQ4NDBrNk1VeGZ1bkZqTkduRUFFRnBiUmNsN3A0ZXFfWnBjbGlJQUJsQ21ONXNNbElTTzhFbUd4WTdQNEF5YXgyUm9lZGxMT2VuZmxGNF9BTGc2RnpqWVhFWnJkWTJRY3JCZFMwT3hEeGtpakdLQ0FGZUhUV0pEQVk2WHJjZ0FmekFxZjA1UXBjUzJqTHRQc09KV2s?oc=5",
-  "ts": 1798829376,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
   "n": 3,
-  "hora": "01/01 15:49"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Por Dentro de Tudo",
-  "titulo": "Perseguição no Centro de Vespasiano termina com motorista detido na manhã do Ano-Novo",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS0lmdThIVzRHZ29HR3NFYWNCRmF3bTduY1EzUFh2ZzBNMV9mbjZCdzJhZlF6amhfSWo5dmhlWkFLaXZlVTFaRVE4WWhvVFI0U1hFMDNOSmFweFBmQzdBS1haWHY4bjdCZEpIZFR4dzBSMmVHb0ZqN0JzV0NmSi1hNmdNdUI1SFAtSU5KR0gybjItSy1abXA3cl93VnVYWmM3d0NGYVh5ckJXUkRESWVVajQxWEw2Z3dF?oc=5",
-  "ts": 1798825800,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
-  "n": 4,
-  "hora": "01/01 14:50"
+  "hora": "01/01 18:10"
  },
  {
   "bloco": "rmbh",
@@ -74,7 +61,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 5,
+  "n": 4,
   "hora": "01/01 13:57"
  },
  {
@@ -87,7 +74,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 6,
+  "n": 5,
   "hora": "01/01 13:18"
  },
  {
@@ -100,7 +87,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 7,
+  "n": 6,
   "hora": "01/01 12:22"
  },
  {
@@ -113,33 +100,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 8,
+  "n": 7,
   "hora": "01/01 11:18"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Conexão 424",
-  "titulo": "Quebra-mola inacabado gera riscos no bairro Santa Rita, em Santa Luzia",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdFQzZDZOb3JxRGFOM3p5WEpiWWhUZ2ZsVkxmTnNqYW41aThMWklRcmNvSjVSaDBHWkJjOVBOdmZLYUVvNlVsMDlXRlF4d0JqVzRDYVlBNGRMeEFMSlllbXRGUUdqMTNnVWFpRjJVWVhSdGFkX05ZVW1FVEF5a0hCaFNkelpQM2ppZ1F2VVhrUS1ra2ZQUHJUMHZDbw?oc=5",
-  "ts": 1798794219,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 9,
-  "hora": "01/01 06:03"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Conexão 424",
-  "titulo": "Moradores alertam sobre buraco perigoso na Rua Nova, em Santa Luzia",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVUtGMUxkWEdFOXNKMjJxUXBmaXkwcXQzYkVmNlFtRkg1ZFlIZUVXWnB1bmlDSENXNGFraENNbGZENGt0ZlhpZDBSWkgxd2p1SEdfOEZOZ3hhT0VTV2NfTGN6UVVqY2lJZ1EzQW1DNFk3YzZKN1BkZ0NHTXpHMjZBUG1BLUFXY1JiSkNWbkVZTDMwNFBJZjZLS3BWS2g?oc=5",
-  "ts": 1798773797,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 10,
-  "hora": "01/01 00:23"
  }
 ]

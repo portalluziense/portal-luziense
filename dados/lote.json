@@ -1,28 +1,28 @@
 [
  {
-  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/cachorro-e-morto-a-tiros-por-homem-que-achava-animal-de-vizinho-folgado-em-bh/",
-  "titulo": "Homem é preso suspeito de matar a tiros o cachorro do vizinho no Taquaril, em BH",
-  "titulo_orig": "Cachorro é morto a tiros por homem que achava animal de vizinho 'folgado' em BH",
-  "fonte": "Rádio Itatiaia",
+  "link": "https://g1.globo.com/mg/minas-gerais/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-santa-luzia-mg-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml",
+  "titulo": "Santa Luzia pode ter chuva hoje à noite; máxima deve cair de 32°C para 25°C até dia 9",
+  "titulo_orig": "Previsão do tempo hoje para Santa Luzia (MG): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+  "fonte": "g1 / Climatempo",
   "bloco": "rmbh",
   "concorrente": false,
   "gnews": false,
-  "id": "0101_taquaril",
-  "foto": "fotos/0101_taquaril.jpg",
-  "credito_foto": "PMMG (arquivo)",
+  "id": "0201_chuvanoite",
+  "foto": "fotos/0201_chuvanoite.jpg",
+  "credito_foto": "Arquivo / Itatiaia",
   "portal": "luziense",
-  "ed": "BELO HORIZONTE",
+  "ed": "SANTA LUZIA",
   "assunto": [
-   0.03,
-   0.14,
-   0.83,
-   0.5
+   0.38,
+   0.12,
+   0.72,
+   0.58
   ],
-  "legenda": "🚨 Um cachorro foi morto a tiros nesta sexta-feira (1º) no bairro Taquaril, na Região Leste de Belo Horizonte. O suspeito foi preso em flagrante por maus-tratos a animais.\n\nSegundo a Polícia Militar, moradores avisaram que um homem armado atirava para o alto no meio da rua. De acordo com o relato do sargento Eber Pires, ele reclamou do cachorro de um vizinho, que chamou de \"folgado\", e atirou várias vezes no animal, que morreu.\n\nOs militares foram até a casa do suspeito e informaram ter encontrado 2 armas de fogo e uma substância semelhante à maconha. Ainda segundo a PM, ele já tinha passagens pela polícia. A perícia foi chamada e o caso segue para investigação. O nome dele não foi divulgado.\n\nMaltratar cães e gatos é crime, com pena de 2 a 5 anos de prisão, multa e proibição da guarda. Se o animal morre, a pena pode aumentar em até um terço. Viu um caso acontecendo agora? Ligue 190. Para denunciar sem se identificar, o telefone é o 181.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #GrandeBH #BeloHorizonte #MausTratosÉCrime\n\nFonte da foto: PMMG (imagem de arquivo)\nFonte da matéria: Rádio Itatiaia, com informações da Polícia Militar",
-  "foco": "-40.5px 0.0px",
+  "legenda": "🌧️ A chuva pode dar as caras em Santa Luzia ainda hoje. A previsão para este sábado (2) é de sol, com nuvens aumentando ao longo do dia e pancadas com trovoadas à noite.\n\nSegundo a Climatempo, em dados publicados pelo g1, a chance de chuva na cidade é de 63%, com volume pequeno, de cerca de 3 milímetros. Os termômetros devem ficar entre 21°C e 32°C.\n\nO domingo (3) repete a receita: muitas nuvens e pancadas à noite, com máxima de 32°C. A partir de segunda (4), a previsão indica chuva rápida durante o dia e à noite. A máxima deve baixar aos poucos: 28°C na terça (5), 27°C na quarta (6) e 25°C no outro sábado (9). Os números dos últimos dias ainda podem mudar.\n\nAntes da chuva, vale recolher a roupa do varal e conferir calhas e ralos. Com raios e vento forte, não se abrigue embaixo de árvore. Em emergência, ligue 199 (Defesa Civil) ou 193 (Bombeiros).\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #PrevisãoDoTempo #Chuva #GrandeBH\n\nFonte da foto: Arquivo / Itatiaia (imagem de arquivo, feita em Belo Horizonte)\nFonte da matéria: g1, com dados da Climatempo",
+  "foco": "-780.0px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2027-01-01/0101_taquaril.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-01/0101_taquaril.jpg"
+  "arte": "artes/2027-01-02/0201_chuvanoite.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-02/0201_chuvanoite.jpg"
  }
 ]
