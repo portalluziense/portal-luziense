@@ -1,28 +1,28 @@
 [
  {
-  "link": "https://www.otempo.com.br/cidades/2027/1/1/corpo-de-homem-que-caiu-de-caiaque-em-nova-lima-e-encontrado",
-  "titulo": "Bombeiros acham corpo de homem de 33 anos que caiu de caiaque em lagoa de Nova Lima",
-  "titulo_orig": "Corpo de homem que caiu de caiaque em Nova Lima é encontrado",
-  "fonte": "O Tempo, Itatiaia e Estado de Minas",
+  "link": "https://teclemidia.com/2027/01/02/fhemig-abre-inscricoes-na-segunda-para-enfermeiros-e-tecnicos-em-dois-hospitais-de-bh/",
+  "titulo": "Fhemig abre na segunda (4) seleção para enfermeiro e técnico em 2 hospitais de BH",
+  "titulo_orig": "Fhemig abre inscrições na segunda para enfermeiros e técnicos em dois hospitais de BH",
+  "fonte": "Fhemig e Tecle Mídia",
   "bloco": "rmbh",
   "concorrente": false,
   "gnews": false,
-  "id": "0101_caiaque",
-  "foto": "fotos/0201_caiaque.jpg",
-  "credito_foto": "CBMMG / Divulgação",
+  "id": "0201_fhemig",
+  "foto": "fotos/0201_fhemig.jpg",
+  "credito_foto": "Rafael Mendes / SES-MG (arquivo)",
   "portal": "luziense",
-  "ed": "NOVA LIMA",
+  "ed": "BELO HORIZONTE",
   "assunto": [
-   0.35,
-   0.33,
-   0.78,
-   0.46
+   0.14,
+   0.13,
+   0.6,
+   0.62
   ],
-  "legenda": "🕯️ Terminou de forma triste a busca pelo homem que caiu de um caiaque em Nova Lima, na Grande BH: o Corpo de Bombeiros encontrou o corpo dele na tarde de sexta-feira (1º).\n\nO homem tinha 33 anos e estava desaparecido desde a noite de quinta-feira (31), em uma lagoa no balneário Água Limpa. O corpo foi localizado por volta das 13h, a cerca de oito metros de profundidade.\n\nOs bombeiros começaram a procurar ainda na quinta, mas pararam por volta das 22h por falta de visibilidade e voltaram na manhã seguinte. Segundo a corporação, familiares contaram que ele não sabia nadar e tinha consumido bebida alcoólica antes de entrar na água. A Polícia Militar ficou no local para o trabalho da perícia da Polícia Civil.\n\nVai aproveitar o calor em lagoa, rio ou represa? Use sempre o colete salva-vidas, não entre na água depois de beber e evite lugares que você não conhece. Em emergência, ligue 193.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #NovaLima #GrandeBH\n\nFonte da foto: CBMMG / Divulgação\nFonte da matéria: O Tempo, Itatiaia e Estado de Minas",
-  "foco": "0.0px -107.1px",
+  "legenda": "🩺 Atenção, enfermeiros e técnicos de enfermagem: a Fhemig abre na segunda-feira (4), às 9h, as inscrições para trabalhar em dois hospitais de Belo Horizonte.\n\nSão 4 vagas, mais cadastro de reserva: 1 de enfermeiro e 2 de técnico no Hospital Júlia Kubitschek, e 1 de técnico no Hospital Alberto Cavalcanti. Não há prova: a seleção tem análise de currículo e entrevista.\n\nO vencimento básico é de R$ 4.204,52 para enfermeiro (40 horas por semana). Para técnico, é de R$ 2.131,08 (40 horas) ou R$ 1.691,01 (30 horas). O regulamento prevê ainda ajuda de custo e gratificação.\n\nO contrato é temporário, de 12 meses, e pode ser prorrogado por mais 12. A inscrição é só pela internet, no site da Fhemig, até as 17h de sexta-feira (8).\n\nConhece alguém da enfermagem aqui em Santa Luzia? Marque nos comentários.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Emprego #Enfermagem #GrandeBH\n\nFonte da foto: Rafael Mendes / SES-MG (arquivo)\nFonte da matéria: Fhemig e Tecle Mídia",
+  "foco": "-209.3px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2027-01-02/0101_caiaque.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-02/0101_caiaque.jpg"
+  "arte": "artes/2027-01-02/0201_fhemig.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-02/0201_fhemig.jpg"
  }
 ]
