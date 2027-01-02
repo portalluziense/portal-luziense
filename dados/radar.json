@@ -1,16 +1,16 @@
 [
  {
   "bloco": "rmbh",
-  "fonte": "Notícias Copasa",
-  "titulo": "Falha elétrica no Sistema Produtor Rio das Velhas afeta abastecimento de água em Belo Horizonte, Santa Luzia e Sabará",
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQW54YlJob3p1LVFOX0xIY25NeUVZY0FPT2JVTFpIMjVWeWdvMWF2U3hnaTFlMUJnYVc3WFZOZHAzQzBHVjNuc2ZNX0h1cEp1YnZFOFhlOEtYV2xsOE1wSlM1bnRlaVNMTzNBUENlWTl0OUFTYllnT3p0emVySHV4Z2hkaXY3LVBjcFR4eEVWeDdOYl9GWmtuWTdiX2liNHlQMUdycFZwVHI5cFR5Y21uYnhZRktKenhNZGcwLVFsdkhMRlBxaC1fZ24zMVB3TktLYUozb3FlcjBHVElX?oc=5",
-  "ts": 1798844801,
+  "fonte": "BigPB",
+  "titulo": "Criança de 5 anos morre após tombamento de caminhão na BR-230, em Santa Luzia",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZUNqYk5MRkpNaDFiaUxNMk15ajFCeVQtYS1FTkhNVHNaek8ySXJFT1V2QVoycGtPd2Z4T0tMVlZwUjhrQkJqaC1YMU5POHlzcUVuV0pTVkZUNUtpcS1fUGRmbk5SaGtacXJoUHFKeFA0VFJUSDd2eGFYU1EzV3U3QTQ3VTh5a1pENHM4SFo2NEp0VVJERGxHZ0pIaFo5U28?oc=5",
+  "ts": 1798848122,
   "gnews": true,
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
   "n": 0,
-  "hora": "01/01 20:06"
+  "hora": "01/01 21:02"
  },
  {
   "bloco": "rmbh",
@@ -40,6 +40,19 @@
  },
  {
   "bloco": "rmbh",
+  "fonte": "g1.globo.com",
+  "titulo": "Mulher morre após carro perder controle em ultrapassagem na BR-381, na Grande BH; VÍDEO",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2027/01/01/mulher-morre-apos-carro-perder-controle-em-ultrapassagem-na-br-381-na-grande-bh-video.ghtml",
+  "ts": 1798826340,
+  "gnews": false,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 3,
+  "hora": "01/01 14:59"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Por Dentro de Tudo",
   "titulo": "Perseguição no Centro de Vespasiano termina com motorista detido na manhã do Ano-Novo",
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS0lmdThIVzRHZ29HR3NFYWNCRmF3bTduY1EzUFh2ZzBNMV9mbjZCdzJhZlF6amhfSWo5dmhlWkFLaXZlVTFaRVE4WWhvVFI0U1hFMDNOSmFweFBmQzdBS1haWHY4bjdCZEpIZFR4dzBSMmVHb0ZqN0JzV0NmSi1hNmdNdUI1SFAtSU5KR0gybjItSy1abXA3cl93VnVYWmM3d0NGYVh5ckJXUkRESWVVajQxWEw2Z3dF?oc=5",
@@ -48,21 +61,8 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 3,
-  "hora": "01/01 14:50"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "Diamante Online",
-  "titulo": "Criança de 5 anos morre após caminhão tombar na Serra de Santa Luzia",
-  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY2o0alpEYVNOZndJWjBnSmVLcDI0NEdlVEJ3MEYyZ2dLN3BxY2wwWDJmNk9pSVhwVTU3NTFqRWxWM3UzQVZSb1FLYjUzV2xiNXdmZmJUeTJUa2Viemh2VUxHVWlvZUItT0V0M0k1cE1fVktHbFA3bGJJUF9DTFI4T0pYbnBpS3JLT2JIaGJnUVA0aDBJQlZSUGVqZDBXNjJvMlRmS0lIZ096anJHcmlkRjdQendsUEYyMnBFMjFKOTZjTWdGOEw2MGxUTHFnc18waVRiQzlGdw?oc=5",
-  "ts": 1798822920,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
   "n": 4,
-  "hora": "01/01 14:02"
+  "hora": "01/01 14:50"
  },
  {
   "bloco": "rmbh",
@@ -105,6 +105,19 @@
  },
  {
   "bloco": "rmbh",
+  "fonte": "Teixeira em Foco",
+  "titulo": "Menino de 5 anos morre após carreta tombar na Serra de Santa Luzia; irmão gêmeo e pais ficam feridos",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTkJzbHV2eUdnYjJXWDZtakoyVHk2R1huVjBmbTVGU1hiYUk0VmFPT0RSeXdEWV91M1lXblJFODNPSWc0Z1BzNTM3TmNueWEzc0d5MlduWUc5MVR2MWoyQ1pNSDFSV2VnUEZHa29lR0pqVzBqYU5JdkVlX2pLRFplYWcxdmRRMmNjeG9vdGFqV1VxLXFLSWs5aGFOWUptcnB5X3lVUGYtRmNxcmhoOTNBMjZLRGpTaG5yZGNTYV9ELUpmTVZqZUtlVVpjTWYtSE9xUVhNWDZGUQ?oc=5",
+  "ts": 1798816976,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 1,
+  "ja_no_site": false,
+  "n": 8,
+  "hora": "01/01 12:22"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Cariri em Ação",
   "titulo": "Reeleito por unanimidade, Félix Júnior toma posse para segundo mandato à frente da Câmara de Santa Luzia nesta sexta-feira",
   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNUNvYXlOQW9sQlRmZGU0UzQzbWtaOVpINmtYck5jYkRzSDFmUUZCQzNOMnh3a3BKaXVmLXlDUjI1OWNkYW5WNEJiWmIyVWlxbndnNXdDeWU5YmxTNHlWSUZyWEN1X1QtVEdJa3hueFduZ1VTRFNtS1M4ZVJkdFpmYm9wSHVXaWh3aVp2OHBaSlN0RlMwVTQ2SW1ya1Z0Q0xqRDd2U3FPc0pLdjhqUk43RVl4bmVTc0tTS1NibGRtOS14WmV4eld2Um5KX2xESGtyQmpEVGFDUnE0a0pUMENzM295MXlFLThDUUtpRDVYVWNveTVCTkJ3?oc=5",
@@ -113,7 +126,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 8,
+  "n": 9,
   "hora": "01/01 11:18"
  },
  {
@@ -126,7 +139,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 9,
+  "n": 10,
   "hora": "01/01 06:03"
  },
  {
@@ -139,7 +152,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 10,
+  "n": 11,
   "hora": "01/01 00:23"
  }
 ]
