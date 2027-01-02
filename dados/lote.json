@@ -1,39 +1,26 @@
 [
  {
-  "link": "https://teclemidia.com/2027/01/02/fhemig-abre-inscricoes-na-segunda-para-enfermeiros-e-tecnicos-em-dois-hospitais-de-bh/",
-  "titulo": "Fhemig abre na segunda (4) seleção para enfermeiro e técnico em 2 hospitais de BH",
-  "titulo_orig": "Fhemig abre inscrições na segunda para enfermeiros e técnicos em dois hospitais de BH",
-  "fonte": "Fhemig e Tecle Mídia",
-  "bloco": "rmbh",
-  "concorrente": false,
-  "gnews": false,
-  "id": "0201_fhemig",
-  "foto": "fotos/0201_fhemig.jpg",
-  "credito_foto": "Rafael Mendes / SES-MG (arquivo)",
+  "id": "0201_aaraoreis",
   "portal": "luziense",
-  "ed": "BELO HORIZONTE",
+  "ed": "NOVO AARÃO REIS",
+  "bloco": "rmbh",
+  "titulo": "Mulher é morta a tiros no Novo Aarão Reis, em BH; família diz que ela era ameaçada",
+  "titulo_orig": "Mulher que estava jurada de morte é assassinada na região Norte de BH",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/mulher-que-estava-jurada-de-morte-e-assassinada-na-regiao-norte-de-bh/",
+  "fonte": "Rádio Itatiaia",
+  "foto": "fotos/0201_aaraoreis.jpg",
+  "credito_foto": "Divulgação / PMMG (arquivo)",
   "assunto": [
-   0.14,
-   0.13,
-   0.6,
-   0.62
+   0.46,
+   0.25,
+   0.82,
+   0.625
   ],
-  "legenda": "🩺 Atenção, enfermeiros e técnicos de enfermagem: a Fhemig abre na segunda-feira (4), às 9h, as inscrições para trabalhar em dois hospitais de Belo Horizonte.\n\nSão 4 vagas, mais cadastro de reserva: 1 de enfermeiro e 2 de técnico no Hospital Júlia Kubitschek, e 1 de técnico no Hospital Alberto Cavalcanti. Não há prova: a seleção tem análise de currículo e entrevista.\n\nO vencimento básico é de R$ 4.204,52 para enfermeiro (40 horas por semana). Para técnico, é de R$ 2.131,08 (40 horas) ou R$ 1.691,01 (30 horas). O regulamento prevê ainda ajuda de custo e gratificação.\n\nO contrato é temporário, de 12 meses, e pode ser prorrogado por mais 12. A inscrição é só pela internet, no site da Fhemig, até as 17h de sexta-feira (8).\n\nConhece alguém da enfermagem aqui em Santa Luzia? Marque nos comentários.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Emprego #Enfermagem #GrandeBH\n\nFonte da foto: Rafael Mendes / SES-MG (arquivo)\nFonte da matéria: Fhemig e Tecle Mídia",
-  "foco": "-209.3px 0.0px",
+  "legenda": "🚔 Uma mulher de 32 anos foi morta a tiros na noite de sexta-feira (1º) no bairro Novo Aarão Reis, na região Norte de Belo Horizonte.\n\nO corpo foi encontrado na área da Ponte Dom Aquino. Segundo a Polícia Militar, moradores ouviram os disparos, mas não souberam dizer quem atirou.\n\nParentes contaram à PM que ela vinha recebendo ameaças de morte havia cerca de 3 meses, depois de um desentendimento, e que teria sido obrigada a deixar a região.\n\nA perícia recolheu um celular, 6 estojos de munição 9 milímetros e 2 projéteis. O caso vai ser investigado pelo departamento de homicídios da Polícia Civil (DHPP). Até a última atualização, ninguém havia sido preso.\n\nTem alguma informação? A denúncia é anônima pelo telefone 181.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #BH #RegiãoNorte\n\nFonte da foto: Divulgação / PMMG (imagem de arquivo)\nFonte da matéria: Rádio Itatiaia\n",
+  "foco": "-900.0px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2027-01-02/0201_fhemig.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-02/0201_fhemig.jpg"
- },
- {
-  "id": "0201_alimentador",
-  "bloco": "rmbh",
-  "portal": "luziense",
-  "ed": "BELO HORIZONTE",
-  "so_site": true,
-  "titulo": "Ônibus alimentador de BH passa a custar R$ 3 neste sábado (2); antes era R$ 6",
-  "titulo_orig": "Ônibus alimentador de Belo Horizonte cai para R$ 3 a partir de sábado (2/1)",
-  "link": "https://www.diariodecontagem.com.br/Materia/21297/3/onibus-alimentador-de-belo-horizonte-cai-para-r-3-a-partir-de-sabado-21/",
-  "fonte": "Diário de Contagem e PBH"
+  "arte": "artes/2027-01-02/0201_aaraoreis.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-02/0201_aaraoreis.jpg"
  }
 ]
