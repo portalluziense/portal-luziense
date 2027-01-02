@@ -24,5 +24,16 @@
   "balao_ok": true,
   "arte": "artes/2027-01-02/0201_fhemig.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-02/0201_fhemig.jpg"
+ },
+ {
+  "id": "0201_alimentador",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "so_site": true,
+  "titulo": "Ônibus alimentador de BH passa a custar R$ 3 neste sábado (2); antes era R$ 6",
+  "titulo_orig": "Ônibus alimentador de Belo Horizonte cai para R$ 3 a partir de sábado (2/1)",
+  "link": "https://www.diariodecontagem.com.br/Materia/21297/3/onibus-alimentador-de-belo-horizonte-cai-para-r-3-a-partir-de-sabado-21/",
+  "fonte": "Diário de Contagem e PBH"
  }
 ]
