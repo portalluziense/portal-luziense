@@ -4864,5 +4864,33 @@
   "fonte": "Rádio Itatiaia",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-02",
+  "hora": "10:16",
+  "id": "0201_caete381",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "CAETÉ",
+  "titulo": "Acidente com carreta mata 1 pessoa e fecha a BR-381 em Caeté, no sentido BH",
+  "titulo_orig": "Motorista de carreta morre em acidente na BR-381, em Caeté, na Grande BH",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/motorista-de-carreta-morre-em-acidente-na-br-381-em-caete-na-grande-bh/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2027-01-02/0201_caete381.jpg",
+  "media_id": "18126334249978432"
+ },
+ {
+  "data": "2027-01-02",
+  "hora": "10:19",
+  "id": "0201_solar",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "CENTRO",
+  "titulo": "D. Pedro II já se hospedou em Santa Luzia; desenho feito por ele rendeu título à cidade",
+  "titulo_orig": "A noite em que o imperador dormiu em Santa Luzia",
+  "link": "https://www.santaluzia.mg.gov.br/cultura/visita-do-imperador-a-santa-luzia/",
+  "fonte": "Prefeitura de Santa Luzia",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]

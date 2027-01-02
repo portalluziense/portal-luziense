@@ -22,5 +22,17 @@
   "balao_ok": true,
   "arte": "artes/2027-01-02/0201_caete381.jpg",
   "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-02/0201_caete381.jpg"
+ },
+ {
+  "id": "0201_solar",
+  "portal": "luziense",
+  "ed": "CENTRO",
+  "bloco": "rmbh",
+  "so_site": true,
+  "titulo": "D. Pedro II já se hospedou em Santa Luzia; desenho feito por ele rendeu título à cidade",
+  "titulo_orig": "A noite em que o imperador dormiu em Santa Luzia",
+  "link": "https://www.santaluzia.mg.gov.br/cultura/visita-do-imperador-a-santa-luzia/",
+  "fonte": "Prefeitura de Santa Luzia",
+  "foto": "fotos/0201_solar.jpg"
  }
 ]
