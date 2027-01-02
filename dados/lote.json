@@ -1,28 +1,28 @@
 [
  {
-  "link": "https://tmc.com.br/esporte/cruzeiro-faz-106-anos-veja-como-o-clube-vai-comemorar-o-aniversario/",
-  "titulo": "Cruzeiro faz 106 anos hoje: tem missa às 19h e festa aberta à torcida no Barro Preto",
-  "titulo_orig": "Cruzeiro faz 106 anos: veja como o clube vai comemorar o aniversário",
-  "fonte": "TMC",
+  "link": "https://www.otempo.com.br/cidades/2027/1/1/corpo-de-homem-que-caiu-de-caiaque-em-nova-lima-e-encontrado",
+  "titulo": "Bombeiros acham corpo de homem de 33 anos que caiu de caiaque em lagoa de Nova Lima",
+  "titulo_orig": "Corpo de homem que caiu de caiaque em Nova Lima é encontrado",
+  "fonte": "O Tempo, Itatiaia e Estado de Minas",
   "bloco": "rmbh",
   "concorrente": false,
   "gnews": false,
-  "id": "0201_cruzeiro106",
-  "foto": "fotos/0201_cruzeiro106.jpg",
-  "credito_foto": "Fred Magno / O Tempo",
+  "id": "0201_caiaque",
+  "foto": "fotos/0201_caiaque.jpg",
+  "credito_foto": "CBMMG / Divulgação",
   "portal": "luziense",
-  "ed": "BELO HORIZONTE",
+  "ed": "NOVA LIMA",
   "assunto": [
-   0.44,
+   0.35,
    0.33,
-   0.58,
-   0.58
+   0.78,
+   0.46
   ],
-  "legenda": "💙 Hoje é dia de festa para a torcida azul: o Cruzeiro completa 106 anos neste sábado (2), e a programação em Belo Horizonte tem missa e confraternização.\n\nA missa em ação de graças está prevista para as 19h, na Sede Social do clube, na Rua Guajajaras, 1722, no Barro Preto. São esperados dirigentes, conselheiros, sócios e torcedores.\n\nDepois, a comemoração vai para a rua. A maior torcida organizada do clube anunciou uma festa em sua sede, também no Barro Preto, com entrada liberada para qualquer cruzeirense. O horário não foi informado: vale conferir antes de sair de Santa Luzia.\n\nO clube foi fundado em 2 de janeiro de 1921 como Palestra Itália e adotou o nome Cruzeiro em 1942. Em campo, a estreia no Campeonato Mineiro é na quarta-feira (6), contra o Villa Nova, em Nova Lima, com um time de reservas e jovens da base.\n\nE aí, quem é cruzeirense em Santa Luzia? Conta nos comentários!\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Cruzeiro #BeloHorizonte\n\nFonte da foto: Fred Magno / O Tempo (imagem de arquivo)\nFonte da matéria: TMC, Terra, O Tempo e Terceiro Tempo",
-  "foco": "-491.9px 0.0px",
+  "legenda": "🕯️ Terminou de forma triste a busca pelo homem que caiu de um caiaque em Nova Lima, na Grande BH: o Corpo de Bombeiros encontrou o corpo dele na tarde de sexta-feira (1º).\n\nO homem tinha 33 anos e estava desaparecido desde a noite de quinta-feira (31), em uma lagoa no balneário Água Limpa. O corpo foi localizado por volta das 13h, a cerca de oito metros de profundidade.\n\nOs bombeiros começaram a procurar ainda na quinta, mas pararam por volta das 22h por falta de visibilidade e voltaram na manhã seguinte. Segundo a corporação, familiares contaram que ele não sabia nadar e tinha consumido bebida alcoólica antes de entrar na água. A Polícia Militar ficou no local para o trabalho da perícia da Polícia Civil.\n\nVai aproveitar o calor em lagoa, rio ou represa? Use sempre o colete salva-vidas, não entre na água depois de beber e evite lugares que você não conhece. Em emergência, ligue 193.\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #NovaLima #GrandeBH\n\nFonte da foto: CBMMG / Divulgação\nFonte da matéria: O Tempo, Itatiaia e Estado de Minas",
+  "foco": "0.0px -107.1px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2027-01-02/0201_cruzeiro106.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-02/0201_cruzeiro106.jpg"
+  "arte": "artes/2027-01-02/0201_caiaque.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-02/0201_caiaque.jpg"
  }
 ]
