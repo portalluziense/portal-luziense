@@ -1,28 +1,28 @@
 [
  {
-  "link": "https://g1.globo.com/mg/minas-gerais/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-santa-luzia-mg-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml",
-  "titulo": "Santa Luzia pode ter chuva hoje à noite; máxima deve cair de 32°C para 25°C até dia 9",
-  "titulo_orig": "Previsão do tempo hoje para Santa Luzia (MG): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
-  "fonte": "g1 / Climatempo",
+  "link": "https://tmc.com.br/esporte/cruzeiro-faz-106-anos-veja-como-o-clube-vai-comemorar-o-aniversario/",
+  "titulo": "Cruzeiro faz 106 anos hoje: tem missa às 19h e festa aberta à torcida no Barro Preto",
+  "titulo_orig": "Cruzeiro faz 106 anos: veja como o clube vai comemorar o aniversário",
+  "fonte": "TMC",
   "bloco": "rmbh",
   "concorrente": false,
   "gnews": false,
-  "id": "0201_chuvanoite",
-  "foto": "fotos/0201_chuvanoite.jpg",
-  "credito_foto": "Arquivo / Itatiaia",
+  "id": "0201_cruzeiro106",
+  "foto": "fotos/0201_cruzeiro106.jpg",
+  "credito_foto": "Fred Magno / O Tempo",
   "portal": "luziense",
-  "ed": "SANTA LUZIA",
+  "ed": "BELO HORIZONTE",
   "assunto": [
-   0.38,
-   0.12,
-   0.72,
+   0.44,
+   0.33,
+   0.58,
    0.58
   ],
-  "legenda": "🌧️ A chuva pode dar as caras em Santa Luzia ainda hoje. A previsão para este sábado (2) é de sol, com nuvens aumentando ao longo do dia e pancadas com trovoadas à noite.\n\nSegundo a Climatempo, em dados publicados pelo g1, a chance de chuva na cidade é de 63%, com volume pequeno, de cerca de 3 milímetros. Os termômetros devem ficar entre 21°C e 32°C.\n\nO domingo (3) repete a receita: muitas nuvens e pancadas à noite, com máxima de 32°C. A partir de segunda (4), a previsão indica chuva rápida durante o dia e à noite. A máxima deve baixar aos poucos: 28°C na terça (5), 27°C na quarta (6) e 25°C no outro sábado (9). Os números dos últimos dias ainda podem mudar.\n\nAntes da chuva, vale recolher a roupa do varal e conferir calhas e ralos. Com raios e vento forte, não se abrigue embaixo de árvore. Em emergência, ligue 199 (Defesa Civil) ou 193 (Bombeiros).\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #PrevisãoDoTempo #Chuva #GrandeBH\n\nFonte da foto: Arquivo / Itatiaia (imagem de arquivo, feita em Belo Horizonte)\nFonte da matéria: g1, com dados da Climatempo",
-  "foco": "-780.0px 0.0px",
+  "legenda": "💙 Hoje é dia de festa para a torcida azul: o Cruzeiro completa 106 anos neste sábado (2), e a programação em Belo Horizonte tem missa e confraternização.\n\nA missa em ação de graças está prevista para as 19h, na Sede Social do clube, na Rua Guajajaras, 1722, no Barro Preto. São esperados dirigentes, conselheiros, sócios e torcedores.\n\nDepois, a comemoração vai para a rua. A maior torcida organizada do clube anunciou uma festa em sua sede, também no Barro Preto, com entrada liberada para qualquer cruzeirense. O horário não foi informado: vale conferir antes de sair de Santa Luzia.\n\nO clube foi fundado em 2 de janeiro de 1921 como Palestra Itália e adotou o nome Cruzeiro em 1942. Em campo, a estreia no Campeonato Mineiro é na quarta-feira (6), contra o Villa Nova, em Nova Lima, com um time de reservas e jovens da base.\n\nE aí, quem é cruzeirense em Santa Luzia? Conta nos comentários!\n\nLeia mais em portalluziense.com.br\n\n#PortalLuziense #SantaLuzia #Cruzeiro #BeloHorizonte\n\nFonte da foto: Fred Magno / O Tempo (imagem de arquivo)\nFonte da matéria: TMC, Terra, O Tempo e Terceiro Tempo",
+  "foco": "-491.9px 0.0px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2027-01-02/0201_chuvanoite.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-02/0201_chuvanoite.jpg"
+  "arte": "artes/2027-01-02/0201_cruzeiro106.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-02/0201_cruzeiro106.jpg"
  }
 ]
