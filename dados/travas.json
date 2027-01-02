@@ -1,9 +1,4 @@
 {
- "noticia-0101_brics": {
-  "quem": "robo-4776-9792",
-  "desde": 1798835572.4794776,
-  "min": 180
- },
  "noticia-0101_copasaadmite": {
   "quem": "robo-24173-7097",
   "desde": 1798838175.8764417,
@@ -23,5 +18,10 @@
   "quem": "robo-2279-9190",
   "desde": 1798846364.0694559,
   "min": 180
+ },
+ "rodada-noticias": {
+  "quem": "robo-3752-9865",
+  "desde": 1798848833.4929767,
+  "min": 55
  }
 }
