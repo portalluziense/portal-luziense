@@ -4892,5 +4892,19 @@
   "fonte": "Prefeitura de Santa Luzia",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-02",
+  "hora": "11:17",
+  "id": "0201_liberdade",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Reboquista morto na MG-010, em Santa Luzia: Justiça solta motorista suspeito",
+  "titulo_orig": "Justiça concede liberdade provisória para motorista embriagado suspeito de atropelar e matar reboquista na MG-010 | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/justica-concede-liberdade-provisoria-para-motorista-embriagado-suspeito-de-atropelar-e-matar-reboquista-na-mg-010/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2027-01-02/0201_liberdade.jpg",
+  "media_id": "18004564704023139"
  }
 ]
