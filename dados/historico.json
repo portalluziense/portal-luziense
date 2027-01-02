@@ -4752,5 +4752,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2027-01-01/0101_cnhtaxa.jpg",
   "media_id": "18239732536336356"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "21:17",
+  "id": "0101_novauniao",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "NOVA UNIÃO",
+  "titulo": "Carro sai da pista, bate em placa na BR-381, em Nova União, e 1 pessoa morre",
+  "titulo_orig": "Mulher morre após carro perder controle em ultrapassagem na BR-381, na Grande BH; VÍDEO",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2027/01/01/mulher-morre-apos-carro-perder-controle-em-ultrapassagem-na-br-381-na-grande-bh-video.ghtml",
+  "fonte": "g1, Metrópoles e ItabiraNet",
+  "arte": "artes/2027-01-01/0101_novauniao.jpg",
+  "media_id": "18057864215603537"
  }
 ]
