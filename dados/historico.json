@@ -4906,5 +4906,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2027-01-02/0201_liberdade.jpg",
   "media_id": "18004564704023139"
+ },
+ {
+  "data": "2027-01-02",
+  "hora": "12:17",
+  "id": "0201_semana",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "BH pode chegar a 36°C na quarta (6); veja a previsão do tempo dia a dia",
+  "titulo_orig": "Primeira semana de 2027 deve ter máxima de 36°C em BH; veja a previsão do tempo",
+  "link": "https://rede98.com.br/noticias/bh-regiao/primeira-semana-de-2027-deve-ter-maxima-de-36c-em-bh-veja-a-previsao-do-tempo/",
+  "fonte": "Rede 98",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
