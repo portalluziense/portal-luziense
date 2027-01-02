@@ -14,6 +14,19 @@
  },
  {
   "bloco": "rmbh",
+  "fonte": "Crusoé",
+  "titulo": "Em Minas Gerais, Jaboticatubas esconde cânion raro com pedalada e descida a pé após limite do ICMBio",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UbnF6SExKRmp0WTFneGRtLW1BVU5tYjFTb1E4by1rdGZrZVU2c0cwby1NZkg4SHRja2RDZTBMMG9BWXNVOUFWVUtXU0pxdW9sNld5UTJncnJVOUd5NWV4R213Wm8xdW84X2RWdmE1TWhGcmZGeHlF?oc=5",
+  "ts": 1798844340,
+  "gnews": true,
+  "concorrente": false,
+  "prio": 2,
+  "ja_no_site": false,
+  "n": 1,
+  "hora": "01/01 19:59"
+ },
+ {
+  "bloco": "rmbh",
   "fonte": "Conexão 424",
   "titulo": "Moradores solicitam sinalização na Avenida Ásia em Santa Luzia",
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPelpwY2hZbHRWMHNfbHFUbFc0RXRTbUo2Y1hwMHlqODRnQTdBdnBhcHNnTGdhVU9qdm9hZUtOSGxzZzVGTzVqQUN4Y2k3NFprMUdUVmZpVE5NTTZ3LWVlNzFOWnlvcUVHWG10T2dJOEowV183Mk5vN3lJSzhCUUZQaHFVVTA0amtLamtuYU1NLU95QjR3V0ZrR1d3VzY?oc=5",
@@ -22,7 +35,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 1,
+  "n": 2,
   "hora": "01/01 18:10"
  },
  {
@@ -35,21 +48,8 @@
   "concorrente": false,
   "prio": 2,
   "ja_no_site": false,
-  "n": 2,
-  "hora": "01/01 15:49"
- },
- {
-  "bloco": "rmbh",
-  "fonte": "g1.globo.com",
-  "titulo": "Mulher morre após carro perder controle em ultrapassagem na BR-381, na Grande BH; VÍDEO",
-  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2027/01/01/mulher-morre-apos-carro-perder-controle-em-ultrapassagem-na-br-381-na-grande-bh-video.ghtml",
-  "ts": 1798826340,
-  "gnews": false,
-  "concorrente": false,
-  "prio": 2,
-  "ja_no_site": false,
   "n": 3,
-  "hora": "01/01 14:59"
+  "hora": "01/01 15:49"
  },
  {
   "bloco": "rmbh",
@@ -92,19 +92,6 @@
  },
  {
   "bloco": "rmbh",
-  "fonte": "Heleno Lima",
-  "titulo": "Carreta carregada de cimento tomba na Serra de Santa Luzia e mata menino de 5 anos",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMGRuNEZfV1NPWUx0aVh4dmx6OEozaGVtQ0s0dnczNmN0X2hwZkFtN1czRTZXbG0zNzdmWHB0VHNkdVQ3eTNUVmdjbnNKdzlUTHZabFBnUkJfd3VDNmNFSE1yazJoa3ltMGFCTWZPUUg3N1NRWEVoSExqVE5Fb3lRdzl3TUJOaXFnMXZIYlV6QWtlZGxIUWVyS1p1MExMWDlDLTNud1VJa096UQ?oc=5",
-  "ts": 1798818675,
-  "gnews": true,
-  "concorrente": false,
-  "prio": 1,
-  "ja_no_site": false,
-  "n": 7,
-  "hora": "01/01 12:51"
- },
- {
-  "bloco": "rmbh",
   "fonte": "Teixeira em Foco",
   "titulo": "Menino de 5 anos morre após carreta tombar na Serra de Santa Luzia; irmão gêmeo e pais ficam feridos",
   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTkJzbHV2eUdnYjJXWDZtakoyVHk2R1huVjBmbTVGU1hiYUk0VmFPT0RSeXdEWV91M1lXblJFODNPSWc0Z1BzNTM3TmNueWEzc0d5MlduWUc5MVR2MWoyQ1pNSDFSV2VnUEZHa29lR0pqVzBqYU5JdkVlX2pLRFplYWcxdmRRMmNjeG9vdGFqV1VxLXFLSWs5aGFOWUptcnB5X3lVUGYtRmNxcmhoOTNBMjZLRGpTaG5yZGNTYV9ELUpmTVZqZUtlVVpjTWYtSE9xUVhNWDZGUQ?oc=5",
@@ -113,7 +100,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 8,
+  "n": 7,
   "hora": "01/01 12:22"
  },
  {
@@ -126,7 +113,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 9,
+  "n": 8,
   "hora": "01/01 11:18"
  },
  {
@@ -139,7 +126,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 10,
+  "n": 9,
   "hora": "01/01 06:03"
  },
  {
@@ -152,7 +139,7 @@
   "concorrente": false,
   "prio": 1,
   "ja_no_site": false,
-  "n": 11,
+  "n": 10,
   "hora": "01/01 00:23"
  }
 ]
