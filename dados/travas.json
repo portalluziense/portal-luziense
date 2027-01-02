@@ -1,27 +1,7 @@
 {
- "noticia-0101_ipva2007": {
-  "quem": "robo-19789-2589",
-  "desde": 1798841873.6868804,
-  "min": 180
- },
- "noticia-0101_falhaeletrica": {
-  "quem": "robo-2048-1900",
-  "desde": 1798845559.191708,
-  "min": 180
- },
- "noticia-0101_cnhtaxa": {
-  "quem": "robo-2279-9190",
-  "desde": 1798846364.0694559,
-  "min": 180
- },
- "noticia-0101_novauniao": {
-  "quem": "robo-4342-2536",
-  "desde": 1798849020.0284145,
-  "min": 180
- },
- "noticia-0101_taquaril": {
-  "quem": "rodada22",
-  "desde": 1798852652.8442955,
-  "min": 180
+ "rodada-noticias": {
+  "quem": "robo-10583-6862",
+  "desde": 1798881197.9057732,
+  "min": 55
  }
 }
