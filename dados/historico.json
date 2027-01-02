@@ -4780,5 +4780,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2027-01-01/0101_taquaril.jpg",
   "media_id": "18383034550245423"
+ },
+ {
+  "data": "2027-01-02",
+  "hora": "06:21",
+  "id": "0201_cruzeiro106",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Cruzeiro faz 106 anos hoje: tem missa às 19h e festa aberta à torcida no Barro Preto",
+  "titulo_orig": "Cruzeiro faz 106 anos: veja como o clube vai comemorar o aniversário",
+  "link": "https://tmc.com.br/esporte/cruzeiro-faz-106-anos-veja-como-o-clube-vai-comemorar-o-aniversario/",
+  "fonte": "TMC",
+  "arte": "artes/2027-01-02/0201_cruzeiro106.jpg",
+  "media_id": "18087322175427894"
  }
 ]
