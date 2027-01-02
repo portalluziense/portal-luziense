@@ -7,7 +7,7 @@
   "bloco": "rmbh",
   "concorrente": false,
   "gnews": false,
-  "id": "0201_caiaque",
+  "id": "0101_caiaque",
   "foto": "fotos/0201_caiaque.jpg",
   "credito_foto": "CBMMG / Divulgação",
   "portal": "luziense",
@@ -22,7 +22,7 @@
   "foco": "0.0px -107.1px",
   "linhas": 3,
   "balao_ok": true,
-  "arte": "artes/2027-01-02/0201_caiaque.jpg",
-  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-02/0201_caiaque.jpg"
+  "arte": "artes/2027-01-02/0101_caiaque.jpg",
+  "url_arte": "https://raw.githubusercontent.com/portalluziense/portal-luziense/main/artes/2027-01-02/0101_caiaque.jpg"
  }
 ]
