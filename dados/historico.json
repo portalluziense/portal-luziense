@@ -4920,5 +4920,19 @@
   "fonte": "Rede 98",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-02",
+  "hora": "12:17",
+  "id": "0201_contagem",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "CONTAGEM",
+  "titulo": "Homem é preso suspeito de fazer família da ex refém e matar jovem em Contagem",
+  "titulo_orig": "Gari é preso suspeito de matar jovem a tiros e fazer ex-companheira e família reféns em Contagem, na Grande BH | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/gari-e-preso-suspeito-de-matar-jovem-a-tiros-e-fazer-ex-companheira-e-familia-refens-em-contagem-na-grande-bh/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2027-01-02/0201_contagem.jpg",
+  "media_id": "18115284968337732"
  }
 ]
