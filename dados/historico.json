@@ -4794,5 +4794,19 @@
   "fonte": "TMC",
   "arte": "artes/2027-01-02/0201_cruzeiro106.jpg",
   "media_id": "18087322175427894"
+ },
+ {
+  "data": "2027-01-02",
+  "hora": "07:16",
+  "id": "0101_caiaque",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "NOVA LIMA",
+  "titulo": "Bombeiros acham corpo de homem de 33 anos que caiu de caiaque em lagoa de Nova Lima",
+  "titulo_orig": "Corpo de homem que caiu de caiaque em Nova Lima é encontrado",
+  "link": "https://www.otempo.com.br/cidades/2027/1/1/corpo-de-homem-que-caiu-de-caiaque-em-nova-lima-e-encontrado",
+  "fonte": "O Tempo, Itatiaia e Estado de Minas",
+  "arte": "artes/2027-01-02/0101_caiaque.jpg",
+  "media_id": "18205647877401682"
  }
 ]
